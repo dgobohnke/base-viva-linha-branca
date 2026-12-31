@@ -7,7 +7,7 @@ E05,2026-01-01,2026-12-31,categoria,Air treatment,0.90,-0.6,0,fato público,Vend
 E06,2026-01-15,2026-09-30,geral,todos,1.00,-1.9,0,fato público,Preço e mix sob pressão: a margem bruta publicada cai,DFP e ITR da Whirlpool S.A. (margem bruta caiu de 16% para 13%)
 E07,2026-08-17,2026-09-20,cliente,Casas Bahia,0.05,0,0,fato público,Recuperação judicial: embarques suspensos,Reuters e Exame (ago/2026)
 E08,2026-09-21,2026-11-19,cliente,Casas Bahia,0.30,0,0,premissa,Retomada parcial com pagamento antecipado,Premissa do agente Tesouraria e Crédito
-E09,2026-11-20,2035-12-31,cliente,Casas Bahia,0.52,0,0,fato público,Novo limite de fornecedores com garantia (dez/2026),Exame (dez/2026)
+E09,2026-11-20,2035-12-31,cliente,Casas Bahia,0.52,0,0,fato público,"Compra volta com prazo curto e limite menor, com garantia",Exame (dez/2026); a data é premissa
 E10,2026-08-17,2026-09-20,cliente,Ponto (ex Via Varejo),0.05,0,0,fato público,Recuperação judicial: embarques suspensos,Reuters e Exame (ago/2026)
 E11,2026-09-21,2035-12-31,cliente,Ponto (ex Via Varejo),0.25,0,0,premissa,Fechamento de lojas reduz a demanda da bandeira,Exame (dez/2026) e premissa
 E12,2026-08-24,2035-12-31,cliente,Magazine Luiza,1.17,0,0,fato público,Ganho de participação com a crise da Casas Bahia,Notícias ao Minuto e InvestNews (nov e dez/2026)

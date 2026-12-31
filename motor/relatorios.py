@@ -190,7 +190,7 @@ class Relatorios:
     def _fatos(self, ini, fim):
         """Eventos do cadastro que começam no período, sem repetir a mesma história para cada bandeira."""
         e = self.t["dim_evento"]
-        e = e[(e["inicio"] >= pd.Timestamp(ini)) & (e["inicio"] <= pd.Timestamp(fim))].drop_duplicates("descricao")
+        e = e[(e["inicio"] >= pd.Timestamp(ini)) & (e["inicio"] <= pd.Timestamp(fim))].sort_values("inicio").drop_duplicates("descricao")
         return [(f"{x.inicio:%d/%m}", f"{x.descricao}" + (f" ({x.chave})" if x.escopo in ("cliente", "uf", "categoria") else "") + ". Fonte: " + x.fonte + ".") for x in e.itertuples()]
 
     def _rodape(self):
