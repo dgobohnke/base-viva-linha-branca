@@ -23,11 +23,13 @@ MENSAIS = ["ipca_mes", "cobre", "aluminio", "minerio", "aco_br", "resina_br"]
 INICIO = "2022-10-01"
 
 
-def _baixar(url, tentativas=3):
+def _baixar(url, tentativas=3, sem_dado=None):
     erro = None
     for i in range(tentativas):
         try:
             r = requests.get(url, timeout=25)
+            if sem_dado is not None and r.status_code == 404 and "not found" in r.text.lower():
+                return sem_dado                 # o Banco Central responde 404 quando o período ainda não tem dado: não é falha
             r.raise_for_status()
             return r.text
         except requests.RequestException as e:  # rede instável não pode derrubar a rotina diária
@@ -39,7 +41,7 @@ def _baixar(url, tentativas=3):
 def _sgs(codigo, ini, fim):
     url = (f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json"
            f"&dataInicial={ini:%d/%m/%Y}&dataFinal={fim:%d/%m/%Y}")
-    linhas = json.loads(_baixar(url))
+    linhas = json.loads(_baixar(url, sem_dado="[]"))
     return {pd.to_datetime(x["data"], format="%d/%m/%Y"): float(x["valor"]) for x in linhas}
 
 
