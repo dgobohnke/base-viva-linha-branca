@@ -251,3 +251,20 @@ decisoes = [
   { texto = "Se uma regra que bloqueia falhar, o dia não é publicado, os dashboards continuam com o dia anterior e o GitHub abre um aviso. Há nova tentativa às 12h47.", dono = "A10" },
   { texto = "Próximo passo: os dashboards.", dono = "A01" },
 ]
+
+[[reuniao]]
+id = "R16"
+data = 2026-12-31
+tema = "Primeiras rodadas reais no GitHub"
+participantes = ["A09", "A10", "A01"]
+pauta = "Ver a rotina funcionar fora do ambiente de montagem e corrigir o que só aparece na vida real."
+evidencia = "Nove rodadas em 31 de dezembro: oito publicaram e uma caiu. A base feita no GitHub saiu idêntica à da montagem, com a mesma impressão digital, e o passado ficou intacto em todas."
+debate = [
+  { agente = "A09", fala = "A que caiu foi um erro do próprio GitHub ao trocar um arquivo. E o Banco Central responde erro quando o IPCA do mês ainda não saiu, o que virava alarme falso." },
+  { agente = "A10", fala = "Então falha de fonte e dado que ainda não existe precisam ser coisas diferentes no log." },
+]
+decisoes = [
+  { texto = "Publicar primeiro o que os dashboards leem, repetir cada envio até 5 vezes e trocar só o arquivo que mudou.", dono = "A09" },
+  { texto = "Período sem dado no Banco Central não conta como falha. Falha de verdade mostra o código da resposta.", dono = "A09" },
+  { texto = "Se a rotina cair, o GitHub abre um aviso, e a rodada seguinte que der certo fecha o aviso sozinha.", dono = "A10" },
+]

@@ -327,3 +327,25 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 * A rotina roda às 9h47 no GitHub. CSV, JSON e relatórios vão para o ramo dados; Parquet e SQLite, para a release base-diaria. (dono: Dados e BI)
 * Se uma regra que bloqueia falhar, o dia não é publicado, os dashboards continuam com o dia anterior e o GitHub abre um aviso. Há nova tentativa às 12h47. (dono: Auditoria e Controles)
 * Próximo passo: os dashboards. (dono: CFO Brasil)
+
+
+## R16 · Primeiras rodadas reais no GitHub
+
+31/12/2026 · Dados e BI, Auditoria e Controles, CFO Brasil
+
+**Pauta.** Ver a rotina funcionar fora do ambiente de montagem e corrigir o que só aparece na vida real.
+
+**O que os números mostraram.** Nove rodadas em 31 de dezembro: oito publicaram e uma caiu. A base feita no GitHub saiu idêntica à da montagem, com a mesma impressão digital, e o passado ficou intacto em todas.
+
+
+**Debate.**
+
+* Dados e BI: A que caiu foi um erro do próprio GitHub ao trocar um arquivo. E o Banco Central responde erro quando o IPCA do mês ainda não saiu, o que virava alarme falso.
+* Auditoria e Controles: Então falha de fonte e dado que ainda não existe precisam ser coisas diferentes no log.
+
+
+**Decisões.**
+
+* Publicar primeiro o que os dashboards leem, repetir cada envio até 5 vezes e trocar só o arquivo que mudou. (dono: Dados e BI)
+* Período sem dado no Banco Central não conta como falha. Falha de verdade mostra o código da resposta. (dono: Dados e BI)
+* Se a rotina cair, o GitHub abre um aviso, e a rodada seguinte que der certo fecha o aviso sozinha. (dono: Auditoria e Controles)
