@@ -28,7 +28,7 @@ def _baixar(url, tentativas=3, sem_dado=None):
     for i in range(tentativas):
         try:
             r = requests.get(url, timeout=25)
-            if sem_dado is not None and r.status_code == 404 and "not found" in r.text.lower():
+            if sem_dado is not None and r.status_code == 404:
                 return sem_dado                 # o Banco Central responde 404 quando o período ainda não tem dado: não é falha
             r.raise_for_status()
             return r.text
@@ -90,7 +90,8 @@ def atualizar(fim, log):
                 novos = _buscar(col, ini, fim)
                 novos = {d: v for d, v in novos.items() if ini <= d <= fim}
             except Exception as e:
-                log.append(("alerta", f"Fonte de mercado indisponível ({col}): {type(e).__name__}. Mantido o último valor."))
+                codigo = getattr(getattr(e, "response", None), "status_code", None)
+                log.append(("alerta", f"Fonte de mercado indisponível ({col}): {type(e).__name__}{f' {codigo}' if codigo else ''}. Mantido o último valor."))
                 novos = {}
             if novos:
                 base = base.reindex(base.index.union(pd.DatetimeIndex(novos.keys())))
