@@ -1,0 +1,253 @@
+# Reuniões de montagem da base. Fonte única do livro de atas e das linhas "montagem" em log_reunioes.
+# Depois de editar, rode: python -m motor.documentos
+
+[[reuniao]]
+id = "R01"
+data = 2026-12-31
+tema = "O que é faturamento e o que a base precisa entregar"
+participantes = ["A01", "A02", "A03", "A06", "A10"]
+pauta = "Dizer o que significa faturamento de R$ 10 bi, o que é DCM e quais demonstrações precisam nascer todo dia."
+evidencia = "A controladora Whirlpool S.A. publicou receita líquida de R$ 10,46 bi em 2024 e R$ 10,42 bi em 2025, e 96% dos clientes a receber são do Brasil. Com impostos e verbas, o mesmo volume soma R$ 14,5 bi de receita bruta."
+debate = [
+  { agente = "A06", fala = "Se R$ 10 bi for a nota com imposto, a líquida cai para perto de R$ 7,6 bi e não bate com nada publicado." },
+  { agente = "A03", fala = "Como receita líquida, a régua pública cai em cima dos R$ 10 bi." },
+  { agente = "A10", fala = "Aceito, desde que a bruta também esteja na base para quem quiser ver a nota cheia." },
+]
+decisoes = [
+  { texto = "Faturamento é receita líquida, só Brasil, perto de R$ 10 bi por ano. Receita bruta, verbas e impostos ficam em colunas próprias.", dono = "A02" },
+  { texto = "Margem bruta é receita líquida menos materiais e manufatura. DCM desconta também logística e garantia.", dono = "A02" },
+  { texto = "Todo relatório leva o aviso de valores fictícios.", dono = "A10" },
+]
+
+[[reuniao]]
+id = "R02"
+data = 2026-12-31
+tema = "Fontes públicas"
+participantes = ["A09", "A03", "A05", "A10"]
+pauta = "Escolher de onde vem cada âncora real e quais fontes a rotina diária pode usar sem risco de parar."
+evidencia = "Entraram: demonstrações trimestrais da CVM (187 números de 2024 a 2026), IBGE (comércio, renda e varejo por estado, preço ao produtor), Banco Central (dólar, Selic, IPCA e Focus), FRED (petróleo, minério, cobre e alumínio) e 258 anúncios das lojas das marcas. O site de documentos da CVM recusou o acesso automático e não foi contornado: ficaram os dados abertos."
+debate = [
+  { agente = "A10", fala = "E se uma fonte cair?" },
+  { agente = "A09", fala = "O custo usa o mercado de 60 a 90 dias atrás. Uma fonte pode ficar semanas fora do ar sem mexer em número publicado." },
+]
+decisoes = [
+  { texto = "A rotina diária lê só Banco Central, FRED e IBGE. Se uma falhar, repete o último valor e registra o aviso no log.", dono = "A09" },
+  { texto = "Os números da CVM ficam lado a lado com os simulados em fato_demonstracoes_trimestrais.", dono = "A02" },
+]
+
+[[reuniao]]
+id = "R03"
+data = 2026-12-31
+tema = "O que acompanhar e o que deixar de fora"
+participantes = ["A01", "A03", "A04", "A05", "A07", "A08", "A09"]
+pauta = "Cortar a lista de desejos antes de construir."
+evidencia = "Regra usada: entra o que muda uma decisão de receita, margem ou caixa, tem dono e nasce todo dia sem mão humana. Nove temas passaram e sete ficaram de fora."
+debate = [
+  { agente = "A08", fala = "Eu queria o preço do concorrente todo dia." },
+  { agente = "A09", fala = "Depende de coletar site de terceiro sem autorização. Fica fora até existir fonte." },
+  { agente = "A07", fala = "Venda loja a loja multiplicaria a base por cem e não muda nenhuma decisão da fábrica." },
+]
+decisoes = [
+  { texto = "Vale a lista de governanca/rituais.md, com frequência e dono de cada tema.", dono = "A01" },
+  { texto = "Exportação, purificadores, adegas e bebidas ficam de fora.", dono = "A08" },
+]
+
+[[reuniao]]
+id = "R04"
+data = 2026-12-31
+tema = "Produtos e categorias"
+participantes = ["A08", "A07", "A09"]
+pauta = "Encontrar os principais produtos e encaixar cada um nas seis categorias."
+evidencia = "Dos 258 anúncios saíram 86 modelos: 43 Brastemp e 43 Consul. São 25 de refrigeração, 22 de cocção, 17 de lavanderia, 10 micro-ondas, 7 de air treatment e 5 lava-louças. Cada um com preço do site, DCM alvo, cubagem e peso."
+debate = [
+  { agente = "A08", fala = "Lava-louças só existe em Brastemp e ar-condicionado só em Consul. O cadastro precisa respeitar isso." },
+  { agente = "A07", fala = "Lava-louças, micro-ondas e air treatment saem de Manaus: imposto, frete e margem são outros." },
+]
+decisoes = [
+  { texto = "86 produtos em 6 categorias, com a fábrica de origem em cada um.", dono = "A08" },
+  { texto = "DCM alvo é por produto: entrada de linha perto do piso da faixa, premium perto do teto.", dono = "A08" },
+]
+
+[[reuniao]]
+id = "R05"
+data = 2026-12-31
+tema = "Clientes, canais e estados"
+participantes = ["A08", "A04", "A03"]
+pauta = "Definir a carteira de clientes e repartir a venda por estado."
+evidencia = "São 27 clientes em 6 canais e 27 estados. Na receita de 2026, Magazine Luiza pesa 15,5%, Compra Certa 10,9%, Casas Bahia 9,4% e Mercado Livre 8,7%. São Paulo fica com 27,9%, Minas com 10,3% e Rio com 8,0%."
+debate = [
+  { agente = "A04", fala = "Via Varejo hoje é o Grupo Casas Bahia. Tratar como dois clientes independentes esconderia a concentração de risco." },
+  { agente = "A08", fala = "Então Casas Bahia e Ponto entram como duas bandeiras do mesmo grupo." },
+  { agente = "A03", fala = "Não existe receita da empresa por estado publicada. A saída é a média entre massa de renda e receita do varejo, do IBGE." },
+]
+decisoes = [
+  { texto = "Cada rede vende só nos estados onde atua, e a soma bate com a parte de cada estado na demanda.", dono = "A08" },
+  { texto = "Limite e prazo são por cliente; a concentração é medida por grupo econômico.", dono = "A04" },
+]
+
+[[reuniao]]
+id = "R06"
+data = 2026-12-31
+tema = "Sazonalidade"
+participantes = ["A03", "A08", "A07"]
+pauta = "Pôr no calendário Black Friday, Dia das Mães, férias e verão, e separar o pico da indústria do pico da loja."
+evidencia = "Na receita de 2025, novembro fica 24% acima da média e outubro 17%, porque o varejo compra antes da Black Friday. Lava-louças e micro-ondas sobem cerca de 20% em abril, na compra para o Dia das Mães; na loja, a venda das três semanas antes da data fica 48% e 38% acima da média. Lavanderia sobe 9% em junho e julho. Ar-condicionado vai de 0,47 da média em maio a 1,62 em novembro."
+debate = [
+  { agente = "A08", fala = "A fábrica vende de 1 a 6 semanas antes de o consumidor comprar. O pico da indústria não é o da loja." },
+  { agente = "A07", fala = "E em dezembro tem férias coletivas: a produção para no dia 21 e volta em 5 de janeiro." },
+]
+decisoes = [
+  { texto = "O consumidor segue o IBGE e as datas do varejo; a rede antecipa a compra de 7 a 42 dias; a venda direta fatura no dia.", dono = "A03" },
+  { texto = "Venda ao consumidor e estoque no canal ganham tabela própria, por semana.", dono = "A08" },
+]
+
+[[reuniao]]
+id = "R07"
+data = 2026-12-31
+tema = "Dólar, commodities e custo direto"
+participantes = ["A05", "A07", "A03", "A10"]
+pauta = "Provar com dado público a correlação entre dólar, commodities e custo, e decidir o atraso."
+evidencia = "Comparação do preço ao produtor do IBGE com o mercado, de dezembro de 2018 a outubro de 2026: dólar, minério e IPCA explicam 80% do preço do aço com 3 meses de atraso; dólar e petróleo explicam 72% do preço das resinas com 1 mês. Na base, 10% a mais no dólar pesam perto de R$ 346 mi por ano em materiais."
+debate = [
+  { agente = "A05", fala = "O material que sai do estoque hoje foi comprado há dois ou três meses. O custo precisa carregar esse atraso." },
+  { agente = "A10", fala = "Correlação medida em uma categoria só não prova nada. Quero o teste nas seis." },
+  { agente = "A05", fala = "Feito nas seis: a menor correlação é 0,88, em refrigeração." },
+]
+decisoes = [
+  { texto = "O custo usa a média de mercado de 60 a 90 dias atrás. Aço e resinas são metade fórmula de contrato, metade preço ao produtor do IBGE.", dono = "A05" },
+  { texto = "O índice de custo em formação mostra o que o mercado de hoje vai levar ao P&L em 60 a 90 dias.", dono = "A05" },
+]
+
+[[reuniao]]
+id = "R08"
+data = 2026-12-31
+tema = "Calibragem de margem e custo"
+participantes = ["A02", "A07", "A08", "A10"]
+pauta = "Encaixar a DCM nas faixas pedidas e a divisão do custo total em 70, 7, 5 e 15."
+evidencia = "Os quatro pesos somam 97%. Na primeira rodada, logística deu 4,7% e manufatura 6,9%. Depois do ajuste, os últimos 12 meses ficam em materiais 70,1%, manufatura 7,1%, logística 5,0%, garantia 3,0% e despesas 14,8%. DCM mensal desde 2024: refrigeração de 22,8% a 26,7%, lavanderia de 10,2% a 13,7%, cocção de 5,4% a 8,7%, lava-louças de 4,6% a 8,5%, micro-ondas de 3,0% a 6,4% e air treatment de 1,1% a 5,7%."
+debate = [
+  { agente = "A07", fala = "Os 3% que faltam são garantia e assistência técnica. É custo direto e nunca some em linha branca." },
+  { agente = "A02", fala = "Com despesas em 15% do custo, o EBIT normal fica entre 2% e 3% da receita, abaixo do publicado. Precisa estar escrito." },
+]
+decisoes = [
+  { texto = "Garantia e assistência técnica entram como os 3% que faltavam.", dono = "A07" },
+  { texto = "Categoria fora da faixa de DCM no mês vira alerta no log (regra V09). Só erro de conta ou de integridade bloqueia a publicação.", dono = "A10" },
+  { texto = "O relatório explica por que o EBIT simulado é menor que o publicado.", dono = "A02" },
+]
+
+[[reuniao]]
+id = "R09"
+data = 2026-12-31
+tema = "Caixa, crédito e balanço"
+participantes = ["A04", "A02", "A10"]
+pauta = "Fazer P&L, caixa e balanço contarem a mesma história, com tamanho parecido com o publicado."
+evidencia = "A primeira versão tinha R$ 2,64 bi a receber em dezembro de 2023, contra R$ 1,75 bi publicados, e a dívida não se mexia. Depois dos ajustes, o terceiro trimestre de 2026 fecha com estoques de R$ 1,29 bi (publicado 1,24), fornecedores de R$ 3,68 bi (publicado 3,63) e patrimônio de R$ 1,81 bi (publicado 1,95)."
+debate = [
+  { agente = "A04", fala = "O risco sacado passa de R$ 2,3 bi. Quem olhar só a dívida bancária acha que a empresa quase não deve." },
+  { agente = "A02", fala = "Então fornecedor vira tabela diária e o risco sacado vira indicador." },
+]
+decisoes = [
+  { texto = "Caixa mínimo de R$ 950 mi, alvo de R$ 1,1 bi e teto de R$ 1,35 bi: abaixo do mínimo capta no mesmo dia, acima do teto amortiza.", dono = "A04" },
+  { texto = "P&L, caixa e balanço nascem dos mesmos lançamentos e o balanço fecha todos os dias.", dono = "A02" },
+]
+
+[[reuniao]]
+id = "R10"
+data = 2026-12-31
+tema = "Orçamento e projeção"
+participantes = ["A03", "A01", "A05"]
+pauta = "Dar ao orçado as premissas que existiam na época e refazer a projeção do ano a cada fechamento."
+evidencia = "Câmbio do orçado, pelo Focus do fim do ano anterior: 5,00 em 2024, 6,00 em 2025, 5,50 em 2026 e 5,55 em 2027. O orçado de 2026 pede R$ 10,4 bi; até 30 de dezembro o ano soma R$ 9,80 bi, depois da recuperação judicial da Casas Bahia."
+debate = [
+  { agente = "A01", fala = "Meta que joga o crescimento todo no último trimestre não é meta." },
+  { agente = "A03", fala = "A curva passou a usar 70% do ano anterior. O crescimento pedido em 2026 fica entre 2,0% e 4,9% por trimestre." },
+]
+decisoes = [
+  { texto = "Orçado por produto, cliente e estado, com campanhas e férias coletivas já previstas.", dono = "A03" },
+  { texto = "Em cada fechamento, os meses que faltam são projetados pelo orçado corrigido com o desvio dos últimos 3 meses.", dono = "A03" },
+]
+
+[[reuniao]]
+id = "R11"
+data = 2026-12-31
+tema = "Impostos e a virada da CBS"
+participantes = ["A06", "A02", "A09"]
+pauta = "Passar da receita bruta para a líquida e preparar a troca de tributos de amanhã."
+evidencia = "No primeiro semestre de 2025, as verbas foram 9,0% e os impostos 23,8% da nota, segundo o ITR; a base fica em 23,7%. Em 1º de janeiro de 2027 saem PIS e Cofins e entram CBS de 10,4% e IBS de 0,1%, com IPI zerado fora da Zona Franca."
+debate = [
+  { agente = "A09", fala = "A troca acontece no segundo dia de operação da rotina. Não dá para depender de alguém lembrar." },
+  { agente = "A06", fala = "O regime é escolhido pela data da nota. E a regra V14 reprova o dia se os dois se misturarem." },
+]
+decisoes = [
+  { texto = "Imposto por linha de venda, com ICMS por estado e tratamento próprio para Manaus.", dono = "A06" },
+  { texto = "O cálculo é simplificado e o relatório avisa que não serve para fins fiscais.", dono = "A06" },
+]
+
+[[reuniao]]
+id = "R12"
+data = 2026-12-31
+tema = "Teste do futuro"
+participantes = ["A10", "A09", "A03"]
+pauta = "Garantir que o dia novo entra sem quebrar a rotina e sem mudar o passado."
+evidencia = "A base foi levada até julho de 2027 com mercado inventado e refeita como se fosse vista em 8 datas diferentes: o passado saiu idêntico em todas. Um evento cadastrado para 13 de fevereiro não mexeu em nada antes dele."
+debate = [
+  { agente = "A09", fala = "A primeira tentativa quebrou em 1º de janeiro: o mês começa em feriado. Corrigido." },
+  { agente = "A10", fala = "Também achei R$ 38 de diferença no caixa de 5 de janeiro: a compra de material olhava um custo ainda não divulgado." },
+  { agente = "A09", fala = "Agora o plano usa só o custo do dia. A diferença zerou." },
+  { agente = "A10", fala = "E a faixa de DCM reprovava o dia 1º, que só tem venda digital. Travaria a rotina na primeira semana. Regra de faixa passou a avisar, sem bloquear." },
+]
+decisoes = [
+  { texto = "Número publicado não muda. A rotina compara a impressão digital das vendas em toda rodada.", dono = "A09" },
+  { texto = "Mudar premissa é permitido, mas o log marca o passado como revisado.", dono = "A10" },
+]
+
+[[reuniao]]
+id = "R13"
+data = 2026-12-31
+tema = "Auditoria independente"
+participantes = ["A10", "A01", "A02", "A03", "A04", "A05", "A07", "A08"]
+pauta = "Receber o parecer de três auditores que não participaram da montagem."
+evidencia = "Balanço, P&L e caixa fecharam na conta deles. A lógica de negócio, não: foram 24 apontamentos, 8 por auditor, vários repetidos. Todos os erros foram corrigidos antes de ligar a rotina."
+debate = [
+  { agente = "A04", fala = "A Casas Bahia comprava a prazo em plena recuperação judicial e o farol de vencidos melhorava no dia do calote. Agora o saldo congelado fica na carteira, com provisão, a venda nova começa com pagamento antecipado e o indicador salta de 3,1% para 28,8%." },
+  { agente = "A08", fala = "A Black Friday subia a margem. Agora existe desconto, e a DCM da venda direta cai de 6,6 a 7,2 pontos na semana." },
+  { agente = "A07", fala = "O frete seguia o preço: um cooktop pagava o dobro de um fogão. Agora segue a cubagem: R$ 4 contra R$ 24." },
+  { agente = "A05", fala = "A matéria-prima batia recorde com a fábrica parada. A compra passou a seguir o plano de produção, e o estoque cai de R$ 796 mi em novembro para R$ 691 mi em dezembro." },
+  { agente = "A02", fala = "Folha e depreciação da fábrica caíam pela metade em dezembro. Viraram custo fixo, e a ociosidade aparece no resultado." },
+]
+decisoes = [
+  { texto = "Corrigir tudo antes de ligar a rotina: depois disso o passado não muda mais.", dono = "A01" },
+  { texto = "Cinco regras novas, V21 a V25, impedem que esses erros voltem. São 25 no total.", dono = "A10" },
+  { texto = "A semana compara com a mesma semana ISO do ano anterior.", dono = "A03" },
+  { texto = "Imposto de renda sobre prejuízo vira ativo diferido, não passivo negativo.", dono = "A02" },
+  { texto = "Todo fato ganhou data e existem cadastros de categoria, marca e insumo: um filtro serve para o dashboard inteiro.", dono = "A09" },
+]
+
+[[reuniao]]
+id = "R14"
+data = 2026-12-31
+tema = "Relatórios e rituais"
+participantes = ["A01", "A03", "A08", "A10"]
+pauta = "Aprovar o formato dos relatórios diário, semanal e mensal e das atas."
+evidencia = "Foram gerados 78 relatórios: 30 diários, 13 semanais e 35 mensais. Na primeira versão, a ata de agosto de 2026 não citava a Casas Bahia. Agora ela mostra EBIT negativo de R$ 244,9 mi, dos quais R$ 241,4 mi são a provisão do grupo."
+debate = [
+  { agente = "A01", fala = "Relatório que não diz a causa não serve para reunião." },
+  { agente = "A10", fala = "Ata de reunião em domingo também não." },
+]
+decisoes = [
+  { texto = "A ata lê os fatos cadastrados, abre o desvio por cliente e sai com decisão, dono e prazo.", dono = "A03" },
+  { texto = "Diária só em dia útil, semanal na segunda e mensal no 3º dia útil. As atas de datas passadas dizem que foram geradas na carga inicial.", dono = "A10" },
+]
+
+[[reuniao]]
+id = "R15"
+data = 2026-12-31
+tema = "Entrada em operação"
+participantes = ["A09", "A10", "A01"]
+pauta = "Ligar a rotina diária."
+evidencia = "Ensaio da rotina com dois dias seguidos em ambiente limpo: 83 segundos na primeira carga e 68 no dia seguinte, com o passado intacto, 25 de 25 regras aprovadas e só 0,1 MB novo para enviar."
+decisoes = [
+  { texto = "A rotina roda às 9h47 no GitHub. CSV, JSON e relatórios vão para o ramo dados; Parquet e SQLite, para a release base-diaria.", dono = "A09" },
+  { texto = "Se uma regra que bloqueia falhar, o dia não é publicado e os dashboards continuam com o dia anterior.", dono = "A10" },
+  { texto = "Próximo passo: os dashboards.", dono = "A01" },
+]

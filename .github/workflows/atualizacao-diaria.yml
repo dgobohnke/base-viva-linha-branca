@@ -1,0 +1,98 @@
+name: Atualização diária da base
+
+# Todo dia às 9h47 de São Paulo (12h47 UTC). Também roda quando as premissas mudam
+# ou quando você aperta "Run workflow" na aba Actions.
+on:
+  schedule:
+    - cron: "47 12 * * *"
+  workflow_dispatch:
+    inputs:
+      relatorios:
+        description: "novos ou tudo (refaz todos os relatórios)"
+        default: "novos"
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "motor/**"
+      - "governanca/**"
+      - "atualizar.py"
+      - "requirements.txt"
+      - ".github/workflows/atualizacao-diaria.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: base-viva
+  cancel-in-progress: false
+
+env:
+  PASTA: "."            # pasta do projeto dentro do repositório
+  RAMO: dados           # ramo onde a base e os relatórios são publicados
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v5
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: "**/requirements.txt"
+
+      - name: Instalar bibliotecas
+        run: pip install -r "$PASTA/requirements.txt"
+
+      - name: Trazer a base publicada ontem
+        run: |
+          cd "$PASTA"
+          if git fetch --depth=1 origin "$RAMO"; then
+            rm -rf /tmp/ontem && mkdir /tmp/ontem
+            git archive FETCH_HEAD | tar -x -C /tmp/ontem
+            mkdir -p dados/csv relatorios
+            cp /tmp/ontem/fonte_mercado_*.csv dados/ 2>/dev/null || true
+            cp /tmp/ontem/csv/log_*.csv dados/csv/ 2>/dev/null || true
+            cp -r /tmp/ontem/relatorios/. relatorios/ 2>/dev/null || true
+          else
+            echo "Primeira carga: ainda não existe o ramo $RAMO."
+          fi
+
+      - name: Fechar o dia, validar e publicar os arquivos
+        run: |
+          cd "$PASTA"
+          python atualizar.py --relatorios "${{ github.event.inputs.relatorios || 'novos' }}"
+
+      - name: Guardar os arquivos pesados na release (Parquet e SQLite)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view base-diaria >/dev/null 2>&1 || gh release create base-diaria --title "Base do dia em Parquet e SQLite" --notes "Refeita todo dia pela rotina. Valores fictícios."
+          gh release upload base-diaria "$PASTA"/dados/parquet/*.parquet "$PASTA/dados/base_viva.sqlite.zip" --clobber
+
+      - name: Publicar no ramo de dados
+        env:
+          DESTINO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          set -e
+          cd "$PASTA"
+          rm -rf /tmp/publica && mkdir /tmp/publica
+          cp -r dados/. /tmp/publica/
+          rm -rf /tmp/publica/*.sqlite /tmp/publica/*.zip /tmp/publica/parquet      # os pesados vão para a release, não para o ramo
+          cp -r relatorios /tmp/publica/relatorios
+          cp governanca/LEIA-DADOS.md /tmp/publica/README.md
+          cd /tmp/publica
+          git init -q -b "$RAMO"
+          git config user.name "base-viva"
+          git config user.email "base-viva@users.noreply.github.com"
+          git fetch -q --depth=1 "$DESTINO" "$RAMO" || true      # o que não mudou desde ontem não sobe de novo
+          git add -A
+          DIA=$(python -c "import json;print(json.load(open('json/selo.json'))['message'])")
+          git commit -q -m "Base atualizada até $DIA"
+          git push -q --force "$DESTINO" "$RAMO"                 # um único commit por dia: o ramo não acumula histórico
+          echo "Publicado: $DIA"

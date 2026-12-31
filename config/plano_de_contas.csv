@@ -1,0 +1,33 @@
+conta_id,conta,grupo,tipo,ordem,codigo_cvm
+101,Receita bruta de vendas,Receita,lançamento,1,
+102,"Incentivos, descontos e devoluções",Receita,lançamento,2,
+103,Impostos sobre vendas,Receita,lançamento,3,
+104,Receita líquida,Receita,subtotal,4,3.01
+201,Materiais diretos,Custo direto,lançamento,5,3.02
+202,Manufatura,Custo direto,lançamento,6,3.02
+203,Margem bruta,Resultado,subtotal,7,
+204,Logística,Custo direto,lançamento,8,3.02
+205,Garantia e assistência técnica,Custo direto,lançamento,9,3.02
+206,DCM (margem de contribuição direta),Resultado,subtotal,10,3.03
+301,Pessoal e encargos,SG&A,lançamento,11,3.04
+302,Marketing e trade,SG&A,lançamento,12,3.04.01
+303,Serviços de terceiros,SG&A,lançamento,13,3.04
+304,Tecnologia,SG&A,lançamento,14,3.04.02
+305,P&D e engenharia,SG&A,lançamento,15,3.04.02
+306,Depreciação e amortização,SG&A,lançamento,16,3.04.02
+307,Ocupação e utilidades,SG&A,lançamento,17,3.04.02
+308,"Jurídico, seguros e contingências",SG&A,lançamento,18,3.04.02
+309,Viagens e eventos,SG&A,lançamento,19,3.04.02
+310,Total de despesas administrativas (SG&A),SG&A,subtotal,20,
+315,Ociosidade de fábrica,Outras operacionais,lançamento,21,3.02
+320,Perda de crédito esperada,Outras operacionais,lançamento,22,3.04.01
+400,EBIT,Resultado,subtotal,23,3.05
+401,Depreciação total (memória),Memória,memória,24,
+402,EBITDA,Resultado,memória,25,
+501,Rendimento das aplicações,Financeiro,lançamento,26,3.06
+502,Juros da dívida,Financeiro,lançamento,27,3.06
+503,Encargos de risco sacado,Financeiro,lançamento,28,3.06
+504,Variação cambial líquida,Financeiro,lançamento,29,3.06
+600,Resultado antes dos impostos,Resultado,subtotal,30,3.07
+601,IR e CSLL,Impostos sobre o lucro,lançamento,31,3.08
+700,Lucro líquido,Resultado,subtotal,32,3.11

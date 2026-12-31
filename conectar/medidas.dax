@@ -1,0 +1,44 @@
+// Medidas para o modelo do Power BI. Tabela principal: fato_resumo_diario, ligada a dim_calendario por data.
+
+Receita = CALCULATE ( SUM ( fato_resumo_diario[receita_liquida] ), fato_resumo_diario[cenario] = "Real" )
+
+Receita orçada = CALCULATE ( SUM ( fato_resumo_diario[receita_liquida] ), fato_resumo_diario[cenario] = "Orçado" )
+
+// Compara só os dias que já têm número real
+Receita orçada até hoje =
+VAR UltimoDia = CALCULATE ( MAX ( dim_calendario[data] ), ALL ( dim_calendario ), dim_calendario[realizado] = 1 )
+RETURN CALCULATE ( [Receita orçada], KEEPFILTERS ( dim_calendario[data] <= UltimoDia ) )
+
+Receita contra orçado % = DIVIDE ( [Receita] - [Receita orçada até hoje], [Receita orçada até hoje] )
+
+Receita ano anterior = CALCULATE ( [Receita], SAMEPERIODLASTYEAR ( dim_calendario[data] ) )
+
+Receita contra ano anterior % = DIVIDE ( [Receita] - [Receita ano anterior], [Receita ano anterior] )
+
+Receita no ano = TOTALYTD ( [Receita], dim_calendario[data] )
+
+Margem bruta % = DIVIDE ( CALCULATE ( SUM ( fato_resumo_diario[margem_bruta] ), fato_resumo_diario[cenario] = "Real" ), [Receita] )
+
+DCM = CALCULATE ( SUM ( fato_resumo_diario[dcm] ), fato_resumo_diario[cenario] = "Real" )
+
+DCM % = DIVIDE ( [DCM], [Receita] )
+
+DCM orçada % = DIVIDE ( CALCULATE ( SUM ( fato_resumo_diario[dcm] ), fato_resumo_diario[cenario] = "Orçado" ), [Receita orçada] )
+
+DCM contra orçado (p.p.) = ( [DCM %] - [DCM orçada %] ) * 100
+
+Preço médio = DIVIDE ( [Receita], CALCULATE ( SUM ( fato_resumo_diario[quantidade] ), fato_resumo_diario[cenario] = "Real" ) )
+
+Caixa = CALCULATE ( SUM ( fato_saldo_caixa_diario[caixa_final] ), LASTDATE ( fato_saldo_caixa_diario[data] ) )
+
+Projeção do ano =
+VAR Ultima = CALCULATE ( MAX ( fato_projecao_mensal[versao] ), REMOVEFILTERS () )
+RETURN CALCULATE ( SUM ( fato_projecao_mensal[receita_liquida] ), fato_projecao_mensal[versao] = Ultima )
+
+Carteira em atraso % =
+VAR Dia = LASTDATE ( fato_contas_receber_diario[data] )
+RETURN DIVIDE (
+    CALCULATE ( SUM ( fato_contas_receber_diario[vencido] ) + SUM ( fato_contas_receber_diario[em_recuperacao_judicial] ), Dia ),
+    CALCULATE ( SUM ( fato_contas_receber_diario[saldo_a_receber] ), Dia ) )
+
+EBIT = CALCULATE ( SUM ( fato_resultado_mensal[valor] ), fato_resultado_mensal[conta_id] = 400, fato_resultado_mensal[cenario] = "Real" )

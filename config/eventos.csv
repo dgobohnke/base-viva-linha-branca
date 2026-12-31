@@ -1,0 +1,17 @@
+id,inicio,fim,escopo,chave,multiplicador_receita,ajuste_dcm_pp,afeta_total,tipo,descricao,fonte
+E01,2024-04-29,2024-05-26,uf,RS,0.45,0,0,fato público,Enchentes no Rio Grande do Sul param parte do varejo,Noticiário nacional (maio de 2024)
+E02,2024-06-01,2024-09-30,uf,RS,1.35,0,0,premissa,Reposição de eletrodomésticos após as enchentes,Premissa do agente Finanças Comerciais
+E03,2024-06-14,2035-12-31,cliente,Novo Mundo,0.25,0,0,fato público,Recuperação judicial do Novo Mundo reduz as compras,ITR 2T25 da Whirlpool S.A. (nota 5)
+E04,2024-01-01,2024-03-31,categoria,Air treatment,1.15,0.5,0,premissa,Verão quente antecipa a venda de ar-condicionado,Premissa do agente FP&A
+E05,2026-01-01,2026-12-31,categoria,Air treatment,0.90,-0.6,0,fato público,Venda de ar-condicionado perde força em 2026,Eletros via Folha Vitória e A Crítica (jun/2026)
+E06,2026-01-15,2026-09-30,geral,todos,1.00,-1.9,0,fato público,Preço e mix sob pressão: a margem bruta publicada cai,DFP e ITR da Whirlpool S.A. (margem bruta caiu de 16% para 13%)
+E07,2026-08-17,2026-09-20,cliente,Casas Bahia,0.05,0,0,fato público,Recuperação judicial: embarques suspensos,Reuters e Exame (ago/2026)
+E08,2026-09-21,2026-11-19,cliente,Casas Bahia,0.30,0,0,premissa,Retomada parcial com pagamento antecipado,Premissa do agente Tesouraria e Crédito
+E09,2026-11-20,2035-12-31,cliente,Casas Bahia,0.52,0,0,fato público,Novo limite de fornecedores com garantia (dez/2026),Exame (dez/2026)
+E10,2026-08-17,2026-09-20,cliente,Ponto (ex Via Varejo),0.05,0,0,fato público,Recuperação judicial: embarques suspensos,Reuters e Exame (ago/2026)
+E11,2026-09-21,2035-12-31,cliente,Ponto (ex Via Varejo),0.25,0,0,premissa,Fechamento de lojas reduz a demanda da bandeira,Exame (dez/2026) e premissa
+E12,2026-08-24,2035-12-31,cliente,Magazine Luiza,1.17,0,0,fato público,Ganho de participação com a crise da Casas Bahia,Notícias ao Minuto e InvestNews (nov e dez/2026)
+E13,2026-08-24,2035-12-31,cliente,Mercado Livre,1.20,0,0,fato público,Ganho de participação com a crise da Casas Bahia,InvestNews e Exame (dez/2026)
+E14,2026-08-24,2035-12-31,cliente,Havan,1.12,0,0,premissa,Redistribuição da venda que era da Casas Bahia,Premissa do agente Finanças Comerciais
+E15,2026-10-01,2026-11-15,geral,todos,1.00,-0.9,0,fato público,Reajuste de preço de até 10% começa a entrar,Whirlpool Corporation 3T26 (out/2026)
+E16,2026-11-16,2027-03-31,geral,todos,1.00,0.3,0,fato público,Reajuste de preço consolidado,Whirlpool Corporation 3T26 (out/2026)

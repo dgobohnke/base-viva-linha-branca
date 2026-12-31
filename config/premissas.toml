@@ -1,0 +1,410 @@
+# ============================================================
+# PREMISSAS DA BASE VIVA
+# Este é o arquivo para mudar a história da empresa simulada.
+# Edite, rode "python atualizar.py" e a base inteira se refaz.
+# Dinheiro em R$ milhões quando indicado. Percentuais em fração.
+# ============================================================
+
+[empresa]
+nome = "Whirlpool Brasil"
+selo = "VALORES FICTÍCIOS, gerados por simulação para portfólio. Não são números oficiais de nenhuma empresa."
+
+[motor]
+semente = 20261231            # muda todos os sorteios de uma vez
+inicio_aquecimento = 2023-07-01   # meses usados só para formar contas a receber, estoque e fornecedores
+inicio_publicado = 2024-01-01     # primeiro dia que aparece na base
+
+# ------------------------------------------------------------
+# RECEITA LÍQUIDA
+# ------------------------------------------------------------
+[receita]
+# Parte da receita da controladora que é venda no Brasil.
+# Referência: 96% dos clientes a receber eram do mercado interno (ITR do 2T25, nota 5).
+fator_mercado_interno = 0.96
+volatilidade_mes = 0.018      # oscilação mensal da demanda nos trimestres ainda sem âncora
+memoria_mes = 0.5             # quanto da oscilação passa para o mês seguinte
+
+# Receita líquida trimestral da controladora Whirlpool S.A., R$ milhões (CVM, DFP e ITR).
+# Quando sair um trimestre novo, inclua a linha aqui e a base se ajusta.
+[receita.ancora]
+"2023T3" = 2290.0   # estimativa: consolidado de 2023 x participação da controladora
+"2023T4" = 2600.0   # estimativa: idem
+"2024T1" = 2211.0
+"2024T2" = 2497.0
+"2024T3" = 2645.0
+"2024T4" = 3103.0
+"2025T1" = 2475.0
+"2025T2" = 2532.0
+"2025T3" = 2544.0
+"2025T4" = 2867.0
+"2026T1" = 2367.0
+"2026T2" = 2500.0
+"2026T3" = 2526.0
+"2026T4" = 2850.0   # estimativa: ainda não publicado
+
+# Crescimento sobre o mesmo trimestre do ano anterior quando não há âncora.
+[receita.crescimento]
+"2027" = 0.030
+padrao = 0.045
+
+# ------------------------------------------------------------
+# ORÇAMENTO (cenário "Orçado")
+# Câmbio e inflação: mediana do Boletim Focus no fim do ano anterior (Banco Central).
+# ------------------------------------------------------------
+[orcamento]
+peso_ano_anterior = 0.70      # curva trimestral: 70% do ano anterior, 30% da sazonalidade do modelo
+
+[orcamento.2024]
+resultado_financeiro = { juros = -150.0, rendimento = 120.0, risco_sacado = -60.0 }
+receita_liquida = 9750.0
+cambio = 5.00
+ipca = 0.0390
+sga = 1450.0
+[orcamento.2025]
+resultado_financeiro = { juros = -175.0, rendimento = 150.0, risco_sacado = -80.0 }
+receita_liquida = 10550.0
+cambio = 6.00
+ipca = 0.0499
+sga = 1455.0
+[orcamento.2026]
+resultado_financeiro = { juros = -165.0, rendimento = 150.0, risco_sacado = -85.0 }
+receita_liquida = 10400.0
+cambio = 5.50
+ipca = 0.0404
+sga = 1425.0
+[orcamento.2027]
+resultado_financeiro = { juros = -185.0, rendimento = 145.0, risco_sacado = -85.0 }
+receita_liquida = 10250.0
+cambio = 5.55
+ipca = 0.0538
+sga = 1480.0
+[orcamento.padrao]            # anos seguintes: aplicado sobre o realizado do ano anterior
+crescimento = 0.05
+ipca = 0.045
+crescimento_sga = 0.045
+resultado_financeiro = { juros = -190.0, rendimento = 145.0, risco_sacado = -90.0 }
+
+# ------------------------------------------------------------
+# DESPESAS ADMINISTRATIVAS (SG&A), R$ milhões por ano
+# Calibradas para 15% do custo total, incluindo folha.
+# ------------------------------------------------------------
+[sga]
+realizado = { "2023" = 1400.0, "2024" = 1462.0, "2025" = 1448.0, "2026" = 1432.0, "2027" = 1484.0 }
+crescimento_padrao = 0.045
+
+[sga.pacotes]                 # peso de cada pacote no total
+"Pessoal e encargos" = 0.460
+"Marketing e trade" = 0.170
+"Serviços de terceiros" = 0.090
+"Tecnologia" = 0.085
+"P&D e engenharia" = 0.065
+"Depreciação e amortização" = 0.045
+"Ocupação e utilidades" = 0.040
+"Jurídico, seguros e contingências" = 0.030
+"Viagens e eventos" = 0.015
+
+[sga.areas]                   # peso de cada área dentro do pacote
+"Pessoal e encargos" = { "Comercial" = 0.26, "Marketing" = 0.07, "Supply Chain" = 0.19, "Finanças" = 0.11, "Recursos Humanos" = 0.08, "Tecnologia" = 0.10, "Engenharia" = 0.14, "Corporativo" = 0.05 }
+"Marketing e trade" = { "Comercial" = 0.38, "Marketing" = 0.62 }
+"Serviços de terceiros" = { "Comercial" = 0.17, "Marketing" = 0.10, "Supply Chain" = 0.22, "Finanças" = 0.15, "Recursos Humanos" = 0.10, "Tecnologia" = 0.12, "Engenharia" = 0.06, "Corporativo" = 0.08 }
+"Tecnologia" = { "Tecnologia" = 0.82, "Comercial" = 0.10, "Supply Chain" = 0.08 }
+"P&D e engenharia" = { "Engenharia" = 1.0 }
+"Depreciação e amortização" = { "Tecnologia" = 0.45, "Corporativo" = 0.30, "Engenharia" = 0.25 }
+"Ocupação e utilidades" = { "Corporativo" = 0.55, "Comercial" = 0.20, "Supply Chain" = 0.25 }
+"Jurídico, seguros e contingências" = { "Corporativo" = 0.70, "Finanças" = 0.30 }
+"Viagens e eventos" = { "Comercial" = 0.45, "Marketing" = 0.20, "Supply Chain" = 0.12, "Finanças" = 0.05, "Recursos Humanos" = 0.05, "Engenharia" = 0.08, "Corporativo" = 0.05 }
+
+[sga.sazonalidade]            # peso relativo de janeiro a dezembro
+"Marketing e trade" = [0.80, 0.75, 0.95, 0.95, 1.30, 0.95, 0.90, 0.95, 1.00, 1.10, 1.45, 0.90]
+"Viagens e eventos" = [0.60, 0.90, 1.10, 1.10, 1.05, 1.05, 0.85, 1.10, 1.15, 1.15, 1.10, 0.85]
+"Pessoal e encargos" = [0.98, 0.98, 0.98, 0.99, 1.00, 1.00, 1.00, 1.00, 1.01, 1.01, 1.02, 1.03]
+
+# ------------------------------------------------------------
+# CUSTO DIRETO
+# Faixas de benchmark de mercado para o custo total: 70% materiais, 7% manufatura,
+# 5% logística, 15% despesas administrativas. Os 3% que faltam para 100%
+# entram como garantia e assistência técnica.
+# ------------------------------------------------------------
+[custo]
+alvo_custo_total = { materiais = 0.70, manufatura = 0.07, logistica = 0.05, garantia = 0.03, sga = 0.15 }
+preco_liquido_sobre_consumidor = 0.585   # receita líquida média por unidade / preço ao consumidor no site
+defasagem_ini = 60            # o custo de hoje usa a média de mercado de 60 a 90 dias atrás
+defasagem_fim = 90
+repasse_dias = 150            # janela que o preço leva para acompanhar o custo
+sensibilidade_dcm = 0.45      # quanto a DCM cede quando o custo anda na frente do preço
+
+# Índice de cada insumo = fórmula de contrato x preço ao produtor no Brasil
+#   fórmula: (commodity em US$)^a x (câmbio)^b x (IPCA)^c
+#   ipp: preço ao produtor do IBGE, com o peso indicado (o resto segue a fórmula)
+# a e b do aço e das resinas saíram de regressão com o IPP de dez/2018 a out/2026:
+#   dólar, minério e IPCA explicam 80% do preço do aço com 3 meses de atraso;
+#   dólar e petróleo explicam 72% do preço das resinas com 1 mês de atraso.
+[custo.insumos]
+"Aço"                      = { serie = "minerio",  a = 0.60, b = 0.65, c = 0.50, ipp = "aco_br",    peso_ipp = 0.5 }
+"Resinas plásticas"        = { serie = "brent",    a = 0.45, b = 1.10, c = 0.10, ipp = "resina_br", peso_ipp = 0.5 }
+"Cobre"                    = { serie = "cobre",    a = 0.80, b = 0.95, c = 0.05 }
+"Alumínio"                 = { serie = "aluminio", a = 0.80, b = 0.95, c = 0.05 }
+"Eletrônica e compressores" = { serie = "",        a = 0.00, b = 0.85, c = 0.05 }
+"Embalagem, vidro e outros" = { serie = "",        a = 0.00, b = 0.10, c = 0.90 }
+
+# ------------------------------------------------------------
+# CATEGORIAS
+# dcm_min e dcm_max: faixas de benchmark de mercado.
+# participacao: peso na receita líquida por ano (premissa; a base de Joinville,
+# com 59% dos empregados segundo o Formulário de Referência, sustenta refrigeração como a maior).
+# ------------------------------------------------------------
+[[categoria]]
+nome = "Refrigeração"
+fabrica = "Joinville (SC)"
+dcm_min = 0.20
+dcm_max = 0.30
+participacao = { "2024" = 0.495, "2025" = 0.500, "2026" = 0.505, "2027" = 0.503 }
+frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8175, manufatura = 0.0860, garantia = 0.0332 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.24, "Resinas plásticas" = 0.27, "Cobre" = 0.06, "Alumínio" = 0.05, "Eletrônica e compressores" = 0.20, "Embalagem, vidro e outros" = 0.18 }
+ipi = 0.050
+# de janeiro a dezembro: calor puxa a troca de geladeira
+estacao = [1.08, 1.04, 1.00, 0.97, 0.95, 0.92, 0.94, 0.96, 1.00, 1.03, 1.03, 1.06]
+dia_das_maes = 1.10
+cobertura_estoque_dias = 26
+
+[[categoria]]
+nome = "Lavanderia"
+fabrica = "Rio Claro (SP)"
+dcm_min = 0.10
+dcm_max = 0.15
+participacao = { "2024" = 0.238, "2025" = 0.240, "2026" = 0.243, "2027" = 0.243 }
+frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8195, manufatura = 0.0840, garantia = 0.0373 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.30, "Resinas plásticas" = 0.24, "Cobre" = 0.07, "Alumínio" = 0.06, "Eletrônica e compressores" = 0.17, "Embalagem, vidro e outros" = 0.16 }
+ipi = 0.050
+# férias escolares de janeiro e julho: mais roupa para lavar
+estacao = [1.07, 0.98, 0.99, 1.00, 1.03, 1.02, 1.17, 1.02, 0.97, 0.96, 1.00, 0.95]
+dia_das_maes = 1.15
+cobertura_estoque_dias = 24
+
+[[categoria]]
+nome = "Cocção"
+fabrica = "Rio Claro (SP)"
+dcm_min = 0.05
+dcm_max = 0.10
+participacao = { "2024" = 0.129, "2025" = 0.130, "2026" = 0.130, "2027" = 0.131 }
+frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8055, manufatura = 0.0960, garantia = 0.0332 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.46, "Resinas plásticas" = 0.04, "Cobre" = 0.03, "Alumínio" = 0.09, "Eletrônica e compressores" = 0.08, "Embalagem, vidro e outros" = 0.30 }
+ipi = 0.030
+estacao = [0.93, 0.95, 1.00, 1.01, 1.06, 1.09, 1.05, 1.02, 1.00, 0.98, 1.00, 0.97]
+dia_das_maes = 1.20
+cobertura_estoque_dias = 24
+
+[[categoria]]
+nome = "Micro-ondas"
+fabrica = "Manaus (AM)"
+dcm_min = 0.00
+dcm_max = 0.10
+participacao = { "2024" = 0.050, "2025" = 0.050, "2026" = 0.049, "2027" = 0.049 }
+frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8400, manufatura = 0.0562, garantia = 0.0425 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.22, "Resinas plásticas" = 0.14, "Cobre" = 0.07, "Alumínio" = 0.03, "Eletrônica e compressores" = 0.44, "Embalagem, vidro e outros" = 0.10 }
+ipi = 0.0
+estacao = [0.92, 0.93, 0.97, 1.02, 1.22, 1.00, 0.95, 1.00, 0.96, 0.98, 1.05, 1.02]
+dia_das_maes = 1.75
+cobertura_estoque_dias = 38
+
+[[categoria]]
+nome = "Lava-louças"
+fabrica = "Manaus (AM)"
+dcm_min = 0.00
+dcm_max = 0.10
+participacao = { "2024" = 0.040, "2025" = 0.040, "2026" = 0.042, "2027" = 0.043 }
+frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8300, manufatura = 0.0693, garantia = 0.0394 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.26, "Resinas plásticas" = 0.24, "Cobre" = 0.06, "Alumínio" = 0.03, "Eletrônica e compressores" = 0.28, "Embalagem, vidro e outros" = 0.13 }
+ipi = 0.0
+estacao = [0.94, 0.92, 1.00, 1.04, 1.28, 0.99, 0.93, 0.95, 0.94, 0.96, 1.10, 0.97]
+dia_das_maes = 1.95
+cobertura_estoque_dias = 42
+
+[[categoria]]
+nome = "Air treatment"
+fabrica = "Manaus (AM)"
+dcm_min = 0.00
+dcm_max = 0.10
+participacao = { "2024" = 0.048, "2025" = 0.040, "2026" = 0.031, "2027" = 0.031 }
+frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+custo = { materiais = 0.8465, manufatura = 0.0508, garantia = 0.0415 }   # divisão do custo sem o frete
+insumos = { "Aço" = 0.14, "Resinas plásticas" = 0.13, "Cobre" = 0.18, "Alumínio" = 0.14, "Eletrônica e compressores" = 0.33, "Embalagem, vidro e outros" = 0.08 }
+ipi = 0.0
+# verão: a venda para o varejo começa em setembro
+estacao = [1.60, 1.35, 0.98, 0.66, 0.48, 0.42, 0.45, 0.62, 1.05, 1.38, 1.40, 1.61]
+dia_das_maes = 1.00
+cobertura_estoque_dias = 50
+
+# ------------------------------------------------------------
+# SAZONALIDADE DO CONSUMO
+# Índice médio de 2023 a 2025 do volume de vendas de eletrodomésticos (IBGE, PMC, tabela 8883).
+# Novembro e dezembro ficam menores aqui porque Black Friday e Natal entram dia a dia, abaixo.
+# ------------------------------------------------------------
+[sazonalidade]
+indice_ibge = [0.969, 0.856, 0.963, 0.882, 1.002, 0.918, 0.974, 0.943, 0.930, 0.996, 1.305, 1.262]
+base_motor  = [0.960, 0.856, 0.940, 0.882, 0.930, 0.918, 0.974, 0.935, 0.910, 0.985, 1.010, 1.120]
+antecipacao_varejo_ini = 7    # o varejo compra da fábrica de 7 a 42 dias antes de vender
+antecipacao_varejo_fim = 42
+expoente_loja = 0.75          # Black Friday é mais forte no digital do que na loja física
+
+# ------------------------------------------------------------
+# CAMPANHAS DO VAREJO (premissa)
+# Desconto extra sobre o preço líquido, por canal. "ancora" é a data; "de" e "ate" são dias em volta dela.
+# A venda direta dá o desconto na data. O varejo recebe verba quando compra da fábrica para a data.
+# ------------------------------------------------------------
+[promocao]
+peso_categoria = { "Refrigeração" = 1.0, "Lavanderia" = 0.7, "Cocção" = 0.5, "Micro-ondas" = 0.6, "Lava-louças" = 0.7, "Air treatment" = 0.4 }
+
+[[promocao.campanha]]
+nome = "Compra do varejo para a Black Friday"
+ancora = "black_friday"
+de = -38
+ate = -3
+desconto = { "Varejo nacional" = 0.022, "Varejo regional" = 0.018, "Atacado" = 0.018, "Marketplace" = 0.020 }
+
+[[promocao.campanha]]
+nome = "Esquenta da Black Friday"
+ancora = "black_friday"
+de = -26
+ate = -5
+desconto = { "D2C" = 0.035, "Marketplace" = 0.025 }
+
+[[promocao.campanha]]
+nome = "Semana da Black Friday"
+ancora = "black_friday"
+de = -4
+ate = 3
+desconto = { "D2C" = 0.110, "Marketplace" = 0.070, "Varejo nacional" = 0.030, "Varejo regional" = 0.024, "Atacado" = 0.020 }
+
+[[promocao.campanha]]
+nome = "Natal"
+ancora = "natal"
+de = -18
+ate = -2
+desconto = { "D2C" = 0.025, "Marketplace" = 0.015 }
+
+[[promocao.campanha]]
+nome = "Saldão de janeiro"
+ancora = "ano_novo"
+de = 1
+ate = 9
+desconto = { "D2C" = 0.060, "Marketplace" = 0.040, "Varejo nacional" = 0.015, "Varejo regional" = 0.010 }
+
+[[promocao.campanha]]
+nome = "Semana do Consumidor"
+ancora = "consumidor"
+de = -5
+ate = 0
+desconto = { "D2C" = 0.055, "Marketplace" = 0.035 }
+
+[[promocao.campanha]]
+nome = "Compra do varejo para o Dia das Mães"
+ancora = "maes"
+de = -38
+ate = -7
+desconto = { "Varejo nacional" = 0.012, "Varejo regional" = 0.010, "Atacado" = 0.010 }
+
+[[promocao.campanha]]
+nome = "Dia das Mães"
+ancora = "maes"
+de = -14
+ate = 0
+desconto = { "D2C" = 0.035, "Marketplace" = 0.025 }
+
+[[promocao.campanha]]
+nome = "Semana do Brasil"
+ancora = "setembro"
+de = 0
+ate = 6
+desconto = { "D2C" = 0.040, "Marketplace" = 0.025 }
+
+[[promocao.campanha]]
+nome = "Dia do Cliente"
+ancora = "cliente"
+de = 0
+ate = 0
+desconto = { "D2C" = 0.050, "Marketplace" = 0.030 }
+
+# ------------------------------------------------------------
+# IMPOSTOS SOBRE VENDAS (simplificado; não usar para fins fiscais)
+# Referência: impostos foram 23,8% da receita após incentivos no 1S25 (ITR 2T25, nota 23).
+# 2027: PIS/Cofins dão lugar à CBS de 10,4% e ao IBS de 0,1%; IPI vai a zero fora da Zona Franca.
+# ------------------------------------------------------------
+[impostos]
+pis_cofins = 0.0925
+cbs_2027 = 0.104
+ibs_2027 = 0.001
+ano_virada = 2027
+reducao_manaus_federal = 0.80  # tributo federal efetivo dos produtos de Manaus em relação à regra geral
+credito_compras = 0.20         # imposto embutido nas compras de materiais, recuperado depois
+
+# ------------------------------------------------------------
+# CAIXA E BALANÇO (saldos de abertura inspirados no balanço da controladora em 31/12/2023)
+# ------------------------------------------------------------
+[caixa]
+caixa_abertura = 1285.0
+divida_abertura = 1240.0
+imobilizado_abertura = 1250.0
+outros_ativos_liquidos = 950.0
+prazo_risco_sacado = 180
+prazo_fornecedor_nacional = 120
+prazo_fornecedor_importado = 100
+mix_fornecedores = { risco_sacado = 0.55, nacional = 0.30, importado = 0.15 }
+prazo_servicos = 45
+prazo_garantia = 150
+materia_prima_dias = 34
+caixa_minimo = 950.0
+caixa_alvo = 1100.0
+caixa_teto = 1350.0             # só o que passa do teto no fim do mês amortiza dívida
+divida_piso = 700.0
+spread_divida = 0.016
+rendimento_caixa = 0.97        # % da Selic
+encargo_risco_sacado = 0.28    # parte da Selic cobrada sobre o saldo de risco sacado
+exposicao_cambial_liquida = 0.20
+aliquota_ir_efetiva = 0.24
+payout = 0.35
+capex = { "2023" = 210.0, "2024" = 236.0, "2025" = 320.0, "2026" = 360.0, "2027" = 340.0 }
+capex_padrao = 330.0
+# Fábrica: folha e depreciação são fixas; energia, manutenção e serviços (o resto) acompanham a produção.
+# Quando a produção não absorve o custo fixo, a diferença vira ociosidade no resultado do mês (CPC 16).
+depreciacao_na_manufatura = 0.19   # parte da depreciação no custo de manufatura padrão
+folha_na_manufatura = 0.58         # parte da folha no custo de manufatura padrão
+folha_fabrica = { "2023" = 385.0, "2024" = 392.0, "2025" = 392.0, "2026" = 405.0, "2027" = 418.0 }
+depreciacao_fabrica = { "2023" = 127.0, "2024" = 128.0, "2025" = 129.0, "2026" = 132.0, "2027" = 135.0 }
+crescimento_fabrica = 0.045
+perda_credito_normal = 0.0010  # sobre a receita líquida
+receita_sobre_faturado = 0.763 # receita líquida / nota faturada (ITR 2T25, nota 23)
+
+# ------------------------------------------------------------
+# RECUPERAÇÃO JUDICIAL DE CLIENTES (fatos públicos, valores proporcionais ao saldo simulado)
+# O saldo congelado continua na carteira, com provisão, até o seguro pagar ou a baixa.
+# ------------------------------------------------------------
+[[credito_evento]]
+data = 2024-06-14
+clientes = ["Novo Mundo"]
+parcela_congelada = 1.0
+parcela_provisionada = 1.0     # ITR 2T25, nota 5: provisão de R$ 22,1 mi em 2024
+recebimento_seguro = []
+baixa_em = 2025-06-30          # premissa: baixa contábil um ano depois
+a_vista_ate = 2024-09-30       # premissa: volta a vender com pagamento antecipado
+prazo_depois = 28
+limite_depois_mi = { "Novo Mundo" = 12.0 }
+nota = "Recuperação judicial do Novo Mundo"
+
+[[credito_evento]]
+data = 2026-08-17
+clientes = ["Casas Bahia", "Ponto (ex Via Varejo)"]
+parcela_congelada = 0.794      # R$ 635,9 mi sujeitos ao processo, de R$ 800,9 mi
+parcela_provisionada = 0.372   # provisão publicada de R$ 236,5 mi; o restante tinha seguro de crédito
+recebimento_seguro = [[2026-11-30, 0.45], [2027-03-31, 0.55]]   # premissa
+a_vista_ate = 2026-11-19       # premissa: embarque só com pagamento antecipado
+prazo_depois = 28              # premissa: prazo curto depois do novo limite com garantia
+limite_depois_mi = { "Casas Bahia" = 180.0, "Ponto (ex Via Varejo)" = 40.0 }
+atraso_antes_dias = 75         # sinais de aperto antes do pedido (premissa)
+atraso_antes_fracao = 0.30
+nota = "Recuperação judicial do Grupo Casas Bahia"

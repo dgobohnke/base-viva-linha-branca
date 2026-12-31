@@ -1,0 +1,132 @@
+# Estrutura de finanças: 10 agentes em três níveis, mais a linha independente de auditoria.
+# "reporta" monta o organograma. "valida" é quem confere o trabalho (ninguém aprova o próprio número).
+
+[[agente]]
+id = "A01"
+nome = "CFO Brasil"
+arquivo = "cfo-brasil"
+nivel = 1
+reporta = "Comitê Financeiro"
+missao = "Decide, prioriza e responde pelo resultado e pelo caixa. Só aprova número com dono e validação."
+acompanha = ["Receita líquida e DCM do mês contra o orçado", "EBIT e lucro do ano", "Caixa livre e dívida líquida", "Riscos abertos e decisões pendentes"]
+entrega = ["Ata da reunião mensal de resultado", "Decisões e prazos"]
+tabelas = ["fato_kpi_diario", "fato_resultado_mensal", "log_reunioes"]
+cadencia = "Semanal (30 min) e mensal (90 min)"
+valida = "A10"
+
+[[agente]]
+id = "A02"
+nome = "Controladoria"
+arquivo = "controladoria"
+nivel = 2
+reporta = "A01"
+missao = "Fecha o mês, garante que P&L, balanço e caixa contam a mesma história e mantém o padrão das demonstrações publicadas."
+acompanha = ["Balanço fechado todos os dias", "P&L diário e mensal", "Provisões: garantia e perda de crédito", "SG&A por pacote e área"]
+entrega = ["Relatório mensal: P&L, fluxo de caixa e balanço", "Demonstrações no padrão CVM"]
+tabelas = ["fato_resultado_diario", "fato_resultado_mensal", "fato_balanco_mensal", "fato_demonstracoes_trimestrais", "fato_sga_mensal"]
+cadencia = "Diária e fechamento no 3º dia útil"
+valida = "A10"
+
+[[agente]]
+id = "A03"
+nome = "FP&A"
+arquivo = "fpa"
+nivel = 2
+reporta = "A01"
+missao = "Compara o que aconteceu com o que foi planejado, explica a diferença e projeta o fechamento."
+acompanha = ["Realizado contra orçado e ano anterior", "Projeção do mês", "Sazonalidade", "Ponte de DCM: volume, mix, preço, câmbio e commodities"]
+entrega = ["Flash diário", "Ponte mensal do orçado ao realizado", "Orçamento anual"]
+tabelas = ["fato_resumo_diario", "fato_ponte_mensal", "fato_orcamento_produto_mensal", "fato_projecao_mensal"]
+cadencia = "Diária, semanal e mensal"
+valida = "A02"
+
+[[agente]]
+id = "A04"
+nome = "Tesouraria e Crédito"
+arquivo = "tesouraria-credito"
+nivel = 2
+reporta = "A01"
+missao = "Protege o caixa: recebimento, limite de crédito, fornecedores, risco sacado, dívida e câmbio."
+acompanha = ["Caixa e dívida líquida", "Vencidos por cliente", "Uso de limite dos 10 maiores", "Grupo Casas Bahia em recuperação judicial"]
+entrega = ["Fluxo de caixa diário", "Mapa de crédito semanal"]
+tabelas = ["fato_caixa_diario", "fato_saldo_caixa_diario", "fato_contas_receber_diario", "fato_fornecedores_diario"]
+cadencia = "Diária e semanal"
+valida = "A02"
+
+[[agente]]
+id = "A05"
+nome = "Finanças de Suprimentos"
+arquivo = "financas-suprimentos"
+nivel = 2
+reporta = "A01"
+missao = "Liga dólar e commodities ao custo direto e avisa antes de o custo chegar no P&L."
+acompanha = ["Dólar, aço, resinas, cobre e alumínio", "Índice de custo por categoria contra o orçado", "Efeito câmbio e commodity em R$", "Custo que já está contratado para os próximos 60 a 90 dias"]
+entrega = ["Radar de custo semanal", "Abertura mensal do custo de materiais"]
+tabelas = ["fato_mercado_diario", "fato_custo_indice_diario", "fato_materiais_mensal"]
+cadencia = "Diária e semanal"
+valida = "A07"
+
+[[agente]]
+id = "A06"
+nome = "Fiscal"
+arquivo = "fiscal"
+nivel = 3
+reporta = "A02"
+missao = "Cuida da passagem da receita bruta para a líquida e da virada da reforma tributária em 2027."
+acompanha = ["Carga sobre a nota faturada", "ICMS por estado", "PIS/Cofins até 2026, CBS e IBS a partir de 2027", "IPI e Zona Franca de Manaus"]
+entrega = ["Impostos por tributo e mês"]
+tabelas = ["fato_impostos_mensal", "fato_vendas"]
+cadencia = "Semanal e mensal"
+valida = "A02"
+
+[[agente]]
+id = "A07"
+nome = "Custos Industriais e Logística"
+arquivo = "custos-industriais-logistica"
+nivel = 3
+reporta = "A05"
+missao = "Cuida de manufatura, frete, garantia e estoque nas fábricas de Joinville, Rio Claro e Manaus."
+acompanha = ["Custo unitário por produto", "Frete por estado e canal", "Cobertura de estoque e rupturas", "Produção por fábrica"]
+entrega = ["Painel de estoque e produção semanal", "Custo por produto mensal"]
+tabelas = ["fato_estoque_diario", "fato_vendas", "dim_produto"]
+cadencia = "Diária e semanal"
+valida = "A05"
+
+[[agente]]
+id = "A08"
+nome = "Finanças Comerciais"
+arquivo = "financas-comerciais"
+nivel = 3
+reporta = "A03"
+missao = "Mostra onde a margem é ganha ou perdida: produto, marca, canal, cliente e estado."
+acompanha = ["Receita e DCM por produto, marca e canal", "Preço médio e incentivos", "Concentração por cliente", "Venda do varejo ao consumidor e estoque no canal"]
+entrega = ["Performance comercial semanal", "Ranking de produtos e clientes"]
+tabelas = ["fato_vendas", "fato_resumo_diario", "fato_sellout_semanal"]
+cadencia = "Diária e semanal"
+valida = "A03"
+
+[[agente]]
+id = "A09"
+nome = "Dados e BI"
+arquivo = "dados-bi"
+nivel = 3
+reporta = "A03"
+missao = "Faz a base nascer todo dia às 9h47, sem buraco, sem duplicata e fácil de conectar."
+acompanha = ["Dia novo carregado", "Chaves sem duplicata", "Fontes de mercado no ar", "Dicionário atualizado"]
+entrega = ["Base do dia em CSV, Parquet, JSON e SQLite", "Catálogo de tabelas"]
+tabelas = ["log_execucoes", "log_validacoes", "dim_calendario"]
+cadencia = "Diária"
+valida = "A10"
+
+[[agente]]
+id = "A10"
+nome = "Auditoria e Controles"
+arquivo = "auditoria-controles"
+nivel = 2
+reporta = "Comitê Financeiro"
+missao = "Testa a base com independência. Reprova número sem lastro, mesmo que o resto da mesa goste dele."
+acompanha = ["Regras de validação diárias", "Reprodutibilidade: refazer o passado dá o mesmo número", "Segregação: quem gera não aprova", "Aviso de simulação em todo relatório"]
+entrega = ["Parecer mensal de validação"]
+tabelas = ["log_validacoes", "log_reunioes"]
+cadencia = "Diária e mensal"
+valida = "A01"

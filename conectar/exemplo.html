@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo de conexão com a base viva</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; }
+  .aviso { background: #fff4d6; color: #5c4300; padding: 8px 12px; border-radius: 8px; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  td, th { padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent); text-align: right; }
+  td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+<h1>Base viva: exemplo de conexão</h1>
+<p class="aviso" id="aviso">Valores fictícios.</p>
+<p id="quando">Carregando…</p>
+<table><thead><tr><th>Indicador</th><th>Hoje</th><th>Farol</th></tr></thead><tbody id="kpis"></tbody></table>
+<h2>Receita líquida por mês, R$ milhões</h2>
+<table><thead><tr><th>Mês</th><th>Real</th><th>Orçado</th><th>DCM</th></tr></thead><tbody id="meses"></tbody></table>
+<script>
+// Troque o endereço se o repositório mudar de nome. Tudo que um primeiro dashboard precisa está neste arquivo.
+const FONTE = "https://raw.githubusercontent.com/dgobohnke/base-viva-linha-branca/dados/json/painel.json";
+const nf = (v, c = 1) => v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const mostra = { "%": v => nf(v * 100) + "%", "R$": v => "R$ " + nf(v / 1e6) + " mi", dias: v => nf(v) + " dias", itens: v => nf(v, 0) };
+function linha(alvo, celulas) {
+  const tr = document.createElement("tr");
+  celulas.forEach(x => { const td = document.createElement("td"); td.textContent = x; tr.append(td); });
+  document.getElementById(alvo).append(tr);
+}
+fetch(FONTE).then(r => r.json()).then(p => {
+  document.getElementById("aviso").textContent = p.aviso;
+  document.getElementById("quando").textContent = "Dados até " + p.data_base.split("-").reverse().join("/") + " · " + p.validacao;
+  p.indicadores.forEach(k => linha("kpis", [k.nome, mostra[k.unidade](k.valor), k.farol]));
+  const m = p.mensal;
+  const comDado = m.meses.map((mes, i) => i).filter(i => m.real[104][i] !== null).slice(-13);
+  comDado.forEach(i => {
+    const mes = m.meses[i];
+    linha("meses", [mes, nf(m.real[104][i] / 1e6), nf(m.orcado[104][i] / 1e6), nf(100 * m.real[206][i] / m.real[104][i]) + "%"]);
+  });
+}).catch(() => { document.getElementById("quando").textContent = "Não consegui ler a base agora. Confira o endereço em FONTE."; });
+</script>
+</body>
+</html>
