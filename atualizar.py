@@ -84,13 +84,24 @@ def relatorios(b, val, modo):
 
 def indice(selo, data_base):
     """Página de entrada dos relatórios, em HTML e Markdown."""
+    from motor.calendario import DIAS, MESES
     from motor.pagina import CSS, _e
+
+    def titulo(pasta, n):
+        if pasta == "mensal":
+            return f"{MESES[int(n[5:]) - 1].capitalize()} de {n[:4]}"
+        if pasta == "semanal":
+            ini = dt.date.fromisocalendar(int(n[:4]), int(n[6:]), 1)
+            return f"Semana {int(n[6:])} de {n[:4]} ({ini:%d/%m} a {ini + dt.timedelta(6):%d/%m})"
+        d = dt.date.fromisoformat(n)
+        return f"{d:%d/%m/%Y} · {DIAS[d.weekday()]}"
+
     grupos = [("Mensal: P&L, fluxo de caixa e balanço", "mensal"), ("Semanal: performance, crédito e custo", "semanal"), ("Diário: flash do dia", "diario")]
     h, m = [], []
-    for titulo, pasta in grupos:
+    for nome, pasta in grupos:
         nomes = sorted((p.stem for p in (REL / pasta).glob("*.html")), reverse=True)
-        h.append(f"<h2>{_e(titulo)}</h2><div class='bloco'><ul>" + "".join(f'<li><a href="{pasta}/{n}.html">{n}</a></li>' for n in nomes) + "</ul></div>")
-        m.append(f"\n## {titulo}\n\n" + "\n".join(f"* [{n}]({pasta}/{n}.md)" for n in nomes))
+        h.append(f"<h2>{_e(nome)}</h2><div class='bloco'><ul>" + "".join(f'<li><a href="{pasta}/{n}.html">{_e(titulo(pasta, n))}</a></li>' for n in nomes) + "</ul></div>")
+        m.append(f"\n## {nome}\n\n" + "\n".join(f"* [{titulo(pasta, n)}]({pasta}/{n}.md)" for n in nomes))
     (REL / "index.html").write_text(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de relatórios</title>'
                                     f"<style>{CSS}a{{color:var(--serie)}}</style></head><body><main><h1>Central de relatórios</h1><p class='sub'>Atualizada até {data_base:%d/%m/%Y}</p><p class='selo'>{_e(selo)}</p>{''.join(h)}</main></body></html>", encoding="utf-8")
     (REL / "README.md").write_text(f"# Central de relatórios\n\nAtualizada até {data_base:%d/%m/%Y}.\n\n> {selo}\n" + "\n".join(m) + "\n", encoding="utf-8")
