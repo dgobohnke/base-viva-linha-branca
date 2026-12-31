@@ -248,6 +248,6 @@ pauta = "Ligar a rotina diária."
 evidencia = "Ensaio da rotina com dois dias seguidos em ambiente limpo: 83 segundos na primeira carga e 68 no dia seguinte, com o passado intacto, 25 de 25 regras aprovadas e só 0,1 MB novo para enviar."
 decisoes = [
   { texto = "A rotina roda às 9h47 no GitHub. CSV, JSON e relatórios vão para o ramo dados; Parquet e SQLite, para a release base-diaria.", dono = "A09" },
-  { texto = "Se uma regra que bloqueia falhar, o dia não é publicado e os dashboards continuam com o dia anterior.", dono = "A10" },
+  { texto = "Se uma regra que bloqueia falhar, o dia não é publicado, os dashboards continuam com o dia anterior e o GitHub abre um aviso. Há nova tentativa às 12h47.", dono = "A10" },
   { texto = "Próximo passo: os dashboards.", dono = "A01" },
 ]

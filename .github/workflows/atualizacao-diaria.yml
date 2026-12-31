@@ -1,10 +1,11 @@
 name: Atualização diária da base
 
-# Todo dia às 9h47 de São Paulo (12h47 UTC). Também roda quando as premissas mudam
-# ou quando você aperta "Run workflow" na aba Actions.
+# Todo dia às 9h47 de São Paulo (12h47 UTC). Às 12h47 há uma segunda chance, que só trabalha se a primeira não publicou.
+# Também roda quando as premissas mudam ou quando você aperta "Run workflow" na aba Actions.
 on:
   schedule:
     - cron: "47 12 * * *"
+    - cron: "47 15 * * *"
   workflow_dispatch:
     inputs:
       relatorios:
@@ -22,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  issues: write          # abre um aviso se a rotina falhar
 
 concurrency:
   group: base-viva
@@ -32,7 +34,22 @@ env:
   RAMO: dados           # ramo onde a base e os relatórios são publicados
 
 jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    outputs:
+      pular: ${{ steps.situacao.outputs.pular }}
+    steps:
+      - name: Ver se o dia já foi publicado
+        id: situacao
+        run: |
+          ONTEM=$(TZ=America/Sao_Paulo date -d yesterday +%d/%m/%Y)
+          FEITO=$(curl -s "https://raw.githubusercontent.com/${{ github.repository }}/$RAMO/json/selo.json" | jq -r .message 2>/dev/null || true)
+          echo "Publicado até: ${FEITO:-nada ainda}. Esperado: $ONTEM."
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$FEITO" = "$ONTEM" ]; then echo "pular=sim" >> "$GITHUB_OUTPUT"; fi
+
   atualizar:
+    needs: conferir
+    if: needs.conferir.outputs.pular != 'sim'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -96,3 +113,13 @@ jobs:
           git commit -q -m "Base atualizada até $DIA"
           git push -q --force "$DESTINO" "$RAMO"                 # um único commit por dia: o ramo não acumula histórico
           echo "Publicado: $DIA"
+
+      - name: Avisar se algo falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ABERTOS=$(gh issue list --state open --search "Rotina diária falhou in:title" --json number --jq length)
+          if [ "$ABERTOS" = "0" ]; then
+            gh issue create --title "Rotina diária falhou" --body "A base não foi atualizada hoje. Os dashboards continuam com o último dia publicado. O que aconteceu: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi

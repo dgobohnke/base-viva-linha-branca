@@ -325,5 +325,5 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 **Decisões.**
 
 * A rotina roda às 9h47 no GitHub. CSV, JSON e relatórios vão para o ramo dados; Parquet e SQLite, para a release base-diaria. (dono: Dados e BI)
-* Se uma regra que bloqueia falhar, o dia não é publicado e os dashboards continuam com o dia anterior. (dono: Auditoria e Controles)
+* Se uma regra que bloqueia falhar, o dia não é publicado, os dashboards continuam com o dia anterior e o GitHub abre um aviso. Há nova tentativa às 12h47. (dono: Auditoria e Controles)
 * Próximo passo: os dashboards. (dono: CFO Brasil)
