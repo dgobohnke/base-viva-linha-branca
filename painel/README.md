@@ -40,7 +40,7 @@ A ideia é uma prateleira de loja em que a etiqueta mostra o resultado, não o p
 
 * **Letras:** Barlow Condensed 600 nos números e títulos, Lato no texto. Nada abaixo de 12 px.
 * **Marcas:** a barra na base de cada cartão diz quanto é de cada uma, com o percentual na ponta e o logo embaixo. O verde da Consul tem pouco contraste com o branco: nunca vai sem número e logo ao lado.
-* **Logo da Whirlpool:** só na frase que diz que os valores não são da companhia. Nunca no topo da página, para não parecer um resultado oficial.
+* **Logo da Whirlpool:** no topo e no bloco de marcas, sempre colado em "simulação não oficial" ou "valores fictícios". Nunca sozinho, na barra de navegação ou junto de um número, para a página não parecer um resultado oficial.
 * **Fotos:** de frente, fundo branco, apoiadas na base, recortadas por CSS. Categoria mostra o produto que mais vendeu no período.
 * **Ícones:** 24 px em moldura de 40. Arte menor que 48 px não entra: vira sigla.
 * **Cor com um significado só.** Alta de dólar não é boa nem ruim, então é escrita ("subiu", "caiu"); só o efeito no resultado ganha cor.

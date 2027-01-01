@@ -44,6 +44,7 @@ a{color:var(--azul);text-underline-offset:3px}
 /* ---------- abertura ---------- */
 .abre{padding-top:28px}
 .abre h1{font:600 56px/1.02 var(--num);letter-spacing:-.005em;text-wrap:balance}
+.cabeca{display:flex;justify-content:space-between;align-items:center;gap:36px}.insp{display:flex;align-items:center;gap:14px;flex:none;font-size:14px;line-height:1.4;color:var(--t2);text-align:right}.insp:empty{display:none}.insp .mk.pal{height:50px}
 .abre .sub{font-size:18px;color:var(--t2);margin-top:6px;max-width:100ch}
 .quando{font-size:14px;font-weight:700;color:var(--t2);margin-top:20px}
 .placar{display:grid;grid-template-columns:repeat(4,1fr);margin:8px 0 0;border-top:1px solid var(--linha)}
@@ -250,6 +251,7 @@ footer .cx{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer h5{f
 /* ---------- celular e tablet ---------- */
 @media(max-width:940px){.placar{grid-template-columns:1fr 1fr}.kpi+.kpi{padding-left:0;border-left:0}.kpi:nth-child(even){padding-left:20px;border-left:1px solid var(--linha);padding-right:0}.kpi:nth-child(n+3){border-top:1px solid var(--linha)}}
 @media(max-width:1080px){
+  .cabeca{display:block}.insp{text-align:left;margin-top:12px}
   .duas,.d75,.d57,.mapa{grid-template-columns:minmax(0,1fr);gap:0}.mapa{gap:22px}.duas>.bloco+.bloco{margin-top:48px}
   .decs{grid-template-columns:1fr;gap:32px}footer .cx{grid-template-columns:1fr;gap:24px}
   .prat{grid-template-columns:repeat(12,1fr);row-gap:26px}.vao{grid-column:span 3}.vao:nth-child(-n+3){grid-column:span 4}
@@ -262,7 +264,7 @@ footer .cx{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer h5{f
   .nav{height:auto;padding:4px 16px 6px}
   .nav{justify-content:space-between;gap:0}.nav a{font-size:18px;padding:8px 2px;gap:6px;flex:none}.nav a i{width:22px;height:22px;font-size:15px}
   .nav .per{display:none}.per-dentro{display:block}.aviso span:last-child{display:none}
-  .abre{padding-top:22px}.abre h1{font-size:38px}.abre .sub{font-size:16px}
+  .abre{padding-top:22px}.abre h1{font-size:38px}.abre .sub{font-size:16px}.insp{margin-top:14px}.insp .mk.pal{height:40px}
   .quando{margin-top:16px}.kpi{padding:12px 12px 12px 0}.kpi:nth-child(even){padding-left:14px}
   .kpi .v{font-size:34px}.kpi .v small{font-size:18px;margin-left:4px}.kpi .d{font-size:13px}
   .cap{padding-top:48px}.cap>header h2{font-size:29px;gap:10px}.cap>header h2 i{width:36px;height:36px;border-radius:8px}.cap>header p{font-size:18px}.cap>header{margin-bottom:22px}

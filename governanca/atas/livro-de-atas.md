@@ -470,4 +470,5 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 
 * Cada cartão tem um pé branco com a parte de cada marca. Produto, que é de uma marca só, leva o logo ao lado do nome. (dono: Head de Marketing e Comunicação Interna)
 * O logo da Whirlpool não vai no topo, para a página não parecer um resultado oficial. Fica só na frase que diz que os valores não são da companhia. (dono: Head de Marketing e Comunicação Interna)
+* Revisto no mesmo dia, a pedido do Diego: o logo da Whirlpool também abre a página, colado em simulação não oficial. Nunca aparece sozinho. (dono: Head de Marketing e Comunicação Interna)
 * Bloco novo no capítulo 1: com que marcas vendemos. (dono: Head de Marketing e Comunicação Interna)

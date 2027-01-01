@@ -41,6 +41,9 @@ const icone=(c,cls='')=>{const [nome,,dom]=CLI[c],u=window.PAINEL?(PAINEL.icones
 /* marcas: logo e cor vêm de config/imagens.csv. Sem logo, aparece o nome */
 const MARCA=C.marcas.map((m,i)=>{const [u,cor,w,h]=(C.marcas_img||[])[i]||[];return {nome:m,cor:cor||['#5f93e6','#17365d'][i]||'#8793a3',u:u&&(window.PAINEL?PAINEL.marcas&&PAINEL.marcas[m]:u),w,h}});
 const logo=(u,nome,w,h)=>u?`<img class="mk${w/h>2.6?' pal':''}" alt="${esc(nome)}" src="${esc(u)}" width="${w}" height="${h}" data-nome="${esc(nome)}" decoding="async">`:`<b class="mk-n">${esc(nome)}</b>`,marca=i=>logo(MARCA[i].u,MARCA[i].nome,MARCA[i].w,MARCA[i].h);
+/* companhia que inspirou a simulação: o logo nunca aparece sem "não oficial" ou "valores fictícios" ao lado */
+const cia=(c=>c?logo(window.PAINEL?PAINEL.marcas&&PAINEL.marcas[c[0]]:c[1],c[0],c[2],c[3]):'')(C.companhia);
+if(cia)$('#insp').innerHTML=`<span>Simulação não oficial,<br>inspirada na</span>${cia}`;
 /* uma barra só, dividida entre as marcas: a parte de cada uma na ponta e o logo embaixo */
 const divide=(s,rot='')=>{const T=soma(s),k=s.map((v,i)=>[v,i]).filter(x=>x[0]>0);if(!(T>0)||s.some(v=>v<0))return '';const q=s.map(v=>Math.round(100*v/T)),d=100-soma(q);q[s.indexOf(Math.max(...s))]+=d;
   return `<div class="dm"${rot?` data-t="${esc(`${rot}\n${k.map(([v,i])=>`${MARCA[i].nome}: ${rs(v)}, ${pc(v,T)}`).join('\n')}`)}"`:''}><div class="lb">${k.map(([v,i],j)=>`<b style="order:${j?2:0}">${q[i]<1?'&lt;1':q[i]>99&&k.length>1?'&gt;99':q[i]}%</b>`).join('')}<div class="bm">${k.map(([v,i])=>`<i style="flex:${(v/T).toFixed(4)};background:${MARCA[i].cor}"></i>`).join('')}</div></div><div class="lm">${k.map(x=>marca(x[1])).join('')}</div></div>`};
@@ -89,7 +92,7 @@ function prateleira(){const T=X.k.receita[0];
 /* ---------- 1. marcas ---------- */
 function marcas(){const M=X.marca,T=soma(M.map(x=>x[0])),k=M.map((x,i)=>i).filter(i=>M[i][0]>0),c=C.companhia;
   $('#marcas').innerHTML=`<div class="bm">${k.map(i=>`<i style="flex:${(M[i][0]/T).toFixed(4)};background:${MARCA[i].cor}"></i>`).join('')}</div>${k.map(i=>{const [r,m,d,or,,,a]=M[i];return `<div class="mc"><div class="lg">${marca(i)}</div><div><b class="v">${rs(r)}</b><p>${pc(r,T,0)} da receita<br>${varp(r,or)} contra o orçado${a?`<br>${varp(r,a)} contra ${per.antes}`:''}</p><p>Margem bruta <b>${pc(m,r)}</b><br>DCM <b>${pc(d,r)}</b></p></div></div>`}).join('')}`;
-  $('#n-companhia').innerHTML=c?`${logo(window.PAINEL?PAINEL.marcas&&PAINEL.marcas[c[0]]:c[1],c[0],c[2],c[3])}<span>A ${esc(c[0])} é a dona das duas marcas e a inspiração desta simulação. <b>Os valores são fictícios, criados a partir de dados públicos: não são resultados da companhia.</b></span>`:''}
+  $('#n-companhia').innerHTML=c?`${cia}<span>A ${esc(c[0])} é a dona das duas marcas e a inspiração desta simulação. <b>Os valores são fictícios, criados a partir de dados públicos: não são resultados da companhia.</b></span>`:''}
 
 /* ---------- 1. de cada R$ 100 (ano fechado) ---------- */
 function cem(){const L=F.cem,g=L.slice(0,-1),res=L[L.length-1][1],T=Math.max(100,soma(g.map(x=>x[1]))),CO=['#17365d','#3a5a85','#6482aa','#8fa7c6','#c3cfe0','#a8123a'];
