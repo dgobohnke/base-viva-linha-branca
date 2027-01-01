@@ -448,3 +448,26 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 * Publicar. O desvio fica colado no valor que ele compara, e a DCM abaixo de 2% é escrita como baixa. (dono: Executivo de Commercial Finance)
 * O painel só é gravado se categoria, marca, canal, cliente, estado, matriz, pontes, fitas e quadro do ano somarem o todo. (dono: Auditoria e Controles)
 * Fato público sobre empresa real leva fonte e data. O resto é dito como simulado. (dono: Head de Marketing e Comunicação Interna)
+
+
+## R21 · Logos e cores das marcas
+
+01/01/2027 · Head de Marketing e Comunicação Interna
+
+**Pauta.** Pedido do Diego: usar o logo e a cor de cada marca e deixar claro o que são as barrinhas na base dos cartões.
+
+**O que os números mostraram.** Cores tiradas dos logos enviados: Brastemp #df4e11 e Consul #85cb24. O vermelho de ruim se confundia com o laranja e virou carmim. Números do bloco de marcas conferidos contra a base. Identidade visual aprovada de novo, nota 8,5, com dois acertos feitos antes de publicar.
+
+
+**Debate.**
+
+* Head de Marketing e Comunicação Interna: A barra agora se explica sozinha: percentual, cor e logo no próprio cartão.
+* Head de Marketing e Comunicação Interna: O logo da Brastemp no cartão mal se lê. Precisa ter a largura do da Consul.
+* Head de Marketing e Comunicação Interna: Na frase da Whirlpool, dizer só fictícios não basta. A receita é ancorada em balanços públicos, e isso precisa estar escrito.
+
+
+**Decisões.**
+
+* Cada cartão tem um pé branco com a parte de cada marca. Produto, que é de uma marca só, leva o logo ao lado do nome. (dono: Head de Marketing e Comunicação Interna)
+* O logo da Whirlpool não vai no topo, para a página não parecer um resultado oficial. Fica só na frase que diz que os valores não são da companhia. (dono: Head de Marketing e Comunicação Interna)
+* Bloco novo no capítulo 1: com que marcas vendemos. (dono: Head de Marketing e Comunicação Interna)

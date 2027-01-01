@@ -24,5 +24,5 @@ Base de dados simulada de uma fabricante de linha branca no Brasil, atualizada t
 * Incluir um evento (cliente quebrou, greve, reajuste): nova linha em `config/eventos.csv`. Use `afeta_total` 1 para mudar o total e 0 para só redistribuir a venda.
 * Saiu balanço novo na CVM: incluir o trimestre em `[receita.ancora]` e em `config/publicado_cvm.csv`.
 * Mudar o painel: edite `motor/painel_executivo.py` (números e frases) ou `painel/` (desenho), rode `python -m motor.painel_executivo` e abra `painel/` num servidor local com `dados/json/painel_executivo.json` copiado para `painel/dados.json`. Ao mexer em CSS ou JS, aumente o `?v=N` no `index.html`. Se as partes não somarem o todo, o arquivo não é gravado.
-* Entrou produto ou cliente: incluir a foto ou o domínio em `config/imagens.csv`. Sem isso, a página mostra o código ou a sigla.
+* Entrou produto, cliente ou marca: incluir a foto, o domínio ou o logo com a cor em `config/imagens.csv`. Sem isso, a página mostra o código, a sigla ou o nome.
 * Virou o ano: conferir `[orcamento.AAAA]`, `[sga]` e `[caixa] capex` no `premissas.toml`. Sem isso, valem as regras padrão.

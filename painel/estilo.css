@@ -7,10 +7,8 @@
   --linha:#dbe1e9;
   --leve:#f4f6fa;
   --azul:#1554ca;             /* realizado, total, mapa */
-  --bras:#6a2fb0;             /* Brastemp */
-  --cons:#1e85ad;             /* Consul */
   --bom:#13693f;              /* com ▲ */
-  --ruim:#b32700;             /* com ▼ */
+  --ruim:#a8123a;             /* com ▼; carmim, para não confundir com o laranja da Brastemp */
   --orc:#8793a3;              /* orçado: só contorno */
   --num:"Barlow Condensed","Arial Narrow",sans-serif;
   --txt:Lato,"Segoe UI",Arial,sans-serif;
@@ -104,6 +102,17 @@ a{color:var(--azul);text-underline-offset:3px}
   @keyframes sobe{from{opacity:0;transform:translateY(-22px)}}
   @keyframes etiqueta{from{opacity:0;transform:rotateX(70deg)}}
 }
+
+/* ---------- marcas: logo, barra dividida e bloco do capítulo 1 ---------- */
+.mk{display:inline-block;height:var(--mk,22px);width:auto;vertical-align:middle;flex:none}.mk.pal{height:calc(var(--mk,22px)*.66)}   /* placa e palavra com o mesmo peso */
+.mk-n{font-weight:700}
+.bm{display:flex;gap:2px;height:8px}.bm i{border-radius:2px;min-width:3px}.bm i:first-child{border-radius:4px 2px 2px 4px}.bm i:last-child{border-radius:2px 4px 4px 2px}.bm i:only-child{border-radius:4px}
+.lb{display:flex;align-items:center;gap:6px;font:600 15px/1 var(--num);color:var(--tinta)}.lb b{font-weight:600}.lb .bm{flex:1;order:1}
+.lm{display:flex;justify-content:space-between;align-items:center;margin-top:5px;min-height:var(--mk,22px)}
+.marcas{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}.marcas .bm{grid-column:1/-1;height:14px}
+.mc{display:grid;grid-template-columns:130px minmax(0,1fr);gap:0 24px;align-items:start;--mk:60px}.mc .lg{display:flex;align-items:center;height:60px}.mc .mk.pal{height:33px}
+.mc .v{font:600 32px/1 var(--num);display:block}.mc>div:last-child{display:grid;grid-template-columns:auto 1fr;gap:4px 28px}.mc .v{grid-column:1/-1}.mc p{font-size:14px;line-height:1.5;color:var(--t2)}.mc p>b{color:var(--tinta)}
+.cia{display:flex;align-items:center;gap:12px;--mk:34px;font-size:14px;line-height:1.45;color:var(--t2);margin-top:22px;padding-top:14px;border-top:1px solid var(--linha)}.cia .mk.pal{height:34px}.cia:empty{display:none}.cia b{color:var(--tinta)}
 
 /* ---------- cada R$ 100 ---------- */
 .cem{position:relative;padding:34px 0 0}
@@ -215,7 +224,12 @@ footer .cx{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer h5{f
 .kd-card.sub{min-height:84px}.kd-card.sub .t{font-size:20px}
 .kd-card.st{background:var(--tinta);border-color:var(--tinta)}.kd-card.tt{background:var(--azul);border-color:var(--azul)}
 .kd-card.st *,.kd-card.tt *{color:#fff}.kd-card.st .p,.kd-card.tt .p,.kd-card.st .dv,.kd-card.tt .dv{opacity:.86}
-.kd-sb,.kd-card.sub .kd-sb{height:6px;font-size:0;margin:8px 0 0;border-radius:3px}.kd-card.st .kd-sb,.kd-card.tt .kd-sb{box-shadow:0 0 0 1.5px #fff}
+.ler{display:flex;align-items:center;gap:12px;margin:2px 0 14px;font-size:15px;line-height:1.75;color:var(--t2);--mk:22px}.ler>.bm{width:56px;flex:none;height:10px}.ler b{color:var(--tinta)}.ler .mk{margin:0 2px;position:relative;top:-1px}
+/* pé branco do cartão: a parte de cada marca, com o logo na ponta da barra */
+.kd-card{overflow:hidden}.kd-card .dm{margin:auto -10px -11px;padding:7px 9px 8px;border-top:8px solid transparent;background:#fff padding-box;--mk:23px}.kd-card .bm{height:10px}.kd-card .mk.pal{height:11.5px}
+.kd-gb .dm{margin:14px 0 16px;--mk:24px}.kd-gb .lb{font-size:18px;gap:10px}.kd-gb .dm .bm{height:12px}.kd-tops h3{display:flex;align-items:center;gap:8px;min-height:24px;--mk:24px}
+.kd-fam .tx .mk{display:block;margin-top:5px;--mk:19px}
+.kd-card.st .dm *,.kd-card.tt .dm *{color:var(--tinta)}
 .kd-tl{font:600 22px/1 var(--num);text-transform:none}
 .kd-card.sel,.kd-card:focus-visible{outline:3px solid #ffb000}
 .so1 .kd-flt{display:none}
@@ -258,6 +272,7 @@ footer .cx{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer h5{f
   .ficha{padding:14px}.ficha .nums b{font-size:24px}.ficha .lider{grid-template-columns:1fr}
   table.t{font-size:14px}table.t td,table.t th{padding-left:5px;padding-right:5px}
   .clis{grid-template-columns:1fr}
+  .marcas{gap:16px}.mc{display:block;--mk:42px}.mc .lg{height:42px;margin-bottom:12px}.mc .mk.pal{height:27px}.mc>div:last-child{display:block}.mc .v{font-size:29px}.mc p{margin-top:5px}.cia{align-items:flex-start;gap:14px;--mk:30px}.cia .mk.pal{height:30px}
   .ponte{font-size:14px;gap:0 10px}.ponte .l{max-width:112px}.ponte .c b{font-size:17px}
   .cst>div{grid-template-columns:minmax(0,1fr) 72px 84px;gap:8px}.cst svg{width:72px}
   .div .ln{grid-template-columns:92px minmax(0,1fr);font-size:14px}.div .ln b{font-size:20px}
@@ -270,6 +285,6 @@ footer .cx{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer h5{f
   .kd-tl{background:var(--azul)!important;padding:8px 10px}
   .kd-fam{flex-direction:column;align-items:flex-start;gap:3px;font-size:17px;justify-content:center;box-shadow:-16px 0 0 #fff,8px 0 8px -8px #17365d33}
   .kd-fam .car{margin:0}.kd-fam.sub{padding-left:0;font-size:13px}.kd-fam.sub .th{display:none}.kd-fam .th{width:34px;height:42px}
-  .kd-lin{grid-template-columns:92px 1fr 96px}.kd-gb{padding:14px}.kd-gh{padding:12px 14px;flex-wrap:wrap}
+  .kd-kpis{grid-template-columns:1fr 1fr}.kd-lin{grid-template-columns:92px 1fr 96px}.kd-gb{padding:14px}.kd-gh{padding:12px 14px;flex-wrap:wrap}
 }
 @media print{.barra{position:static}.nav{display:none}.cap{break-before:page}}

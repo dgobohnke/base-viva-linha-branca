@@ -205,6 +205,16 @@ class Painel:
         por = "o frete pesa" if pesa("custo_logistica") else "a garantia pesa" if pesa("custo_garantia") else "frete e garantia somados pesam"
         fr["mapa"] = (f"O {a} tem a maior margem bruta ({pa}) e a menor DCM ({pb}), porque {por} mais lá." if a == b else
                       f"O {a} tem a maior margem bruta ({pa}). Depois de frete e garantia, a menor DCM é do {b} ({pb}).") + f" São Paulo sozinho faz {pct(sp, 0)} da receita."
+        # marcas: quem vende mais produtos e quem vende mais caro (peças de reposição ficam fora da conta)
+        mr = [x[0] for x in o["marca"]]
+        z = v[~v["k"].isin([i for i, n in enumerate(self.rot) if n == "Peças de reposição"])].groupby("ma")[["r", "q"]].sum()
+        ld = int(np.argmax(mr))
+        fr["marcas"] = ("As duas dividem a receita quase ao meio." if len(mr) == 2 and mr[ld] < 0.53 * sum(mr) else f"A {self.marcas[ld]} faz {pct(mr[ld] / sum(mr), 0)} da receita.")
+        if len(z) == 2 and (z["q"] > 0).all():
+            x, y = z["q"].idxmax(), (z["r"] / z["q"]).idxmax()
+            un = lambda i: f"{z.at[i, 'q'] / 1e6:.1f} milhões".replace(".", ",") if z.at[i, "q"] >= 1.95e6 else f"{z.at[i, 'q'] / 1e3:,.0f} mil".replace(",", ".")
+            pm = lambda i: f"R$ {z.at[i, 'r'] / z.at[i, 'q']:,.0f}".replace(",", ".")
+            fr["marcas"] += f" A {self.marcas[x]} vende mais produtos ({un(x)} contra {un(1 - x)}) e " + (f"a {self.marcas[y]}, mais caro" if y != x else "mais caro") + f": {pm(y)} por produto, em média, contra {pm(1 - y)}."
         # clientes
         c = self.cli["cliente"].tolist()
         rj = [c.index(n) for n in GRUPO_RJ if n in c]
@@ -224,7 +234,7 @@ class Painel:
                     f"{tudo} receita e na DCM." if q1 > 1 and q2 > 1 else (f"{pct(q1, 0)} do que faltou na" if q1 <= 1 else tudo) + " receita" + (f" e {pct(q2, 0)} do que faltou na DCM." if 0 < q2 <= 1 else "."))
         # matriz: onde vende sem ganhar
         g = v.groupby(["k", "ca"])[["r", "m", "d"]].sum()
-        z = g[(g["d"] / g["r"] < 0.02) & (g["r"] > 0)]
+        z = g[((g["d"] / g["r"]).round(3) < 0.02) & (g["r"] > 0)]                     # pelo número que a tela mostra, com uma casa
         ch = [(n, x[2] / x[0], x[0] / x[3] - 1) for n, x in zip(self.canais, o["canal"]) if x[0] and x[3]]
         n, dc, dv = min(ch, key=lambda x: x[1])
         fr["matriz"] = f"{NOME_CANAL.get(n, n)} tem a menor DCM entre os canais ({pct(dc)}) e " + (f"foi o único acima do orçado ({pct(dv, 0, True)})." if dv > 0.005 and sum(x[2] > 0.005 for x in ch) == 1 else f"vendeu {pct(abs(dv), 0)} {'acima' if dv > 0 else 'abaixo'} do orçado.")
@@ -490,6 +500,8 @@ class Painel:
             i = im.get(("produto", x.sku))
             pr.append([x.sku, x.descricao, self.marcas.index(x.marca), self.cats.index(x.categoria), x.subcategoria, *([i["endereco"], *(float(i[c]) for c in ("x0", "y0", "x1", "y1"))] if i else [""])])
         return {"categorias": [[NOME.get(n, n), f] for n, f in self.t["dim_categoria"].sort_values("ordem")[["categoria", "fabrica"]].itertuples(index=False)], "marcas": self.marcas, "canais": self.canais,
+                "marcas_img": [[x["endereco"], x["cor"], int(x["x1"]), int(x["y1"])] if (x := im.get(("marca", n))) else [] for n in self.marcas],
+                "companhia": next(([x["chave"], x["endereco"], int(x["x1"]), int(x["y1"])] for (t, _), x in im.items() if t == "companhia"), None),
                 "produtos": pr, "clientes": [[x.cliente, self.canais.index(x.canal), im.get(("cliente", x.cliente), {}).get("endereco", ""), x.grupo_economico if qg[x.grupo_economico] > 1 and x.grupo_economico not in ("Venda própria", "Diversos") else ""]
                                             for x in self.cli.itertuples()],
                 "ufs": {u: [x.estado, x.regiao] for u, x in self.uf.iterrows()}}

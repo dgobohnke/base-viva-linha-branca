@@ -1,126 +1,129 @@
-tipo,chave,endereco,x0,y0,x1,y1,pagina
-produto,BRM46,https://brastemp.vteximg.com.br/arquivos/ids/282427/01_Brastemp_Geladeira_BRM46MK_Imagem_Frontal.jpg,0.344,0.052,0.658,0.946,https://www.brastemp.com.br/geladeira-brastemp-frost-free-inox-385l/p
-produto,BRM52,https://brastemp.vteximg.com.br/arquivos/ids/285748/01_Brastemp_Geladeira_BRM52MB_Imagem_Frontal.jpg,0.35,0.052,0.65,0.948,https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-branca-462l/p
-produto,BRM60,https://brastemp.vteximg.com.br/arquivos/ids/296058/01_Brastemp_Geladeira_BRM60AK_Imagem_Frontal_Fechada.jpg,0.334,0.066,0.664,0.932,https://www.brastemp.com.br/geladeira-inteligente-brastemp-frost-free-duplex-476-litros-cor-inox-brm60ak/p
-produto,BRM62,https://brastemp.vteximg.com.br/arquivos/ids/286631/01_Brastemp_Geladeira_BRM62AK_Imagem_Frontal_3.jpg,0.342,0.064,0.658,0.936,https://www.brastemp.com.br/geladeira-inteligente-brastemp-b-smart-frost-free-duplex-512l-inox-brm62ak/p
-produto,BRE66,https://brastemp.vteximg.com.br/arquivos/ids/286712/01_Brastemp_Geladeira_BRE66AK_Imagem_Frontal.jpg,0.34,0.062,0.658,0.938,https://www.brastemp.com.br/geladeira-inteligente-b--smart-brastemp-frost-free-inverse-500-litros-cor-inox-bre66ak/p
-produto,BRE68,https://brastemp.vteximg.com.br/arquivos/ids/288221/01_Brastemp_Geladeira_BRE68AE_Imagem_Frontal.jpg,0.34,0.062,0.658,0.938,https://www.brastemp.com.br/geladeira-inteligente-brastemp-b-smart-frost-free-inverse-477l-black-inox-bre68ae/p
-produto,BRO78,https://brastemp.vteximg.com.br/arquivos/ids/300106/01_Brastemp_Geladeira_BRO78AK_Frontal.jpg,0.36,0.128,0.64,0.898,https://www.brastemp.com.br/geladeira-inteligente-b-smart-brastemp-frost-free-3-portas-486-litros-cor-inox---bro78ak/p
-produto,BRO88,https://brastemp.vteximg.com.br/arquivos/ids/299971/01_Brastemp_Geladeira_BRO88AK.jpg,0.334,0.128,0.666,0.898,https://www.brastemp.com.br/geladeira-inteligente-b-smart-brastemp-frost-free-3-portas-french-door-630-litros-cor-inox-bro88ak/p
-produto,BVR28,https://brastemp.vteximg.com.br/arquivos/ids/271958/Brastemp_Freezer_BVR28PK_Imagem_Frontal_1.jpg,0.342,0.07,0.66,0.934,https://www.brastemp.com.br/freezer-vertical-flex-frost-free-brastemp-1/p
-produto,BRA08,https://brastemp.vteximg.com.br/arquivos/ids/279195/Brastemp_Compactos_BRA08ME_Imagem_Frontal_1.jpg,0.27,0.116,0.73,0.882,https://www.brastemp.com.br/frigobar-brastemp-retro-classic-black-bra08me/p
-produto,CRA30,https://consul.vteximg.com.br/arquivos/ids/290025/01_Consul_Geladeira_CRA30MB_Imagem_Frontal_Frontal_png_5.png,0.326,0.08,0.662,0.934,https://www.consul.com.br/geladeira-degelo-seco-263-litros-cra30mb/p
-produto,CRB36,https://consul.vteximg.com.br/arquivos/ids/289972/01_Consul_Geladeira_CRB36MB_Imagem_Frontal_1.jpg,0.324,0.092,0.666,0.934,https://www.consul.com.br/geladeira-frost-free-297-litros-consul-com-painel-externo/p
-produto,CRB39,https://consul.vteximg.com.br/arquivos/ids/289830/01_Consul_Geladeira_CRB39MK_Imagem_Frontal_1.jpg,0.344,0.096,0.652,0.93,https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p
-produto,CRD37,https://consul.vteximg.com.br/arquivos/ids/284460/01_Consul_Geladeira_CRD37MB_Imagem_Frontal.jpg,0.34,0.08,0.652,0.94,https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb/p
-produto,CRM40,https://consul.vteximg.com.br/arquivos/ids/290450/01_Consul_Geladeira_CRM40MK_Imagem_Frontal.jpg,0.338,0.066,0.66,0.958,https://www.consul.com.br/geladeira-frost-free-duplex-inox-consul-crm40mk/p
-produto,CRM44,https://consul.vteximg.com.br/arquivos/ids/293247/01_Consul_Geladeira_CRM44MK_Imagem_Frontal_1.png,0.35,0.072,0.644,0.95,https://www.consul.com.br/geladeira-frost-free-duplex-consul-crm44mk/p
-produto,CRM50,https://consul.vteximg.com.br/arquivos/ids/285251/Consul_Geladeira_CRM50MK_Imagem_Frontal.jpg,0.32,0.052,0.68,0.95,https://www.consul.com.br/geladeira-frost-free-412-litros-inox-consul-compartimentos-removiveis-crm50mk/p
-produto,CRM56,https://consul.vteximg.com.br/arquivos/ids/290335/01_Consul_Geladeira_CRM56MK_Imagem_Frontal_1.jpg,0.334,0.06,0.666,0.952,https://www.consul.com.br/geladeira-frost-free-duplex-inox-consul-crm56mk/p
-produto,CRE45,https://consul.vteximg.com.br/arquivos/ids/274163/Consul_Geladeira_CRE45MB_Imagem_Frontal_1.jpg,0.352,0.066,0.648,0.952,https://www.consul.com.br/geladeira-consul-frost-free-duplex-com-freezer-embaixo-cre45mb/p
-produto,CHA31,https://consul.vteximg.com.br/arquivos/ids/296377/01_Consul_Freezer_CHA31MB_Imagem.jpg,0.158,0.15,0.856,0.882,https://www.consul.com.br/freezer-horizontal-consul-307-litros-branco-cha31mb/p
-produto,CHB53,https://consul.vteximg.com.br/arquivos/ids/296235/Consul_Freezer_CHB53MB_Imagem_Frontal_6.jpg,0.124,0.272,0.878,0.798,https://www.consul.com.br/freezer-horizontal-528-litros-consul-branco-chb53mb/p
-produto,CVU20,https://consul.vteximg.com.br/arquivos/ids/296301/Consul_Freezer_CVU20MB_Imagem_Frontal_2.png,0.354,0.072,0.64,0.94,https://www.consul.com.br/freezer-vertical-189-litros-consul-cvu20-com-espaco-extra/p
-produto,CVU30,https://consul.vteximg.com.br/arquivos/ids/296451/01_Consul_Freezer_CVU30MB_Imagem_Frontal_2.png,0.344,0.09,0.648,0.914,https://www.consul.com.br/freezer-vertical-293-litros-consul-cvu30mb/p
-produto,CRC08,https://consul.vteximg.com.br/arquivos/ids/290286/01_Consul_Compactos_CRC08MB.jpg,0.17,0.07,0.83,0.936,https://www.consul.com.br/frigobar-consul-branca-com-gaveta-multiuso-crc08mb/p
-produto,CRC12,https://consul.vteximg.com.br/arquivos/ids/290237/01-Consul_Compactos_CRC12MB_Imagem_Frontal_6.jpg,0.276,0.102,0.722,0.896,https://www.consul.com.br/frigobar-consul-branco-com-gaveta-multiuso-crc12mb/p
-produto,BWF14,https://brastemp.vteximg.com.br/arquivos/ids/300409/01_Brastemp_Lavadora_BWF14AB_Imagem_Frontal.jpg,0.26,0.098,0.742,0.892,https://www.brastemp.com.br/maquina-de-lavar-brastemp-14kg-branca-com-smart-sensor-e-design-compacto/p
-produto,BWF16,https://brastemp.vteximg.com.br/arquivos/ids/287843/Brastemp_Lavadora_BWF16A9_Imagem_Frontal_jpg.jpg,0.234,0.066,0.766,0.94,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-cinza-platinum-bwf16a9/p
-produto,BWF18,https://brastemp.vteximg.com.br/arquivos/ids/292732/01-Brastemp_Lavadora_BWF18AB_Imagem_Frontal_frontal.jpg,0.248,0.076,0.776,0.934,https://www.brastemp.com.br/maquina-de-lavar-brastemp-18kg-branca-com-ciclo-tira-manchas-advanced-e-ciclo-antibolinha-bwf18ab/p
-produto,BWY16,https://brastemp.vteximg.com.br/arquivos/ids/292864/Brastemp_Lavadora_BWY16A9_Imagem_Detalhe_1.jpg,0.23,0.062,0.764,0.974,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-cinza-platinum-com-tecnologia-flex-wash-e-ciclo-tira-manchas-advanced-bwy16a9/p
-produto,BWD16,https://brastemp.vteximg.com.br/arquivos/ids/294175/Brastemp_Lavadora_BWD16A9_Imagem_Frontal_2.jpg,0.228,0.05,0.772,0.944,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-titanio-com-tecnologia-double-wash-e-ciclo-tira-manchas-advanced-bwd16a9/p
-produto,BW17L,https://brastemp.vteximg.com.br/arquivos/ids/292908/01-Brastemp_Lavadora_BW17LTA_Imagem_Frontal.jpg,0.202,0.052,0.798,0.96,https://www.brastemp.com.br/maquina-de-lavar-brastemp-17kg-cinza-platinum-com-design-infinity-e-soft-close-bw17lta/p
-produto,BWR12,https://brastemp.vteximg.com.br/arquivos/ids/290701/01_Brastemp_Lavadora_BWR12BB_Imagem_Frontal.jpg,0.23,0.05,0.778,0.95,https://www.brastemp.com.br/maquina-de-lavar-brastemp-12kg-branca-agua-quente-com-ciclo-tira-manchas-pro-e-smart-sensor-bwr12bb/p
-produto,BNF12,https://brastemp.vteximg.com.br/arquivos/ids/302773/01_Brastemp_Lavadora_BNF12AF.jpg,0.248,0.118,0.782,0.826,https://www.brastemp.com.br/lavadora-brastemp-12kg-com-lavagem-inteligente-b--smart-cinza-platinum-brastemp-bnf12af/p
-produto,BSI10,https://brastemp.vteximg.com.br/arquivos/ids/287252/Brastemp_Secadora_BSI10BB_E-Commerce-6-.jpg,0.16,0.05,0.818,0.908,https://www.brastemp.com.br/secadora-suspensa-brastemp-10kg-bsi10bb/p
-produto,BSR10,https://brastemp.vteximg.com.br/arquivos/ids/268153/Brastemp_Secadora_BSR10BB_E-Commerce-12-.jpg,0.176,0.082,0.822,0.888,https://www.brastemp.com.br/secadora-piso-brastemp-10kg-bsr10bb/p
-produto,CWM09,https://consul.vteximg.com.br/arquivos/ids/291782/Consul_Lavadora_CWM09AB_Imagem_Frontal_jpg.jpg,0.242,0.072,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-consul-9kg-branca-com-dosagem-economica-cwm09ab/p
-produto,CWB10,https://consul.vteximg.com.br/arquivos/ids/292053/Consul_Lavadora_CWB10BB_Imagem_Frontal_jpg.jpg,0.242,0.072,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-consul-10-kg-branca-com-dosagem-economica/p
-produto,CWM12,https://consul.vteximg.com.br/arquivos/ids/296147/01-Consul_Lavadora_CWM12AB_Imagem_Frontal.jpg,0.24,0.076,0.756,0.924,https://www.consul.com.br/maquina-lavar-consul-12kg-branca-dosagem-economica-ciclo-edredom/p
-produto,CWH13,https://consul.vteximg.com.br/arquivos/ids/294263/Consul_Lavadora_CWH13AB_Imagem_Frontal.jpg,0.242,0.074,0.758,0.924,https://www.consul.com.br/maquina-de-lavar-13kg-branca-consul-com-dosagem-economica-cwh13ab/p
-produto,CWN14,https://consul.vteximg.com.br/arquivos/ids/293625/01_Consul_Lavadora_CWN14AB_Imagem_Frontal.jpg,0.242,0.092,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-14kg-branca-consul-com-modo-eco-cwn14ab/p
-produto,CWN16,https://consul.vteximg.com.br/arquivos/ids/293534/Consul_Lavadora_CWN16AB_Imagem_Frontal_jpg.jpg,0.218,0.074,0.782,0.938,https://www.consul.com.br/maquina-de-lavar-consul-16kg-branca-com-modo-eco-cwn16ab/p
-produto,CWK18,https://consul.vteximg.com.br/arquivos/ids/296211/01_Corrigida_Consul_Lavadora_CWK18AB.png.png,0.21,0.04,0.796,0.946,https://www.consul.com.br/maquina-de-lavar-consul-18kg-branca-com-lavagem-economica-e-ciclo-edredom-cwk18ab/p
-produto,BFO4N,https://brastemp.vteximg.com.br/arquivos/ids/264008/01_Brastemp_Fogao_BFO4NBR_Imagem_Frontal_4.jpg,0.298,0.05,0.698,0.93,https://www.brastemp.com.br/fogao-brastemp-4-bocas-inox-com-duas-prateleiras-com-alturas-ajustaveis-bfo4nbr/p
-produto,BFS5N,https://brastemp.vteximg.com.br/arquivos/ids/263512/01-Brastemp_Fogao_BFS5NDB_Imagem_Frontal_32.jpg,0.2,0.12,0.8,0.9,https://www.brastemp.com.br/fogao-brastemp-5-bocas-cor-branca-com-botoes-removiveis-e-exclusivo-aro-protetor-bfs5ndb/p
-produto,BFS6N,https://brastemp.vteximg.com.br/arquivos/ids/293780/01_Brastemp_Fogao_BFS6NCB_Imagem_Frontal_2.jpg,0.174,0.076,0.792,0.914,https://www.brastemp.com.br/fogao-brastemp-6-bocas-branco-com-botoes-removiveis-e-exclusivo-aro-protetor/p
-produto,BFD5N,https://brastemp.vteximg.com.br/arquivos/ids/302229/01_Fogao-BFD5NCR_rosto.jpg,0.166,0.052,0.836,0.97,https://www.brastemp.com.br/fogao-brastemp-5-bocas-duplo-forno-cor-inox-com-botoes-removiveis-e-exclusivo-aro-protetor/p
-produto,BYO4E,https://brastemp.vteximg.com.br/arquivos/ids/302946/01_Fogao_BYO4EBR_Frontal.jpg,0.216,0.0,0.784,0.95,https://www.brastemp.com.br/fogao-brastemp-4-bocas-de-embutir-inox-com-dupla-chama-e-grades-individuais-byo4ebr/p
-produto,BYS5P,https://brastemp.vteximg.com.br/arquivos/ids/293768/01_Brastemp_Fogao_BYS5PCR_Imagem_Frontal_2.jpg,0.165,0.105,0.84,0.8,https://www.brastemp.com.br/fogao-brastemp-5-bocas-de-embutir-cor-inox-com-turbo-chama-e-touch-timer/p
-produto,BDS62,https://brastemp.vteximg.com.br/arquivos/ids/279904/Cooktop_Brastemp_BDS62AE_Frontal.png,0.014,0.116,0.988,0.916,https://www.brastemp.com.br/cooktop-4-bocas-brastemp-com-grades-de-ferro--fundido-e-chamas-especiais-1/p
-produto,BDS75,https://brastemp.vteximg.com.br/arquivos/ids/277738/Brastemp_Cooktop_BDS75AE_Imagem_Frontal_8.png,0.032,0.216,0.972,0.81,https://www.brastemp.com.br/cooktop-5-bocas-a-gas-brastemp-com-grades-de-ferro-fundido-e-chamas-especiais-bds75ae/p
-produto,BDJ60,https://brastemp.vteximg.com.br/arquivos/ids/270425/01_Brastemp_Cooktop_BDJ60BE_Imagem_Superior_06--1-.jpg,0.052,0.112,0.95,0.888,https://www.brastemp.com.br/cooktop-4-bocas-de-inducao-brastemp-com-funcoes-especiais-bdj60be/p
-produto,BOB84,https://brastemp.vteximg.com.br/arquivos/ids/300899/01_Brastemp_Forno_BOB84AE.jpg,0.092,0.072,0.908,0.904,https://www.brastemp.com.br/forno-eletrico-de-embutir-84-litros-preto-brastemp-bob84ae/p
-produto,BOA84,https://brastemp.vteximg.com.br/arquivos/ids/300547/01_Brastemp_Forno_BOA84BE_Frontal.jpg,0.092,0.07,0.91,0.902,https://www.brastemp.com.br/forno-de-embutir-a-gas-brastemp-78-litros-preto-com-b-design-boa84be/p
-produto,BAI91,https://brastemp.vteximg.com.br/arquivos/ids/270366/01_Brastemp_Coifa_BAI91BR_Imagem_Frontal.jpg,0.034,0.218,0.974,0.626,https://www.brastemp.com.br/coifa-piramidal-inox-90-cm-bai91br/p
-produto,CFO4N,https://consul.vteximg.com.br/arquivos/ids/302281/01_Consul_Fogao_CFO4NAR_Imagem_3.jpg,0.274,0.082,0.724,0.918,https://www.consul.com.br/fogao-de-piso-consul-4-bocas-com-manipulos-removiveis-cfo4nar/p
-produto,CFO4V,https://consul.vteximg.com.br/arquivos/ids/271509/1_Consul_Fogao_CFO4VBE_Imagem_Frontal_CFO4VBE_38.jpg,0.26,0.048,0.74,0.948,https://www.consul.com.br/fogao-consul-4-bocas-preto-com-mesa-de-vidro-e-grades-individuais-super-estaveis-cfo4vbe/p
-produto,CFS5N,https://consul.vteximg.com.br/arquivos/ids/264430/01_Consul_Fogao_CFS5NAR_Imagem--6-.jpg,0.15,0.052,0.85,0.948,https://www.consul.com.br/fogao-piso-consul-5-bocas-cfs5nar/p
-produto,CFS5V,https://consul.vteximg.com.br/arquivos/ids/302319/1_Consul_Fogao_CFS5VAR_Imagem_Frontal_3.jpg,0.14,0.052,0.856,0.948,https://www.consul.com.br/fogao-piso-consul-5-bocas-mesa-de-vidro-cfs5var/p
-produto,CFS6N,https://consul.vteximg.com.br/arquivos/ids/302373/1_Consul_Fogao_CFS6NAR_Imagem_Frontal.jpg,0.152,0.054,0.848,0.948,https://www.consul.com.br/fogao-piso-consul-6-bocas-cfs6nar/p
-produto,CD060,https://consul.vteximg.com.br/arquivos/ids/278003/01_Consul_Cooktop_CD060BE_Imagem_Frontal_8.jpg,0.05,0.132,0.952,0.868,https://www.consul.com.br/cooktop-consul-4-bocas-vidro-temperado-com-grades-firmes/p
-produto,CD075,https://consul.vteximg.com.br/arquivos/ids/277813/01_Consul_Cooktop_CD075BE_Imagem_Frontal_8.jpg,0.048,0.216,0.95,0.784,https://www.consul.com.br/cooktop-consul-5-bocas-vidro-temperado-com-chama-suave/p
-produto,COB84,https://consul.vteximg.com.br/arquivos/ids/268684/Consul_Forno_COB84BE_Imagem_Frontal_1.png,0.148,0.144,0.852,0.862,https://www.consul.com.br/combo-forno-embutir-eletrico-e-cooktop-5-bocas-consul--cob84be-e-cd075be-cob84-cd075-cj/p
-produto,CA060,https://consul.vteximg.com.br/arquivos/ids/302879/01_Consul_Coifa_CA060BR_Imagem_Frontal.jpg,0.176,0.218,0.832,0.626,https://www.consul.com.br/coifa-consul-piramidal-60-cm-ca060br/p
-produto,CAP90,https://consul.vteximg.com.br/arquivos/ids/268510/01-Consul_Coifa_CAP90AR_Imagem_Frontal.jpg,0.032,0.216,0.966,0.732,https://www.consul.com.br/coifa-vidro-parede-consul-90cm-cap90ar/p
-produto,BMS23,https://brastemp.vteximg.com.br/arquivos/ids/286253/01_Brastemp_Micro_ondas_BMS23AE_Fronta.jpg,0.072,0.274,0.928,0.74,https://www.brastemp.com.br/micro-ondas-brastemp-23l-preto-com-multi-preparos---bms23ae/p
-produto,BMS46,https://brastemp.vteximg.com.br/arquivos/ids/266214/01_Brastemp_Micro_ondas_BMS46AR_Imagem_Frontal_1.jpg,0.1,0.28,0.874,0.71,https://www.brastemp.com.br/micro-ondas-brastemp-32-litros-cor-cinza-espelhado-com-menu-gourmet-bms46ar/p
-produto,BMG45,https://brastemp.vteximg.com.br/arquivos/ids/272253/01_Brastemp_Micro_ondas_BMG45AE_Imagem_Detalhe_Menu_Descongelar.jpg,0.042,0.234,0.958,0.758,https://www.brastemp.com.br/micro-ondas-brastemp-preto-grill-32-litros-bmg45ae/p
-produto,BMJ38,https://brastemp.vteximg.com.br/arquivos/ids/255318/01_Brastemp_Micro_ondas_BMJ38AR_Imagem_Fechado--1-.png,0.084,0.23,0.942,0.748,https://www.brastemp.com.br/micro-ondas-brastemp-ative-38l-bmj38ar/p
-produto,BMC29,https://brastemp.vteximg.com.br/arquivos/ids/255330/1.png.png,0.0,0.204,1.0,0.776,https://www.brastemp.com.br/micro-ondas-airfryer-inox-29-litros-bmc29ar/p
-produto,BM146,https://brastemp.vteximg.com.br/arquivos/ids/271457/01_Brastemp_Micro_ondas_BM146AP_Imagem.jpg,0.052,0.206,0.948,0.792,https://www.brastemp.com.br/micro-ondas-de-embutir-brastemp-eclipse-collection-32l-com-18-receitas-pre-programadas-e-design-sofisticado---bm146ap/p
-produto,CMS23,https://consul.vteximg.com.br/arquivos/ids/283986/Consul_Micro_ondas_CMS23AR_Imagem_Frontal_13.jpg,0.078,0.276,0.922,0.738,https://www.consul.com.br/micro-ondas-com-funcao-marmita-23-litros-inox-consul-cms23ar/p
-produto,CMS46,https://consul.vteximg.com.br/arquivos/ids/267957/01_Consul_Micro_ondas_CMS46AR_Imagem_Frontal.jpg,0.08,0.262,0.932,0.738,https://www.consul.com.br/micro-ondas-consul-32-litros-cor-cinza-espelhado-com-menu-facil-cms46ar/p
-produto,CMA20,https://consul.vteximg.com.br/arquivos/ids/267993/01_Consul_Micro_ondas_CMA20BB_Imagem_Frontal.jpg,0.05,0.254,0.94,0.756,https://www.consul.com.br/micro-ondas-consul-20-litros-branco-cma20bb/p
-produto,CM146,https://consul.vteximg.com.br/arquivos/ids/267939/01_Consul_Micro_ondas_CM146AE_Imagem_Frontal_1.jpg,0.08,0.224,0.922,0.776,https://www.consul.com.br/micro-ondas-consul-de-embutir-32-litros-preto-com-design-moderno-e-menu-facil-cm146ae/p
-produto,BLF08,https://brastemp.vteximg.com.br/arquivos/ids/287224/01_Brastemp_Lava_loucas_BLF08BS_Imagem_Detalhe_BLF08BS_FRONTAL_4.jpg,0.172,0.092,0.83,0.908,https://www.brastemp.com.br/lava-loucas-brastemp-8-servicos-cinza-blf08bs/p
-produto,BLF10,https://brastemp.vteximg.com.br/arquivos/ids/268043/01_Brastemp_Lava_loucas_BLF10BB_Imagem_Frontal_1.jpg,0.26,0.054,0.742,0.95,https://www.brastemp.com.br/lava-loucas-10-servicos-branca-ciclo-pesado-blf10bb/p
-produto,BLF45,https://brastemp.vteximg.com.br/arquivos/ids/297685/01_Brastemp_Lava_loucas_BLF45AR.jpg,0.318,0.098,0.7,0.804,https://www.brastemp.com.br/lava-loucas-inteligente-b--smart-brastemp-11-servicos-black-inox-blf45ae/p
-produto,BLF61,https://brastemp.vteximg.com.br/arquivos/ids/267436/01_Brastemp_Lava_loucas_BLF61AR_Imagem_Frontal_2.jpg,0.204,0.084,0.798,0.922,https://www.brastemp.com.br/lava-loucas-15-servicos-inox-smart-sensor-blf61ar/p
-produto,BLF62,https://brastemp.vteximg.com.br/arquivos/ids/267478/01_Brastemp_Lava_loucas_BLF62AP_Imagem_Frontal_12.jpg,0.204,0.082,0.796,0.926,https://www.brastemp.com.br/lava-loucas-15-servicos-brastemp-eclipse-collection---blf62ap/p
-produto,CBK09,https://consul.vteximg.com.br/arquivos/ids/269001/02_Consul_Ar_Split_CBK09DB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-cobre-frio-9000-btus---cbk09dbxcj/p
-produto,CBK12,https://consul.vteximg.com.br/arquivos/ids/269156/02_Consul_Ar_Split_CBK12CB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-12000-btus---cbk12cbxcj/p
-produto,CBK18,https://consul.vteximg.com.br/arquivos/ids/269057/02_Consul_Ar_Split_CBK18CB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-18000-btus-cbk18cbbcj/p
-produto,CBK22,https://consul.vteximg.com.br/arquivos/ids/269195/02_Consul_Ar_Split_CBK22CB_Imagem_Frontal_Unidade_Interna.jpg,0.088,0.362,0.908,0.672,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-22000-btus-und-interna-cbk22cbbcj/p
-produto,CBR12,https://consul.vteximg.com.br/arquivos/ids/269223/Consul_Ar_Split_CBR12CB_Imagem_Frontal_Unid.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-cobre-quente-e-frio--12000-btus-cbr12cbxcj/p
-produto,CCK07,https://consul.vteximg.com.br/arquivos/ids/291508/Consul_Ar_Janela_CCK07CB_E-Commerce.jpg,0.032,0.148,0.964,0.852,https://www.consul.com.br/ar-condicionado-janela-7000-btus-h-consul-inverter-frio-cck07cb/p
-produto,CCN10,https://consul.vteximg.com.br/arquivos/ids/278867/Consul_Ar_Janela_CCN10GB_Imagem_Frontal_3.png.jpg,0.046,0.158,0.95,0.842,https://www.consul.com.br/ar-condicionado-janela-10000btus-consul-frio-eletronico-com-design-moderno-ccn10gb/p
-produto,W11199342,https://consul.vteximg.com.br/arquivos/ids/300797/W11199342.jpg,0.408,0.082,0.588,0.924,https://www.consul.com.br/refil-filtro-original-para-purificador-consul-cpc31-e-cpb34/p
-produto,W11135728,https://consul.vteximg.com.br/arquivos/ids/163179/W10554242_Cj_MangueiraEntradaSupe_b.jpg,0.216,0.166,0.802,1.000,https://www.consul.com.br/mangueira-de-entrada--para-maquina-de-lavar-w11135728-2016451/p
-produto,W10882241,https://consul.vteximg.com.br/arquivos/ids/183005/Brastemp_PECA_W10669206_IMAGEM_FRONTAL_1.jpg,0.314,0.206,0.686,0.794,https://www.consul.com.br/agitador-para-maquina-de-lavar-w10882241-1/p
-produto,W11553928,https://consul.vteximg.com.br/arquivos/ids/247840/W11553928.jpg,0.084,0.118,0.916,0.882,https://www.consul.com.br/filtro-de-fiapos-com-tampa-para-maquina-de-lavar-consul-w11553928/p
-produto,W10476183,https://consul.vteximg.com.br/arquivos/ids/167049/w10476183_Prateleira-verde-cristal-frente.jpg,0.042,0.396,0.960,0.642,https://www.consul.com.br/prateleira-de-garrafas-para-porta-de-geladeira-w10476183/p
-produto,W10563076,https://consul.vteximg.com.br/arquivos/ids/215947/W10563076_1.jpg,0.052,0.198,0.948,0.802,https://www.consul.com.br/gaxeta-de-porta-para-geladeira-w10563076/p
-produto,W10257566,https://consul.vteximg.com.br/arquivos/ids/182849/Brastemp_PECA_W10257566_IMAGEM_DETALHE_3.jpg,0.232,0.296,0.772,0.704,https://www.consul.com.br/termofusivel-para-geladeira-e-freezer-w10257566/p
-produto,W10866789,https://consul.vteximg.com.br/arquivos/ids/301137/kit-de-instalacao-original-piso-w10866789_1.jpg,0.060,0.168,0.956,0.864,https://www.consul.com.br/kit-gas-de-botijao-para-fogao-de-piso-com-mangueira-plastica-w10866789/p
-produto,W11245249,https://brastemp.vteximg.com.br/arquivos/ids/223423/W11245249_1.jpg,0.100,0.116,0.902,0.886,https://www.brastemp.com.br/valvula-duas-saidas-para-maquina-de-lavar-brastemp-w11245249/p
-produto,W11796525,https://brastemp.vteximg.com.br/arquivos/ids/303122/W11796525_.jpg,0.084,0.316,0.916,0.686,https://www.brastemp.com.br/placa-de-potencia-para-maquina-de-lavar-brastemp-w11796525/p
-produto,W10347201,https://brastemp.vteximg.com.br/arquivos/ids/160066/W10347201.jpg,0.072,0.270,0.930,0.710,https://www.brastemp.com.br/tampa-da-gaveta-de-legumes-para-geladeira-w10347201/p
-produto,W11393065,https://brastemp.vteximg.com.br/arquivos/ids/300770/W11393065_1.jpg,0.382,0.098,0.618,0.900,https://www.brastemp.com.br/filtro-de-agua-para-geladeira-w11393065/p
-produto,W11132264,https://brastemp.vteximg.com.br/arquivos/ids/214944/W11132264_2.jpg,0.050,0.244,0.950,0.756,https://www.brastemp.com.br/trempe-para-fogao-e-cooktop-w11132264-1/p
-produto,W10741593,https://brastemp.vteximg.com.br/arquivos/ids/204641/W10741593_01.jpg,0.100,0.248,0.900,0.750,https://www.brastemp.com.br/resistencia-de-degelo-para-geladeira-w10741593/p
-cliente,Casas Bahia,casasbahia.com.br,,,,,
-cliente,Ponto (ex Via Varejo),pontofrio.com.br,,,,,
-cliente,Magazine Luiza,universo.magalu.com,,,,,
-cliente,Havan,havan.com.br,,,,,
-cliente,Carrefour,grupocarrefourbrasil.com.br,,,,,
-cliente,Fast Shop,fastshop.com.br,,,,,
-cliente,Leroy Merlin,leroymerlin.fr,,,,,
-cliente,Lojas Cem,lojascem.com.br,,,,,
-cliente,Gazin,,,,,,
-cliente,Armazém Paraíba,armazemparaiba.com.br,,,,,
-cliente,Lojas Colombo,,,,,,
-cliente,Koerich,koerich.com.br,,,,,
-cliente,Quero-Quero,queroquero.com.br,,,,,
-cliente,Berlanda,berlanda.com.br,,,,,
-cliente,Zenir,lojaszenir.com.br,,,,,
-cliente,Bemol,bemol.com.br,,,,,
-cliente,Eletrozema,eletrozema.com.br,,,,,
-cliente,Novo Mundo,novomundo.com.br,,,,,
-cliente,Mercado Livre,mercadolivre.com.br,,,,,
-cliente,Amazon,amazon.com.br,,,,,
-cliente,Compra Certa,compracerta.com.br,,,,,
-cliente,Loja Brastemp,,,,,,
-cliente,Loja Consul,,,,,,
-cliente,Martins Atacado,martinsatacado.com.br,,,,,
-cliente,Compra Direta Empresas,compradiretaempresas.com.br,,,,,
+tipo,chave,endereco,x0,y0,x1,y1,pagina,cor
+marca,Brastemp,marcas/brastemp.png,0,0,320,174,,#df4e11
+marca,Consul,marcas/consul.png,0,0,320,83,,#85cb24
+companhia,Whirlpool,marcas/whirlpool.png,0,0,480,161,,
+produto,BRM46,https://brastemp.vteximg.com.br/arquivos/ids/282427/01_Brastemp_Geladeira_BRM46MK_Imagem_Frontal.jpg,0.344,0.052,0.658,0.946,https://www.brastemp.com.br/geladeira-brastemp-frost-free-inox-385l/p,
+produto,BRM52,https://brastemp.vteximg.com.br/arquivos/ids/285748/01_Brastemp_Geladeira_BRM52MB_Imagem_Frontal.jpg,0.35,0.052,0.65,0.948,https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-branca-462l/p,
+produto,BRM60,https://brastemp.vteximg.com.br/arquivos/ids/296058/01_Brastemp_Geladeira_BRM60AK_Imagem_Frontal_Fechada.jpg,0.334,0.066,0.664,0.932,https://www.brastemp.com.br/geladeira-inteligente-brastemp-frost-free-duplex-476-litros-cor-inox-brm60ak/p,
+produto,BRM62,https://brastemp.vteximg.com.br/arquivos/ids/286631/01_Brastemp_Geladeira_BRM62AK_Imagem_Frontal_3.jpg,0.342,0.064,0.658,0.936,https://www.brastemp.com.br/geladeira-inteligente-brastemp-b-smart-frost-free-duplex-512l-inox-brm62ak/p,
+produto,BRE66,https://brastemp.vteximg.com.br/arquivos/ids/286712/01_Brastemp_Geladeira_BRE66AK_Imagem_Frontal.jpg,0.34,0.062,0.658,0.938,https://www.brastemp.com.br/geladeira-inteligente-b--smart-brastemp-frost-free-inverse-500-litros-cor-inox-bre66ak/p,
+produto,BRE68,https://brastemp.vteximg.com.br/arquivos/ids/288221/01_Brastemp_Geladeira_BRE68AE_Imagem_Frontal.jpg,0.34,0.062,0.658,0.938,https://www.brastemp.com.br/geladeira-inteligente-brastemp-b-smart-frost-free-inverse-477l-black-inox-bre68ae/p,
+produto,BRO78,https://brastemp.vteximg.com.br/arquivos/ids/300106/01_Brastemp_Geladeira_BRO78AK_Frontal.jpg,0.36,0.128,0.64,0.898,https://www.brastemp.com.br/geladeira-inteligente-b-smart-brastemp-frost-free-3-portas-486-litros-cor-inox---bro78ak/p,
+produto,BRO88,https://brastemp.vteximg.com.br/arquivos/ids/299971/01_Brastemp_Geladeira_BRO88AK.jpg,0.334,0.128,0.666,0.898,https://www.brastemp.com.br/geladeira-inteligente-b-smart-brastemp-frost-free-3-portas-french-door-630-litros-cor-inox-bro88ak/p,
+produto,BVR28,https://brastemp.vteximg.com.br/arquivos/ids/271958/Brastemp_Freezer_BVR28PK_Imagem_Frontal_1.jpg,0.342,0.07,0.66,0.934,https://www.brastemp.com.br/freezer-vertical-flex-frost-free-brastemp-1/p,
+produto,BRA08,https://brastemp.vteximg.com.br/arquivos/ids/279195/Brastemp_Compactos_BRA08ME_Imagem_Frontal_1.jpg,0.27,0.116,0.73,0.882,https://www.brastemp.com.br/frigobar-brastemp-retro-classic-black-bra08me/p,
+produto,CRA30,https://consul.vteximg.com.br/arquivos/ids/290025/01_Consul_Geladeira_CRA30MB_Imagem_Frontal_Frontal_png_5.png,0.326,0.08,0.662,0.934,https://www.consul.com.br/geladeira-degelo-seco-263-litros-cra30mb/p,
+produto,CRB36,https://consul.vteximg.com.br/arquivos/ids/289972/01_Consul_Geladeira_CRB36MB_Imagem_Frontal_1.jpg,0.324,0.092,0.666,0.934,https://www.consul.com.br/geladeira-frost-free-297-litros-consul-com-painel-externo/p,
+produto,CRB39,https://consul.vteximg.com.br/arquivos/ids/289830/01_Consul_Geladeira_CRB39MK_Imagem_Frontal_1.jpg,0.344,0.096,0.652,0.93,https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p,
+produto,CRD37,https://consul.vteximg.com.br/arquivos/ids/284460/01_Consul_Geladeira_CRD37MB_Imagem_Frontal.jpg,0.34,0.08,0.652,0.94,https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb/p,
+produto,CRM40,https://consul.vteximg.com.br/arquivos/ids/290450/01_Consul_Geladeira_CRM40MK_Imagem_Frontal.jpg,0.338,0.066,0.66,0.958,https://www.consul.com.br/geladeira-frost-free-duplex-inox-consul-crm40mk/p,
+produto,CRM44,https://consul.vteximg.com.br/arquivos/ids/293247/01_Consul_Geladeira_CRM44MK_Imagem_Frontal_1.png,0.35,0.072,0.644,0.95,https://www.consul.com.br/geladeira-frost-free-duplex-consul-crm44mk/p,
+produto,CRM50,https://consul.vteximg.com.br/arquivos/ids/285251/Consul_Geladeira_CRM50MK_Imagem_Frontal.jpg,0.32,0.052,0.68,0.95,https://www.consul.com.br/geladeira-frost-free-412-litros-inox-consul-compartimentos-removiveis-crm50mk/p,
+produto,CRM56,https://consul.vteximg.com.br/arquivos/ids/290335/01_Consul_Geladeira_CRM56MK_Imagem_Frontal_1.jpg,0.334,0.06,0.666,0.952,https://www.consul.com.br/geladeira-frost-free-duplex-inox-consul-crm56mk/p,
+produto,CRE45,https://consul.vteximg.com.br/arquivos/ids/274163/Consul_Geladeira_CRE45MB_Imagem_Frontal_1.jpg,0.352,0.066,0.648,0.952,https://www.consul.com.br/geladeira-consul-frost-free-duplex-com-freezer-embaixo-cre45mb/p,
+produto,CHA31,https://consul.vteximg.com.br/arquivos/ids/296377/01_Consul_Freezer_CHA31MB_Imagem.jpg,0.158,0.15,0.856,0.882,https://www.consul.com.br/freezer-horizontal-consul-307-litros-branco-cha31mb/p,
+produto,CHB53,https://consul.vteximg.com.br/arquivos/ids/296235/Consul_Freezer_CHB53MB_Imagem_Frontal_6.jpg,0.124,0.272,0.878,0.798,https://www.consul.com.br/freezer-horizontal-528-litros-consul-branco-chb53mb/p,
+produto,CVU20,https://consul.vteximg.com.br/arquivos/ids/296301/Consul_Freezer_CVU20MB_Imagem_Frontal_2.png,0.354,0.072,0.64,0.94,https://www.consul.com.br/freezer-vertical-189-litros-consul-cvu20-com-espaco-extra/p,
+produto,CVU30,https://consul.vteximg.com.br/arquivos/ids/296451/01_Consul_Freezer_CVU30MB_Imagem_Frontal_2.png,0.344,0.09,0.648,0.914,https://www.consul.com.br/freezer-vertical-293-litros-consul-cvu30mb/p,
+produto,CRC08,https://consul.vteximg.com.br/arquivos/ids/290286/01_Consul_Compactos_CRC08MB.jpg,0.17,0.07,0.83,0.936,https://www.consul.com.br/frigobar-consul-branca-com-gaveta-multiuso-crc08mb/p,
+produto,CRC12,https://consul.vteximg.com.br/arquivos/ids/290237/01-Consul_Compactos_CRC12MB_Imagem_Frontal_6.jpg,0.276,0.102,0.722,0.896,https://www.consul.com.br/frigobar-consul-branco-com-gaveta-multiuso-crc12mb/p,
+produto,BWF14,https://brastemp.vteximg.com.br/arquivos/ids/300409/01_Brastemp_Lavadora_BWF14AB_Imagem_Frontal.jpg,0.26,0.098,0.742,0.892,https://www.brastemp.com.br/maquina-de-lavar-brastemp-14kg-branca-com-smart-sensor-e-design-compacto/p,
+produto,BWF16,https://brastemp.vteximg.com.br/arquivos/ids/287843/Brastemp_Lavadora_BWF16A9_Imagem_Frontal_jpg.jpg,0.234,0.066,0.766,0.94,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-cinza-platinum-bwf16a9/p,
+produto,BWF18,https://brastemp.vteximg.com.br/arquivos/ids/292732/01-Brastemp_Lavadora_BWF18AB_Imagem_Frontal_frontal.jpg,0.248,0.076,0.776,0.934,https://www.brastemp.com.br/maquina-de-lavar-brastemp-18kg-branca-com-ciclo-tira-manchas-advanced-e-ciclo-antibolinha-bwf18ab/p,
+produto,BWY16,https://brastemp.vteximg.com.br/arquivos/ids/292864/Brastemp_Lavadora_BWY16A9_Imagem_Detalhe_1.jpg,0.23,0.062,0.764,0.974,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-cinza-platinum-com-tecnologia-flex-wash-e-ciclo-tira-manchas-advanced-bwy16a9/p,
+produto,BWD16,https://brastemp.vteximg.com.br/arquivos/ids/294175/Brastemp_Lavadora_BWD16A9_Imagem_Frontal_2.jpg,0.228,0.05,0.772,0.944,https://www.brastemp.com.br/maquina-de-lavar-brastemp-16kg-titanio-com-tecnologia-double-wash-e-ciclo-tira-manchas-advanced-bwd16a9/p,
+produto,BW17L,https://brastemp.vteximg.com.br/arquivos/ids/292908/01-Brastemp_Lavadora_BW17LTA_Imagem_Frontal.jpg,0.202,0.052,0.798,0.96,https://www.brastemp.com.br/maquina-de-lavar-brastemp-17kg-cinza-platinum-com-design-infinity-e-soft-close-bw17lta/p,
+produto,BWR12,https://brastemp.vteximg.com.br/arquivos/ids/290701/01_Brastemp_Lavadora_BWR12BB_Imagem_Frontal.jpg,0.23,0.05,0.778,0.95,https://www.brastemp.com.br/maquina-de-lavar-brastemp-12kg-branca-agua-quente-com-ciclo-tira-manchas-pro-e-smart-sensor-bwr12bb/p,
+produto,BNF12,https://brastemp.vteximg.com.br/arquivos/ids/302773/01_Brastemp_Lavadora_BNF12AF.jpg,0.248,0.118,0.782,0.826,https://www.brastemp.com.br/lavadora-brastemp-12kg-com-lavagem-inteligente-b--smart-cinza-platinum-brastemp-bnf12af/p,
+produto,BSI10,https://brastemp.vteximg.com.br/arquivos/ids/287252/Brastemp_Secadora_BSI10BB_E-Commerce-6-.jpg,0.16,0.05,0.818,0.908,https://www.brastemp.com.br/secadora-suspensa-brastemp-10kg-bsi10bb/p,
+produto,BSR10,https://brastemp.vteximg.com.br/arquivos/ids/268153/Brastemp_Secadora_BSR10BB_E-Commerce-12-.jpg,0.176,0.082,0.822,0.888,https://www.brastemp.com.br/secadora-piso-brastemp-10kg-bsr10bb/p,
+produto,CWM09,https://consul.vteximg.com.br/arquivos/ids/291782/Consul_Lavadora_CWM09AB_Imagem_Frontal_jpg.jpg,0.242,0.072,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-consul-9kg-branca-com-dosagem-economica-cwm09ab/p,
+produto,CWB10,https://consul.vteximg.com.br/arquivos/ids/292053/Consul_Lavadora_CWB10BB_Imagem_Frontal_jpg.jpg,0.242,0.072,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-consul-10-kg-branca-com-dosagem-economica/p,
+produto,CWM12,https://consul.vteximg.com.br/arquivos/ids/296147/01-Consul_Lavadora_CWM12AB_Imagem_Frontal.jpg,0.24,0.076,0.756,0.924,https://www.consul.com.br/maquina-lavar-consul-12kg-branca-dosagem-economica-ciclo-edredom/p,
+produto,CWH13,https://consul.vteximg.com.br/arquivos/ids/294263/Consul_Lavadora_CWH13AB_Imagem_Frontal.jpg,0.242,0.074,0.758,0.924,https://www.consul.com.br/maquina-de-lavar-13kg-branca-consul-com-dosagem-economica-cwh13ab/p,
+produto,CWN14,https://consul.vteximg.com.br/arquivos/ids/293625/01_Consul_Lavadora_CWN14AB_Imagem_Frontal.jpg,0.242,0.092,0.758,0.92,https://www.consul.com.br/maquina-de-lavar-14kg-branca-consul-com-modo-eco-cwn14ab/p,
+produto,CWN16,https://consul.vteximg.com.br/arquivos/ids/293534/Consul_Lavadora_CWN16AB_Imagem_Frontal_jpg.jpg,0.218,0.074,0.782,0.938,https://www.consul.com.br/maquina-de-lavar-consul-16kg-branca-com-modo-eco-cwn16ab/p,
+produto,CWK18,https://consul.vteximg.com.br/arquivos/ids/296211/01_Corrigida_Consul_Lavadora_CWK18AB.png.png,0.21,0.04,0.796,0.946,https://www.consul.com.br/maquina-de-lavar-consul-18kg-branca-com-lavagem-economica-e-ciclo-edredom-cwk18ab/p,
+produto,BFO4N,https://brastemp.vteximg.com.br/arquivos/ids/264008/01_Brastemp_Fogao_BFO4NBR_Imagem_Frontal_4.jpg,0.298,0.05,0.698,0.93,https://www.brastemp.com.br/fogao-brastemp-4-bocas-inox-com-duas-prateleiras-com-alturas-ajustaveis-bfo4nbr/p,
+produto,BFS5N,https://brastemp.vteximg.com.br/arquivos/ids/263512/01-Brastemp_Fogao_BFS5NDB_Imagem_Frontal_32.jpg,0.2,0.12,0.8,0.9,https://www.brastemp.com.br/fogao-brastemp-5-bocas-cor-branca-com-botoes-removiveis-e-exclusivo-aro-protetor-bfs5ndb/p,
+produto,BFS6N,https://brastemp.vteximg.com.br/arquivos/ids/293780/01_Brastemp_Fogao_BFS6NCB_Imagem_Frontal_2.jpg,0.174,0.076,0.792,0.914,https://www.brastemp.com.br/fogao-brastemp-6-bocas-branco-com-botoes-removiveis-e-exclusivo-aro-protetor/p,
+produto,BFD5N,https://brastemp.vteximg.com.br/arquivos/ids/302229/01_Fogao-BFD5NCR_rosto.jpg,0.166,0.052,0.836,0.97,https://www.brastemp.com.br/fogao-brastemp-5-bocas-duplo-forno-cor-inox-com-botoes-removiveis-e-exclusivo-aro-protetor/p,
+produto,BYO4E,https://brastemp.vteximg.com.br/arquivos/ids/302946/01_Fogao_BYO4EBR_Frontal.jpg,0.216,0.0,0.784,0.95,https://www.brastemp.com.br/fogao-brastemp-4-bocas-de-embutir-inox-com-dupla-chama-e-grades-individuais-byo4ebr/p,
+produto,BYS5P,https://brastemp.vteximg.com.br/arquivos/ids/293768/01_Brastemp_Fogao_BYS5PCR_Imagem_Frontal_2.jpg,0.165,0.105,0.84,0.8,https://www.brastemp.com.br/fogao-brastemp-5-bocas-de-embutir-cor-inox-com-turbo-chama-e-touch-timer/p,
+produto,BDS62,https://brastemp.vteximg.com.br/arquivos/ids/279904/Cooktop_Brastemp_BDS62AE_Frontal.png,0.014,0.116,0.988,0.916,https://www.brastemp.com.br/cooktop-4-bocas-brastemp-com-grades-de-ferro--fundido-e-chamas-especiais-1/p,
+produto,BDS75,https://brastemp.vteximg.com.br/arquivos/ids/277738/Brastemp_Cooktop_BDS75AE_Imagem_Frontal_8.png,0.032,0.216,0.972,0.81,https://www.brastemp.com.br/cooktop-5-bocas-a-gas-brastemp-com-grades-de-ferro-fundido-e-chamas-especiais-bds75ae/p,
+produto,BDJ60,https://brastemp.vteximg.com.br/arquivos/ids/270425/01_Brastemp_Cooktop_BDJ60BE_Imagem_Superior_06--1-.jpg,0.052,0.112,0.95,0.888,https://www.brastemp.com.br/cooktop-4-bocas-de-inducao-brastemp-com-funcoes-especiais-bdj60be/p,
+produto,BOB84,https://brastemp.vteximg.com.br/arquivos/ids/300899/01_Brastemp_Forno_BOB84AE.jpg,0.092,0.072,0.908,0.904,https://www.brastemp.com.br/forno-eletrico-de-embutir-84-litros-preto-brastemp-bob84ae/p,
+produto,BOA84,https://brastemp.vteximg.com.br/arquivos/ids/300547/01_Brastemp_Forno_BOA84BE_Frontal.jpg,0.092,0.07,0.91,0.902,https://www.brastemp.com.br/forno-de-embutir-a-gas-brastemp-78-litros-preto-com-b-design-boa84be/p,
+produto,BAI91,https://brastemp.vteximg.com.br/arquivos/ids/270366/01_Brastemp_Coifa_BAI91BR_Imagem_Frontal.jpg,0.034,0.218,0.974,0.626,https://www.brastemp.com.br/coifa-piramidal-inox-90-cm-bai91br/p,
+produto,CFO4N,https://consul.vteximg.com.br/arquivos/ids/302281/01_Consul_Fogao_CFO4NAR_Imagem_3.jpg,0.274,0.082,0.724,0.918,https://www.consul.com.br/fogao-de-piso-consul-4-bocas-com-manipulos-removiveis-cfo4nar/p,
+produto,CFO4V,https://consul.vteximg.com.br/arquivos/ids/271509/1_Consul_Fogao_CFO4VBE_Imagem_Frontal_CFO4VBE_38.jpg,0.26,0.048,0.74,0.948,https://www.consul.com.br/fogao-consul-4-bocas-preto-com-mesa-de-vidro-e-grades-individuais-super-estaveis-cfo4vbe/p,
+produto,CFS5N,https://consul.vteximg.com.br/arquivos/ids/264430/01_Consul_Fogao_CFS5NAR_Imagem--6-.jpg,0.15,0.052,0.85,0.948,https://www.consul.com.br/fogao-piso-consul-5-bocas-cfs5nar/p,
+produto,CFS5V,https://consul.vteximg.com.br/arquivos/ids/302319/1_Consul_Fogao_CFS5VAR_Imagem_Frontal_3.jpg,0.14,0.052,0.856,0.948,https://www.consul.com.br/fogao-piso-consul-5-bocas-mesa-de-vidro-cfs5var/p,
+produto,CFS6N,https://consul.vteximg.com.br/arquivos/ids/302373/1_Consul_Fogao_CFS6NAR_Imagem_Frontal.jpg,0.152,0.054,0.848,0.948,https://www.consul.com.br/fogao-piso-consul-6-bocas-cfs6nar/p,
+produto,CD060,https://consul.vteximg.com.br/arquivos/ids/278003/01_Consul_Cooktop_CD060BE_Imagem_Frontal_8.jpg,0.05,0.132,0.952,0.868,https://www.consul.com.br/cooktop-consul-4-bocas-vidro-temperado-com-grades-firmes/p,
+produto,CD075,https://consul.vteximg.com.br/arquivos/ids/277813/01_Consul_Cooktop_CD075BE_Imagem_Frontal_8.jpg,0.048,0.216,0.95,0.784,https://www.consul.com.br/cooktop-consul-5-bocas-vidro-temperado-com-chama-suave/p,
+produto,COB84,https://consul.vteximg.com.br/arquivos/ids/268684/Consul_Forno_COB84BE_Imagem_Frontal_1.png,0.148,0.144,0.852,0.862,https://www.consul.com.br/combo-forno-embutir-eletrico-e-cooktop-5-bocas-consul--cob84be-e-cd075be-cob84-cd075-cj/p,
+produto,CA060,https://consul.vteximg.com.br/arquivos/ids/302879/01_Consul_Coifa_CA060BR_Imagem_Frontal.jpg,0.176,0.218,0.832,0.626,https://www.consul.com.br/coifa-consul-piramidal-60-cm-ca060br/p,
+produto,CAP90,https://consul.vteximg.com.br/arquivos/ids/268510/01-Consul_Coifa_CAP90AR_Imagem_Frontal.jpg,0.032,0.216,0.966,0.732,https://www.consul.com.br/coifa-vidro-parede-consul-90cm-cap90ar/p,
+produto,BMS23,https://brastemp.vteximg.com.br/arquivos/ids/286253/01_Brastemp_Micro_ondas_BMS23AE_Fronta.jpg,0.072,0.274,0.928,0.74,https://www.brastemp.com.br/micro-ondas-brastemp-23l-preto-com-multi-preparos---bms23ae/p,
+produto,BMS46,https://brastemp.vteximg.com.br/arquivos/ids/266214/01_Brastemp_Micro_ondas_BMS46AR_Imagem_Frontal_1.jpg,0.1,0.28,0.874,0.71,https://www.brastemp.com.br/micro-ondas-brastemp-32-litros-cor-cinza-espelhado-com-menu-gourmet-bms46ar/p,
+produto,BMG45,https://brastemp.vteximg.com.br/arquivos/ids/272253/01_Brastemp_Micro_ondas_BMG45AE_Imagem_Detalhe_Menu_Descongelar.jpg,0.042,0.234,0.958,0.758,https://www.brastemp.com.br/micro-ondas-brastemp-preto-grill-32-litros-bmg45ae/p,
+produto,BMJ38,https://brastemp.vteximg.com.br/arquivos/ids/255318/01_Brastemp_Micro_ondas_BMJ38AR_Imagem_Fechado--1-.png,0.084,0.23,0.942,0.748,https://www.brastemp.com.br/micro-ondas-brastemp-ative-38l-bmj38ar/p,
+produto,BMC29,https://brastemp.vteximg.com.br/arquivos/ids/255330/1.png.png,0.0,0.204,1.0,0.776,https://www.brastemp.com.br/micro-ondas-airfryer-inox-29-litros-bmc29ar/p,
+produto,BM146,https://brastemp.vteximg.com.br/arquivos/ids/271457/01_Brastemp_Micro_ondas_BM146AP_Imagem.jpg,0.052,0.206,0.948,0.792,https://www.brastemp.com.br/micro-ondas-de-embutir-brastemp-eclipse-collection-32l-com-18-receitas-pre-programadas-e-design-sofisticado---bm146ap/p,
+produto,CMS23,https://consul.vteximg.com.br/arquivos/ids/283986/Consul_Micro_ondas_CMS23AR_Imagem_Frontal_13.jpg,0.078,0.276,0.922,0.738,https://www.consul.com.br/micro-ondas-com-funcao-marmita-23-litros-inox-consul-cms23ar/p,
+produto,CMS46,https://consul.vteximg.com.br/arquivos/ids/267957/01_Consul_Micro_ondas_CMS46AR_Imagem_Frontal.jpg,0.08,0.262,0.932,0.738,https://www.consul.com.br/micro-ondas-consul-32-litros-cor-cinza-espelhado-com-menu-facil-cms46ar/p,
+produto,CMA20,https://consul.vteximg.com.br/arquivos/ids/267993/01_Consul_Micro_ondas_CMA20BB_Imagem_Frontal.jpg,0.05,0.254,0.94,0.756,https://www.consul.com.br/micro-ondas-consul-20-litros-branco-cma20bb/p,
+produto,CM146,https://consul.vteximg.com.br/arquivos/ids/267939/01_Consul_Micro_ondas_CM146AE_Imagem_Frontal_1.jpg,0.08,0.224,0.922,0.776,https://www.consul.com.br/micro-ondas-consul-de-embutir-32-litros-preto-com-design-moderno-e-menu-facil-cm146ae/p,
+produto,BLF08,https://brastemp.vteximg.com.br/arquivos/ids/287224/01_Brastemp_Lava_loucas_BLF08BS_Imagem_Detalhe_BLF08BS_FRONTAL_4.jpg,0.172,0.092,0.83,0.908,https://www.brastemp.com.br/lava-loucas-brastemp-8-servicos-cinza-blf08bs/p,
+produto,BLF10,https://brastemp.vteximg.com.br/arquivos/ids/268043/01_Brastemp_Lava_loucas_BLF10BB_Imagem_Frontal_1.jpg,0.26,0.054,0.742,0.95,https://www.brastemp.com.br/lava-loucas-10-servicos-branca-ciclo-pesado-blf10bb/p,
+produto,BLF45,https://brastemp.vteximg.com.br/arquivos/ids/297685/01_Brastemp_Lava_loucas_BLF45AR.jpg,0.318,0.098,0.7,0.804,https://www.brastemp.com.br/lava-loucas-inteligente-b--smart-brastemp-11-servicos-black-inox-blf45ae/p,
+produto,BLF61,https://brastemp.vteximg.com.br/arquivos/ids/267436/01_Brastemp_Lava_loucas_BLF61AR_Imagem_Frontal_2.jpg,0.204,0.084,0.798,0.922,https://www.brastemp.com.br/lava-loucas-15-servicos-inox-smart-sensor-blf61ar/p,
+produto,BLF62,https://brastemp.vteximg.com.br/arquivos/ids/267478/01_Brastemp_Lava_loucas_BLF62AP_Imagem_Frontal_12.jpg,0.204,0.082,0.796,0.926,https://www.brastemp.com.br/lava-loucas-15-servicos-brastemp-eclipse-collection---blf62ap/p,
+produto,CBK09,https://consul.vteximg.com.br/arquivos/ids/269001/02_Consul_Ar_Split_CBK09DB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-cobre-frio-9000-btus---cbk09dbxcj/p,
+produto,CBK12,https://consul.vteximg.com.br/arquivos/ids/269156/02_Consul_Ar_Split_CBK12CB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-12000-btus---cbk12cbxcj/p,
+produto,CBK18,https://consul.vteximg.com.br/arquivos/ids/269057/02_Consul_Ar_Split_CBK18CB_Imagem_Frontal.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-18000-btus-cbk18cbbcj/p,
+produto,CBK22,https://consul.vteximg.com.br/arquivos/ids/269195/02_Consul_Ar_Split_CBK22CB_Imagem_Frontal_Unidade_Interna.jpg,0.088,0.362,0.908,0.672,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-economaxi-frio-22000-btus-und-interna-cbk22cbbcj/p,
+produto,CBR12,https://consul.vteximg.com.br/arquivos/ids/269223/Consul_Ar_Split_CBR12CB_Imagem_Frontal_Unid.jpg,0.062,0.332,0.938,0.636,https://www.consul.com.br/ar-condicionado-split-consul-triple-inverter-cobre-quente-e-frio--12000-btus-cbr12cbxcj/p,
+produto,CCK07,https://consul.vteximg.com.br/arquivos/ids/291508/Consul_Ar_Janela_CCK07CB_E-Commerce.jpg,0.032,0.148,0.964,0.852,https://www.consul.com.br/ar-condicionado-janela-7000-btus-h-consul-inverter-frio-cck07cb/p,
+produto,CCN10,https://consul.vteximg.com.br/arquivos/ids/278867/Consul_Ar_Janela_CCN10GB_Imagem_Frontal_3.png.jpg,0.046,0.158,0.95,0.842,https://www.consul.com.br/ar-condicionado-janela-10000btus-consul-frio-eletronico-com-design-moderno-ccn10gb/p,
+produto,W11199342,https://consul.vteximg.com.br/arquivos/ids/300797/W11199342.jpg,0.408,0.082,0.588,0.924,https://www.consul.com.br/refil-filtro-original-para-purificador-consul-cpc31-e-cpb34/p,
+produto,W11135728,https://consul.vteximg.com.br/arquivos/ids/163179/W10554242_Cj_MangueiraEntradaSupe_b.jpg,0.216,0.166,0.802,1.000,https://www.consul.com.br/mangueira-de-entrada--para-maquina-de-lavar-w11135728-2016451/p,
+produto,W10882241,https://consul.vteximg.com.br/arquivos/ids/183005/Brastemp_PECA_W10669206_IMAGEM_FRONTAL_1.jpg,0.314,0.206,0.686,0.794,https://www.consul.com.br/agitador-para-maquina-de-lavar-w10882241-1/p,
+produto,W11553928,https://consul.vteximg.com.br/arquivos/ids/247840/W11553928.jpg,0.084,0.118,0.916,0.882,https://www.consul.com.br/filtro-de-fiapos-com-tampa-para-maquina-de-lavar-consul-w11553928/p,
+produto,W10476183,https://consul.vteximg.com.br/arquivos/ids/167049/w10476183_Prateleira-verde-cristal-frente.jpg,0.042,0.396,0.960,0.642,https://www.consul.com.br/prateleira-de-garrafas-para-porta-de-geladeira-w10476183/p,
+produto,W10563076,https://consul.vteximg.com.br/arquivos/ids/215947/W10563076_1.jpg,0.052,0.198,0.948,0.802,https://www.consul.com.br/gaxeta-de-porta-para-geladeira-w10563076/p,
+produto,W10257566,https://consul.vteximg.com.br/arquivos/ids/182849/Brastemp_PECA_W10257566_IMAGEM_DETALHE_3.jpg,0.232,0.296,0.772,0.704,https://www.consul.com.br/termofusivel-para-geladeira-e-freezer-w10257566/p,
+produto,W10866789,https://consul.vteximg.com.br/arquivos/ids/301137/kit-de-instalacao-original-piso-w10866789_1.jpg,0.060,0.168,0.956,0.864,https://www.consul.com.br/kit-gas-de-botijao-para-fogao-de-piso-com-mangueira-plastica-w10866789/p,
+produto,W11245249,https://brastemp.vteximg.com.br/arquivos/ids/223423/W11245249_1.jpg,0.100,0.116,0.902,0.886,https://www.brastemp.com.br/valvula-duas-saidas-para-maquina-de-lavar-brastemp-w11245249/p,
+produto,W11796525,https://brastemp.vteximg.com.br/arquivos/ids/303122/W11796525_.jpg,0.084,0.316,0.916,0.686,https://www.brastemp.com.br/placa-de-potencia-para-maquina-de-lavar-brastemp-w11796525/p,
+produto,W10347201,https://brastemp.vteximg.com.br/arquivos/ids/160066/W10347201.jpg,0.072,0.270,0.930,0.710,https://www.brastemp.com.br/tampa-da-gaveta-de-legumes-para-geladeira-w10347201/p,
+produto,W11393065,https://brastemp.vteximg.com.br/arquivos/ids/300770/W11393065_1.jpg,0.382,0.098,0.618,0.900,https://www.brastemp.com.br/filtro-de-agua-para-geladeira-w11393065/p,
+produto,W11132264,https://brastemp.vteximg.com.br/arquivos/ids/214944/W11132264_2.jpg,0.050,0.244,0.950,0.756,https://www.brastemp.com.br/trempe-para-fogao-e-cooktop-w11132264-1/p,
+produto,W10741593,https://brastemp.vteximg.com.br/arquivos/ids/204641/W10741593_01.jpg,0.100,0.248,0.900,0.750,https://www.brastemp.com.br/resistencia-de-degelo-para-geladeira-w10741593/p,
+cliente,Casas Bahia,casasbahia.com.br,,,,,,
+cliente,Ponto (ex Via Varejo),pontofrio.com.br,,,,,,
+cliente,Magazine Luiza,universo.magalu.com,,,,,,
+cliente,Havan,havan.com.br,,,,,,
+cliente,Carrefour,grupocarrefourbrasil.com.br,,,,,,
+cliente,Fast Shop,fastshop.com.br,,,,,,
+cliente,Leroy Merlin,leroymerlin.fr,,,,,,
+cliente,Lojas Cem,lojascem.com.br,,,,,,
+cliente,Gazin,,,,,,,
+cliente,Armazém Paraíba,armazemparaiba.com.br,,,,,,
+cliente,Lojas Colombo,,,,,,,
+cliente,Koerich,koerich.com.br,,,,,,
+cliente,Quero-Quero,queroquero.com.br,,,,,,
+cliente,Berlanda,berlanda.com.br,,,,,,
+cliente,Zenir,lojaszenir.com.br,,,,,,
+cliente,Bemol,bemol.com.br,,,,,,
+cliente,Eletrozema,eletrozema.com.br,,,,,,
+cliente,Novo Mundo,novomundo.com.br,,,,,,
+cliente,Mercado Livre,mercadolivre.com.br,,,,,,
+cliente,Amazon,amazon.com.br,,,,,,
+cliente,Compra Certa,compracerta.com.br,,,,,,
+cliente,Loja Brastemp,,,,,,,
+cliente,Loja Consul,,,,,,,
+cliente,Martins Atacado,martinsatacado.com.br,,,,,,
+cliente,Compra Direta Empresas,compradiretaempresas.com.br,,,,,,

@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="kit/nucleo.css">
 <link rel="stylesheet" href="kit/fitas.css">
 <link rel="stylesheet" href="kit/matriz.css">
-<link rel="stylesheet" href="estilo.css?v=4">
+<link rel="stylesheet" href="estilo.css?v=5">
 </head>
 <body>
 <div class="barra">
@@ -42,6 +42,12 @@
     <header><h2><i>1</i>O que é o negócio</h2><p id="f-negocio"></p><p class="ref" id="r-negocio"></p><div class="per-dentro"></div></header>
     <p class="leg-prat"><b>Quanto sobra de cada R$ 100 vendidos</b>, pagos materiais, fábrica, frete e garantia</p>
     <div class="prat" id="prat" role="list" aria-label="Categorias: quanto sobra de cada R$ 100 vendidos"></div>
+
+    <div class="bloco" id="b-marcas">
+      <div class="tit"><h3>Com que marcas vendemos</h3><p id="f-marcas"></p></div>
+      <div class="marcas" id="marcas"></div>
+      <p class="cia" id="n-companhia"></p>
+    </div>
 
     <div class="bloco">
       <div class="tit"><h3 id="t-cem"></h3><p id="p-cem"></p></div>
@@ -73,7 +79,7 @@
       <div class="bloco topo0"><div class="tit"><h3>Receita líquida por mês</h3><p id="p-rec"></p></div>
         <div class="leg"><span><i style="background:var(--azul)"></i>Realizado</span><span><i class="ct"></i>Orçado</span></div><div class="gr" id="g-rec"></div></div>
       <div class="bloco topo0"><div class="tit"><h3>DCM por mês, em % da receita</h3><p id="p-dcm"></p></div>
-        <div class="leg"><span><i class="ln" style="background:var(--azul)"></i>Realizado</span><span><i class="ln" style="background:var(--orc)"></i>Orçado</span><span><i style="background:#b3270030"></i>▼ Abaixo do orçado</span><span><i style="background:#13693f30"></i>▲ Acima</span></div><div class="gr" id="g-dcm"></div></div>
+        <div class="leg"><span><i class="ln" style="background:var(--azul)"></i>Realizado</span><span><i class="ln" style="background:var(--orc)"></i>Orçado</span><span><i style="background:#a8123a30"></i>▼ Abaixo do orçado</span><span><i style="background:#13693f30"></i>▲ Acima</span></div><div class="gr" id="g-dcm"></div></div>
     </div>
     <details class="nota" id="det-mes"><summary>Ver os números mês a mês</summary><div style="overflow:auto"><table class="t" id="tab-mes"></table></div></details>
 
@@ -125,7 +131,7 @@
   <div class="cx">
     <div><h5>Sobre este painel</h5>
       <p>Projeto de portfólio de Diego Carrasco Böhnke. A empresa é simulada e todos os valores dela são fictícios. Dólar, juros, inflação, commodities e preço ao produtor são reais (Banco Central, FRED e IBGE).</p>
-      <p>Não há vínculo com a Whirlpool, a Brastemp, a Consul nem com os clientes citados. Fotos e ícones pertencem às empresas. As fotos vêm das lojas oficiais das marcas; os ícones são os dos sites dos clientes, entregues por um serviço do Google.</p></div>
+      <p>Não há vínculo com a Whirlpool, a Brastemp, a Consul nem com os clientes citados. Fotos, ícones e logos pertencem às empresas e só identificam marcas e clientes. As fotos vêm das lojas oficiais das marcas; os ícones são os dos sites dos clientes, entregues por um serviço do Google.</p></div>
     <div><h5>Como ler</h5>
       <p><b>Margem bruta:</b> receita líquida menos materiais e fábrica.</p>
       <p><b>DCM:</b> margem de contribuição direta. É a margem bruta menos frete e garantia. Mostra o que cada venda deixa para pagar o resto da empresa.</p>
@@ -140,6 +146,6 @@
 <script src="kit/nucleo.js"></script>
 <script src="kit/fitas.js"></script>
 <script src="kit/matriz.js"></script>
-<script src="painel.js?v=4"></script>
+<script src="painel.js?v=5"></script>
 </body>
 </html>

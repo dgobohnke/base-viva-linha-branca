@@ -347,3 +347,21 @@ decisoes = [
   { texto = "O painel só é gravado se categoria, marca, canal, cliente, estado, matriz, pontes, fitas e quadro do ano somarem o todo.", dono = "A10" },
   { texto = "Fato público sobre empresa real leva fonte e data. O resto é dito como simulado.", dono = "A14" },
 ]
+
+[[reuniao]]
+id = "R21"
+data = 2027-01-01
+tema = "Logos e cores das marcas"
+participantes = ["A14"]
+pauta = "Pedido do Diego: usar o logo e a cor de cada marca e deixar claro o que são as barrinhas na base dos cartões."
+evidencia = "Cores tiradas dos logos enviados: Brastemp #df4e11 e Consul #85cb24. O vermelho de ruim se confundia com o laranja e virou carmim. Números do bloco de marcas conferidos contra a base. Identidade visual aprovada de novo, nota 8,5, com dois acertos feitos antes de publicar."
+debate = [
+  { agente = "A14", fala = "A barra agora se explica sozinha: percentual, cor e logo no próprio cartão." },
+  { agente = "A14", fala = "O logo da Brastemp no cartão mal se lê. Precisa ter a largura do da Consul." },
+  { agente = "A14", fala = "Na frase da Whirlpool, dizer só fictícios não basta. A receita é ancorada em balanços públicos, e isso precisa estar escrito." },
+]
+decisoes = [
+  { texto = "Cada cartão tem um pé branco com a parte de cada marca. Produto, que é de uma marca só, leva o logo ao lado do nome.", dono = "A14" },
+  { texto = "O logo da Whirlpool não vai no topo, para a página não parecer um resultado oficial. Fica só na frase que diz que os valores não são da companhia.", dono = "A14" },
+  { texto = "Bloco novo no capítulo 1: com que marcas vendemos.", dono = "A14" },
+]
