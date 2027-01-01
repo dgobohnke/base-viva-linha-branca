@@ -17,7 +17,8 @@ const neg=(v,c,d)=>v<0&&+(Math.abs(v)/d).toFixed(c)>0?NAD:'';
 const rs=(v,c)=>{const a=Math.abs(v);if(a<.5)return 'R$'+NB+'0';const [d,u,k]=a>=999500?[1e6,'bi',c??2]:a>=999.5?[1e3,'mi',c??(a<9995?1:0)]:[1,'mil',0];return neg(v,k,d)+'R$'+NB+n(a/d,k)+NB+u};
 const mi=v=>neg(v,0,1e3)+n(v/1e3);                                             // R$ milhões, sem unidade
 const pc=(a,b=1,c=1)=>b?neg(100*a/b,c,1)+n(100*a/b,c)+'%':'n/d';
-const seta=(d,tx)=>Math.abs(d)<1e-9?`<span class="neutro">= ${tx}</span>`:`<span class="${d>0?'bom':'ruim'}">${d>0?'▲':'▼'}${NB}${tx}</span>`;
+const seta=(d,tx)=>Math.abs(d)<1e-9?`<span class="neutro">${tx}</span>`:`<span class="${d>0?'bom':'ruim'}">${d>0?'▲':'▼'}${NB}${tx}</span>`;
+const pts=v=>Math.abs(v)<1.95?'ponto':'pontos';
 const varp=(a,b,c=1)=>b?seta(+(100*(a/b-1)).toFixed(c),n(100*(a/b-1),c)+'%'):'<span class="neutro">sem comparação</span>';
 const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],dt=s=>s.split('-').reverse().join('/');
 const DEF={mb:'Margem bruta\nReceita líquida menos materiais e fábrica. Ainda não desconta frete nem garantia.',dcm:'DCM, margem de contribuição direta\nO que sobra da receita líquida depois de materiais, fábrica, frete e garantia.',
@@ -60,7 +61,7 @@ sels.forEach(s=>s.addEventListener('change',()=>{sels.forEach(o=>o.value=s.value
 $('#ate').textContent=`Dados até ${dt(D.data_base)}`;
 
 /* ---------- placar ---------- */
-function placar(){const k=X.k,[r,m,e]=[k.receita,k.mb,k.ebit],cx=X.caixa,ant=per.antes,pp=(a,b)=>seta(+(100*(a-b)).toFixed(1),n(100*(a-b),1)+NB+'p.p.');
+function placar(){const k=X.k,[r,m,e]=[k.receita,k.mb,k.ebit],cx=X.caixa,ant=per.antes,pp=(a,b)=>seta(+(100*(a-b)).toFixed(1),n(100*(a-b),1)+NB+pts(100*(a-b)));
   const q=(r_,v,s,d)=>`<div class="kpi"><div class="r">${r_}</div><div class="v">${v}${s?`<small>${s}</small>`:''}</div><div class="d">${d.filter(Boolean).join('<br>')}</div></div>`;
   $('#placar').innerHTML=
    q(def('receita','Receita líquida'),rs(r[0]),'',[`${varp(r[0],r[1])} contra o orçado`,r[2]!=null&&`${varp(r[0],r[2])} contra ${ant}`])+
@@ -104,7 +105,7 @@ function mapa(){const el=$('#mapa'),W=el.clientWidth||600,k=1000/W,T=soma(UFS.ma
      return f?`<text x="${x+f[0]*(Math.max(r,3*k)+5*k)}" y="${y+fs*.35+f[1]*fs*1.3}" font-size="${fs}" fill="#17365d" style="text-anchor:start;paint-order:stroke" stroke="#fff" stroke-width="${3*k}">${u}</text>`:`<text x="${x}" y="${y+r+fs*1.02}" font-size="${fs}" fill="#17365d" style="paint-order:stroke" stroke="#ffffffb0" stroke-width="${2.4*k}">${u}</text>`}).join('')}</svg>`;
   $('#rampa').innerHTML=`<span>${corM==='m'?'Margem bruta':'DCM'}: ${pc(lo,1,1)}</span><i style="background:linear-gradient(90deg,${mistura(0)},${mistura(1)})"></i><span>${pc(hi,1,1)} ou mais</span><span class="dir">Círculo: receita</span>`;
   ficha();regioes()}
-function ficha(){const T=junta(UFS),L=ufS?[ufS]:regS?UFS.filter(u=>C.ufs[u][1]===regS):UFS,s=junta(L),nome=ufS?C.ufs[ufS][0]:regS||'Brasil',x=ufS&&X.uf[ufS],dif=c=>{if(!s.r||!T.r)return 'sem venda no período';const v=100*(s[c]/s.r-T[c]/T.r);return seta(+v.toFixed(1),n(v,1)+NB+'p.p.')+' contra o país'};let lp,lc;
+function ficha(){const T=junta(UFS),L=ufS?[ufS]:regS?UFS.filter(u=>C.ufs[u][1]===regS):UFS,s=junta(L),nome=ufS?C.ufs[ufS][0]:regS||'Brasil',x=ufS&&X.uf[ufS],dif=c=>{if(!s.r||!T.r)return 'sem venda no período';const v=100*(s[c]/s.r-T[c]/T.r);return seta(+v.toFixed(1),n(v,1)+NB+pts(v))+' contra o país'};let lp,lc;
   if(x){lp=x.p;lc=x.c}else{const v=new Map();UFS.filter(u=>L.includes(u)&&X.uf[u]).forEach(u=>v.set(X.uf[u].c,(v.get(X.uf[u].c)||0)+soma(X.uf[u].r)));lp=!regS?lider(p=>catM<0||P[p][3]===catM):null;
     if(!regS){const c=new Map();X.mx.c.forEach((z,i)=>c.set(z,(c.get(z)||0)+X.mx.r[i]));lc=[...c].filter(z=>!CLI[z[0]][0].startsWith('Demais')).sort((a,b)=>b[1]-a[1])[0][0]}}
   $('#ficha').innerHTML=`<div class="cabe"><h4>${esc(nome)}</h4><span>${esc(ufS?C.ufs[ufS][1]:regS?`${L.length} estados`:catM<0?'todas as categorias':CAT[catM])}</span></div>
@@ -123,8 +124,8 @@ let todos=false;
 const GR=(()=>{const m=new Map();CLI.forEach((c,i)=>{const k=c[3]||'#'+i;m.set(k,[...(m.get(k)||[]),i])});return [...m].map(([k,l])=>({nome:k[0]==='#'?CLI[l[0]][0]:k,l}))})();
 function clientes(){const T=X.k.receita[0],L=GR.map(g=>{const l=[...g.l].sort((a,b)=>X.cli[b][0]-X.cli[a][0]);return [l,l.map(i=>X.cli[i]).reduce((a,b)=>a.map((x,i)=>x==null||b[i]==null?null:x+b[i])),g.nome]}).filter(x=>x[1][0]>0).sort((a,b)=>b[1][0]-a[1][0]),mx=L[0][1][0],Q=innerWidth<700?6:10,Z=todos?L:L.slice(0,Q);
   $('#clis').innerHTML=Z.map(([l,[r,m,d,,,a,o,sal,rj],nome])=>{const i=l[0];return `<div class="cli">${icone(i)}<div class="n">${esc(nome)}<small>${esc(CANAL[CLI[i][1]])}${l.length>1?` · ${l.map(j=>esc(CLI[j][0].replace(/ \(.*/,''))).join(' e ')}`:''}</small></div><div class="v">${rs(r)}<small>${pc(r,T)} da receita</small></div><div class="bar"><i style="width:${(100*r/mx).toFixed(1)}%"></i></div>
-    <div class="x"><span>Margem bruta <b>${pc(m,r)}</b></span><span>DCM <b>${pc(d,r)}</b></span>${o?`<span>${varp(r,o,0)} contra o orçado</span>`:''}${a?`<span>${varp(r,a,0)} contra ${per.antes}</span>`:''}<span>A receber <b>${rs(sal)}</b></span>${rj>1000?`<span class="ruim">▼ ${rs(rj)} em recuperação judicial</span>`:''}</div></div>`}).join('');
-  $('#mais-clis').textContent=todos?`Mostrar só os ${Q} maiores`:`Ver todos os clientes (${L.length})`}
+    <div class="x">${o||a?`<span class="rc">Receita ${[o?`${varp(r,o,0)} contra o orçado`:'',a?`${varp(r,a,0)} contra ${per.antes}`:''].filter(Boolean).join(' e ')}</span>`:''}<span>Margem bruta <b>${pc(m,r)}</b></span><span>DCM <b>${pc(d,r)}</b></span><span>A receber <b>${rs(sal)}</b></span>${rj>1000?`<span class="ruim">▼ ${rs(rj)} em recuperação judicial</span>`:''}</div></div>`}).join('');
+  $('#mais-clis').textContent=todos?`Mostrar só os ${Q} maiores`:`Ver todos os grupos de clientes (${L.length})`}
 $('#mais-clis').addEventListener('click',()=>{todos=!todos;clientes()});
 
 /* ---------- 2. gráficos mensais ---------- */
@@ -167,15 +168,28 @@ function matriz(){const m=X.mx,el=$('#matriz'),T=mxV==='r'?'receita':'margem bru
   const L=m.p.map((p,i)=>({marca:C.marcas[P[p][2]],categoria:CAT[P[p][3]],tipo:P[p][4],produto:`${P[p][0]} · ${P[p][1]}`,canal:CANAL[CLI[m.c[i]][1]],cliente:CLI[m.c[i]][0],r:m.r[i],m:m.m[i],d:m.d[i],i:m.i[i],b:m.b[i],a:m.a?m.a[i]:0,p,c:m.c[i]}));
   const canal=mxC==='canal',cfg={idioma:'pt',periodo:per.rotulo,escopo:'Brasil',escopoDe:`da ${T}`,valor:mxV,cores:['#17365d'],series:{campo:'marca',rotulo:'Marca',itens:C.marcas.map(x=>({valor:x,rotulo:x,cor:{Brastemp:vb,Consul:vc}[x]||'#8793a3'}))},
    niveis:[{campo:'categoria',rotulo:'Categoria'},{campo:'tipo',rotulo:'Tipo',curto:'tipos'},{campo:'produto',rotulo:'Produto',curto:'produtos'}],coluna:canal?{campo:'canal',rotulo:'Canal'}:{campo:'cliente',rotulo:'Cliente'},
-   entidade:canal?{campo:'cliente',rotulo:'Cliente',plural:'clientes'}:{campo:'produto',rotulo:'Produto',plural:'produtos'},textos:{subtotal:'total',doTotal:`da ${T}`},
+   entidade:canal?{campo:'cliente',rotulo:'Cliente',plural:'clientes'}:{campo:'produto',rotulo:'Produto',plural:'produtos'},textos:(pl=>({subtotal:'total',doTotal:`da ${T}`,ambos:'as duas marcas',pz:`Quantos ${pl} fazem 80% da ${T}`,pzs:()=>'Classe A: os que somam os primeiros 80%. Classe B: até 95%. Classe C: o resto. A linha mostra o acumulado.',base:`do total de ${pl}`,cobre:`${T[0].toUpperCase()+T.slice(1)} da classe A`,classeAc:'da classe A nas duas marcas',linha80:'80%',ca:'A: primeiros 80%',cb:'B: de 80% a 95%',cc:'C: últimos 5%',ataque:'Os que formam os 80%',presentes:'compram as duas marcas'}))(canal?'clientes':'produtos'),
    exportar:[['marca','Marca'],['categoria','Categoria'],['tipo','Tipo'],['produto','Produto'],['canal','Canal'],['cliente','Cliente'],[mxV,`${mxV==='r'?'Receita líquida':'Margem bruta'} (R$ mil, fictício)`]],
    matriz:{colunas:canal?6:5,opcoesColunas:canal?[6]:[5,8,12],abertos:[]}};
-  const ctx=KitDash.contexto(cfg,L);ctx.fmt=v=>rs(v);gavM=KitDash.Gaveta(ctx);const abre=gavM.abrir;gavM.abrir=s=>{abre(s);extra(gavM.el,s.linhas)};
+  const ctx=KitDash.contexto(cfg,L);ctx.fmt=v=>rs(v);gavM=KitDash.Gaveta(ctx);const abre=gavM.abrir;gavM.abrir=s=>{abre(s);extra(gavM.el,s,canal)};
   const g=KitDash.Matriz(el,ctx,{gaveta:gavM});el.classList.toggle('so1',canal);
   const grid=$('.kd-grid',el),ve=new MutationObserver(()=>decora(grid,L,canal));decora(grid,L,canal);ve.observe(grid,{childList:true});
-  $('#n-matriz').textContent=`Contorno vermelho: DCM abaixo de 2%, vende sem ganhar. M. bruta é a margem bruta. A comparação é contra o orçado onde ele existe (categoria por canal); nos outros cartões, contra ${per.antes}. Toque no nome para abrir os produtos e no cartão para ver o detalhe.`}
-function extra(raiz,L){const s=k=>soma(L.map(x=>x[k])),r=s('r'),k=(a,b,c)=>`<div class="kd-k"><span>${a}</span><b>${b}</b><span>${c}</span></div>`,a=s('a');
-  $('.kd-kpis',raiz).insertAdjacentHTML('afterend',`<div class="kd-kpis" style="margin-top:8px">${a?k(`Receita contra ${per.antes}`,varp(r,a),`era ${rs(a)}`):k('Receita líquida',rs(r),per.rotulo)}${k('Margem bruta',pc(s('m'),r),rs(s('m')))}${k('DCM',s('d')<.02*r?`<span class="ruim">▼${NB}${pc(s('d'),r)}</span>`:pc(s('d'),r),`${rs(s('d'))} depois de frete e garantia`)}${k('Verba comercial',pc(s('i'),s('b')),'da receita bruta')}</div>`)}
+  $('#n-matriz').textContent=`Contorno vermelho: DCM abaixo de 2%, vende sem ganhar. M. bruta é a margem bruta. A seta compara ${mxV==='r'?'a receita':'a margem bruta em reais'} com o orçado onde ele existe (categoria por canal)${mxV==='r'?`; nos outros cartões, com ${per.antes}`:''}. Toque no nome para abrir os produtos e no cartão para ver o detalhe.`}
+/* gaveta do kit em linguagem de negócio: orçado, quanto cada parte deixa e o valor na ponta da barra */
+function extra(raiz,s,canal){const L=s.linhas,so=k=>soma(L.map(x=>x[k])),r=so('r'),a=so('a'),uni=c=>[...new Set(L.map(x=>x[c]))],cats=uni('categoria'),cans=uni('canal'),nm=mxV==='r'?'Receita':'Margem bruta',
+   k=(a,b,c)=>`<div class="kd-k"><span>${a}</span><b>${b}</b><span>${c}</span></div>`,dcm=(d,r)=>d<.02*r?`<span class="ruim">${d<0?'negativa':'baixa'}: ${pc(d,r)}</span>`:pc(d,r),
+   or=canal&&(s.prof||0)<2?orcado(s.prof?cats[0]:'',cans.length===1?cans[0]:''):null,ka=a?k(`Receita contra ${per.antes}`,varp(r,a),`era ${rs(a)}`):'',
+   g=c=>{const m=new Map();L.forEach(x=>{const o=m.get(x[c])||{r:0,m:0,d:0};o.r+=x.r;o.m+=x.m;o.d+=x.d;m.set(x[c],o)});return [...m].filter(z=>z[1].r>0).sort((a,b)=>b[1].r-a[1].r)},
+   bl=(t,c)=>{const l=g(c);return l.length<2?'':`<tr class="gr"><th scope="colgroup" colspan="4">${t}</th></tr>`+l.slice(0,6).map(([x,o])=>`<tr><td>${esc(x)}</td><td>${rs(o.r)}</td><td>${pc(o.m,o.r)}</td><td>${dcm(o.d,o.r)}</td></tr>`).join('')},
+   corpo=bl('Por marca','marca')+(cats.length>1?bl('Por categoria','categoria'):uni('tipo').length>1?bl('Por tipo','tipo'):bl('Por produto','produto'))+bl('Por cliente','cliente');
+  const q=$('.kd-kpis .kd-k:nth-child(4)',raiz);if(q)q.outerHTML=or?k(`${nm} contra o orçado`,varp(so(mxV),or),`orçado de ${rs(or)}`):ka||k('Orçado','n/d','só existe por categoria e canal');
+  $('.kd-kpis',raiz).insertAdjacentHTML('afterend',`<div class="kd-kpis kpi2">${or?ka:''}${k('Margem bruta',pc(so('m'),r),rs(so('m')))}${k('DCM',dcm(so('d'),r),`${rs(so('d'))} depois de frete e garantia`)}${k('Verba comercial',pc(so('i'),so('b')),'da receita bruta')}</div>${corpo?`<h3>Quanto cada parte deixa</h3><div class="rol"><table class="t"><thead><tr><th scope="col"></th><th scope="col">Receita</th><th scope="col">Margem bruta</th><th scope="col">DCM</th></tr></thead><tbody>${corpo}</tbody></table></div>`:''}`);
+  $$('.kd-lin',raiz).forEach(l=>{const v=$('.v',l),[t,p]=v.innerHTML.split('<br>');if(!p)return;const V=p.split(' · ');$$('.b>div',l).forEach((b,i)=>{if(parseFloat(b.style.width)<=0){b.remove();return}const w=parseFloat(b.style.width)/100,x=V[i].match(/^(.*?)\s(−?R\$.*)$/)||[0,'',V[i]];b.style.width='';b.style.flex=`0 0 calc((100% - var(--pt))*${w.toFixed(4)})`;const d=document.createElement('div');d.className='bl';b.replaceWith(d);d.append(b);d.insertAdjacentHTML('beforeend',`<em><s>${x[1]} </s>${x[2]}</em>`)});v.innerHTML=t});
+  /* no celular o Pareto vira lista, com o nome inteiro e a linha dos 80% no lugar certo */
+  const sv=$('.kd-pz svg',raiz);if(sv){const d=document.createElement('div');if(raiz.clientWidth>=700){d.className='rol';sv.replaceWith(d);d.append(sv);return}
+   const V=g(canal?'cliente':'produto').map(([x,o])=>[x,o[mxV]]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]),T=soma(V.map(x=>x[1])),mx=V[0][1];let ac=0,cortou=false;
+   let q=0,c80=V.length;for(const [i,x] of V.entries()){q+=x[1];if(q/T>=.8){c80=i+1;break}}const N=Math.min(V.length,Math.max(12,c80+1));$('.kd-pz .kd-note',raiz).textContent='Classe A: os que somam os primeiros 80%. Classe B: até 95%. Classe C: o resto.';
+   d.className='par';d.innerHTML='<ol>'+V.slice(0,N).map(([x,v])=>{const antes=ac/T;ac+=v;const cl=antes<.8?'A':antes<.95?'B':'C',corte=!cortou&&ac/T>=.8;if(corte)cortou=true;return `<li><span>${esc(x)}</span><b>${rs(v)}</b><i class="c${cl}" style="width:${(100*v/mx).toFixed(1)}%"></i><em>${pc(ac,T,0)} somados</em></li>${corte?`<li class="corte">Até aqui, mais de 80% da ${mxV==='r'?'receita':'margem bruta'}</li>`:''}`}).join('')+'</ol>'+(V.length>N?`<p>Mais ${V.length-N}, que somam ${pc(T-soma(V.slice(0,N).map(x=>x[1])),T,0)}.</p>`:'');sv.replaceWith(d)}}
 function decora(grid,L,canal){const cols=[...new Set($$('.kd-card',grid).map(c=>c.dataset.c))],vis=new Set(cols),cubo=new Map(),som_=(k,x)=>{let o=cubo.get(k);if(!o)cubo.set(k,o={r:0,m:0,d:0,a:0});o.r+=x.r;o.m+=x.m;o.d+=x.d;o.a+=x.a;return o},cmp=canal?'canal':'cliente',lid=new Map();
   L.forEach(x=>{const c=vis.has(x[cmp])?x[cmp]:OUT;let cam='';['','categoria','tipo','produto'].forEach((k,d)=>{if(d)cam=d===1?x[k]:cam+SEP+x[k];som_(cam+'|',x);som_(cam+'|'+c,x);if(d){let z=lid.get(cam);if(!z)lid.set(cam,z=new Map());z.set(x.p,(z.get(x.p)||0)+x.r)}})});
   grid.style.setProperty('--n',cols.length);
@@ -183,9 +197,10 @@ function decora(grid,L,canal){const cols=[...new Set($$('.kd-card',grid).map(c=>
   $$('.kd-card:not(.zero)',grid).forEach(c=>{const cam=c.dataset.p,co=c.dataset.c,o=cubo.get(cam+'|'+co);if(!o)return;const ni=cam?cam.split(SEP).length:0;let dv='';
    if(co)c.style.setProperty('--f',Math.min(1,Math.sqrt(Math.max(0,o[mxV])/(mxs[ni]||1))).toFixed(2));
    if(o.d<.02*o.r)c.classList.add('semganho');
-   const or=canal&&ni<2?orcado(cam,co):null,w=c.classList.contains('st')||c.classList.contains('tt'),f=(a,b,t)=>{const z=100*(a/b-1),c=Math.abs(z)<9.95?1:0;return `<span>vs ${t}</span>${w?`<b>${z>=0?'▲':'▼'}${NB}${n(z,c)}%</b>`:varp(a,b,c)}`};
-   const an=/^\d{4}$/.test(per.antes)?per.antes:'ano ant.';if(or)dv=f(o[mxV],or,'orçado');else if(mxV==='r'&&o.a>0&&X.mx.a)dv=o.a<o.r/50?`<span>vs ${an}</span><b>novo</b>`:f(o.r,o.a,an);
-   $('.p',c).insertAdjacentHTML('afterend',`<div class="mb"><span>M. bruta</span><b>${pc(o.m,o.r)}</b></div><div class="mb"><span>DCM</span><b${o.d<.02*o.r?` class="ruim">▼${NB}`:'>'}${pc(o.d,o.r)}</b></div>${dv?`<div class="dv">${dv}</div>`:''}`)});
+   const or=canal&&ni<2?orcado(cam,co):null,w=c.classList.contains('st')||c.classList.contains('tt'),f=(a,b,t)=>{const z=100*(a/b-1),c=Math.abs(z)<9.95?1:0;return `${w?`<b>${z>=0?'▲':'▼'}${NB}${n(z,c)}%</b>`:varp(a,b,c)} <span>vs ${t}</span>`};
+   const an=/^\d{4}$/.test(per.antes)?per.antes:'ano ant.';if(or)dv=f(o[mxV],or,'orçado');else if(mxV==='r'&&o.a>0&&X.mx.a)dv=o.a<o.r/50?'<b>novo</b> <span>no período</span>':f(o.r,o.a,an);
+   if(dv)$('.t',c).insertAdjacentHTML('afterend',`<div class="dv">${dv}</div>`);
+   $('.p',c).insertAdjacentHTML('afterend',`<div class="mb"><span>M. bruta</span><b>${pc(o.m,o.r)}</b></div><div class="mb"><span>${o.d<.02*o.r?'DCM baixa':'DCM'}</span><b${o.d<.02*o.r?' class="ruim"':''}>${pc(o.d,o.r)}</b></div>`)});
   $$('.kd-fam',grid).forEach(f=>{const nome=f.querySelector('span:not(.car)'),cam=f.dataset.f!=null?f.dataset.f:f.nextElementSibling.dataset.p,z=lid.get(cam);if(!z)return;const l=[...z].sort((a,b)=>b[1]-a[1])[0][0];
    f.insertAdjacentHTML('afterbegin',`<span class="th">${foto(l,.77,240)}</span>`);nome.classList.add('tx');if(cam.split(SEP).length===3){const [s,d]=nome.textContent.split(' · ');nome.innerHTML=`${esc(s)}<small>${esc(d)}</small>`}});
   $$('.kd-hd',grid).slice(1).forEach((h,j)=>{const c=cols[j];if(!c)return;const ids=canal?X.cli.map((v,i)=>[i,v[0]]).filter(([i,v])=>v>0&&CANAL[CLI[i][1]]===c&&!CLI[i][0].startsWith('Demais')).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]):c===OUT?[]:[CLI.findIndex(x=>x[0]===c)];h.insertAdjacentHTML('afterbegin',`<div class="icos">${ids.map(i=>icone(i,'p')).join('')}</div>`)})}
@@ -214,17 +229,17 @@ function fitas(q){const Z=F.fitas,v=a=>q<0?soma(a):a[q],cx=q<0?Z.saldo[0]-Z.sald
 function fecho(){const d=F.divida,liq=d.bruta-d.caixa,o=F.fora,mx=Math.max(d.bruta,d.caixa,d.risco_sacado),b=(t,v,st)=>`<div class="ln"><span>${t}</span><div><i style="width:${(64*v/mx).toFixed(1)}%;${st}"></i><b>${rs(v)}</b></div></div>`;
   const at=F.ebit_caixa;
   $('#t-ec').textContent=at[at.length-1][1]<0?`Por que o caixa caiu ${rs(-at[at.length-1][1])}`:`Por que o caixa subiu ${rs(at[at.length-1][1])}`;ponte($('#ponte-caixa'),at,true);
-  $('#n-giro').textContent=F.giro.seguro>0?`O seguro de crédito entrou uma vez só. Sem ele, o caixa teria ${at[at.length-1][1]-F.giro.seguro<0?'caído':'subido'} ${rs(Math.abs(at[at.length-1][1]-F.giro.seguro))}.`:'';
+  $('#n-giro').textContent=F.giro.seguro>0?`O seguro de crédito não se repete todo ano. Sem ele, o caixa teria ${at[at.length-1][1]-F.giro.seguro<0?'caído':'subido'} ${rs(Math.abs(at[at.length-1][1]-F.giro.seguro))}.`:'';
   $('#t-div').textContent=Math.abs(liq)<5e4?'A dívida líquida é zero. O risco sacado, não.':`Dívida líquida de ${rs(liq)}, sem contar o risco sacado`;
   $('#p-div').textContent=`O banco paga o fornecedor e a empresa paga o banco em até ${d.prazo} dias. Não entra na dívida, mas custou ${rs(d.encargo)} no ano.`;
   $('#div').innerHTML=b('Dívida com bancos',d.bruta,'background:var(--tinta)')+b('Caixa',d.caixa,'background:var(--azul)')+b('Risco sacado',d.risco_sacado,'background:repeating-linear-gradient(-45deg,#17365d 0 6px,#5f7899 6px 10px)');
-  $('#fora').innerHTML=o.descoberto>0?`<b><span class="ruim">▼ ${rs(o.descoberto)}</span> ainda fora do resultado</b><p>Dos ${rs(o.congelado)} presos na recuperação judicial do Grupo Casas Bahia (${o.partes.map(([c,v])=>`${esc(c.replace(/ \(.*/,''))}${NB}${mi(v)}`).join(' e ')}), só ${rs(o.provisao)} têm provisão. O resto depende do seguro${o.ate?`, previsto até ${o.ate}`:''}.</p>`:'';$('#fora').hidden=!(o.descoberto>0);
+  $('#fora').innerHTML=o.descoberto>0?`<b><span class="ruim">▼ ${rs(o.descoberto)}</span> ainda fora do resultado</b><p>Dos ${rs(o.congelado)} presos na recuperação judicial do Grupo Casas Bahia (${o.partes.map(([c,v])=>`${esc(c.replace(/ \(.*/,''))}${NB}${mi(v)}`).join(' e ')}), só ${rs(o.provisao)} têm provisão. O resto depende do seguro${o.ate?`, previsto até ${o.ate}`:''}.</p><p class="fonte">O pedido de recuperação é fato público, de <a href="https://www.bloomberglinea.com.br/negocios/casas-bahia-protocola-recuperacao-judicial-apos-quatro-anos-de-alerta-do-mercado/" rel="noopener">16/08/2026 (Bloomberg Línea)</a>. Saldos, provisão e seguro são simulados.</p>`:'';$('#fora').hidden=!(o.descoberto>0);
   $('#t-dec').textContent=`${['','Uma decisão','Duas decisões','Três decisões'][F.decisoes.length]||'Decisões'} para ${F.ano+1}`;
   $('#decs').innerHTML=F.decisoes.map(x=>`<article class="dec"><div class="tr"><div class="etq"><b>${rs(x.v)}</b><span>${esc(x.rotulo)}</span></div></div><h4>${esc(tx(x.t))}</h4><p><b>A conta.</b> ${esc(tx(x.conta))}</p><p class="ap">${esc(tx(x.apoio))}</p><div class="qm"><div><span>Dono:</span> ${esc(x.dono)}</div><div><span>Até</span> ${x.prazo}</div></div></article>`).join('')}
 
 /* saldo de caixa dia a dia contra o mínimo */
 function saldo(){const S=F.saldo,a=S.dias,mn=F.divida.minimo/1e3,el=$('#g-saldo'),W=el.clientWidth,H=170,pad=44,[im,dia]=S.menor,lo=Math.min(mn,a[im])*.9,hi=Math.max(...a)*1.03,x=i=>pad+(W-pad-42)*i/(a.length-1),y=v=>10+124*(1-(v-lo)/(hi-lo)),bi=a.length>365,ini=[0,31,59+bi,90+bi,120+bi,151+bi,181+bi,212+bi,243+bi,273+bi,304+bi,334+bi,a.length],u=a.length-1,perto=a[im]<mn*1.05,ml=mn.toLocaleString('pt-BR');
-  $('#t-saldo').textContent=a[im]<mn?`O caixa furou o mínimo em ${dia}`:perto?`O caixa encostou no mínimo em ${dia}`:`O menor caixa do ano foi em ${dia}`;
+  $('#p-saldo').textContent=`Saldo de caixa, dia a dia, em R$ milhões. ${S.aviso||''}`;$('#t-saldo').textContent=a[im]<mn?`O caixa furou o mínimo em ${dia}`:perto?`O caixa encostou no mínimo em ${dia}`:`O menor caixa do ano foi em ${dia}`;
   const rot=(i,dy)=>`<circle cx="${x(i)}" cy="${y(a[i])}" r="4.5" fill="var(--azul)" stroke="#fff" stroke-width="2"/><text class="f" x="${Math.min(x(i),W-18)}" y="${y(a[i])+dy}" text-anchor="middle" style="paint-order:stroke" stroke="#fff" stroke-width="4">${n(a[i])}</text>`;
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="group" aria-label="Saldo de caixa dia a dia em ${F.ano}"><line x1="${pad}" x2="${W}" y1="${y(mn)}" y2="${y(mn)}" stroke="var(--orc)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="0" y="${y(mn)-3}">mínimo</text><text x="0" y="${y(mn)+12}">${ml}</text>
    <path d="${a.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('')}" fill="none" stroke="var(--azul)" stroke-width="2" stroke-linejoin="round"/>${rot(im,20)}<circle cx="${x(u)}" cy="${y(a[u])}" r="4.5" fill="var(--azul)" stroke="#fff" stroke-width="2"/><text class="f" x="${x(u)+8}" y="${y(a[u])+4}">${n(a[u])}</text>
@@ -232,7 +247,7 @@ function saldo(){const S=F.saldo,a=S.dias,mn=F.divida.minimo/1e3,el=$('#g-saldo'
 
 /* ---------- montagem ---------- */
 function variavel(){const f=X.frases,k=X.k,qt=v=>v>=1e6?n(v/1e6,1)+NB+'milhões de':n(v/1e3)+NB+'mil',rep=X.cat[CAT.indexOf('Peças de reposição')]?.at(-1)||0,ms=Math.max(1,Math.round((new Date(per.ate)-new Date(per.de))/2.63e9));
-  $('#f-negocio').textContent=tx(f.negocio);$('#r-negocio').textContent=`${per.rotulo} · ${qt(X.pecas[0]-rep)} produtos${rep?` e ${qt(rep)} peças de reposição`:''}${per.meses_cheios&&ms>1?`, ${n(X.pecas[0]/ms/1e3)} mil unidades por mês`:''} · ${P.length} itens no catálogo, ${CLI.length} clientes, 27 estados`;
+  $('#f-negocio').textContent=tx(f.negocio);$('#r-negocio').textContent=`${per.rotulo} · ${qt(X.pecas[0]-rep)} produtos${rep?` e ${qt(rep)} peças de reposição`:''}${per.meses_cheios&&ms>1?`, ${n(X.pecas[0]/ms/1e3)} mil unidades por mês`:''} · ${P.length} itens no catálogo, ${GR.length} grupos de clientes, 26 estados e DF`;
   $('#f-mapa').textContent=tx(f.mapa);$('#f-clientes').textContent=tx(f.clientes);$('#f-performance').textContent=tx(f.performance);$('#f-matriz').textContent=tx(f.matriz);
   $('#r-performance').textContent=$('#r-placar').textContent=`${per.rotulo} · comparado com o orçado e com ${per.antes}`;
   $('#p-rec').textContent=`${per.rotulo}: ${rs(k.receita[0])}, ${rs(Math.abs(k.receita[0]-k.receita[1]))} ${k.receita[0]<k.receita[1]?'abaixo':'acima'} do orçado.`;

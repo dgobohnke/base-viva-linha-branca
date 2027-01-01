@@ -176,7 +176,8 @@ class Painel:
         o["cli"] = [[*(round(g[c].get(i, 0)) for c in "rmdib"), round(h.get(i, 0)) if tem1 else None, None if oc is None else round(oc[i]), round(cr[i][0]), round(cr[i][1])] for i in range(len(self.cli))]
         # matriz: produto x cliente
         g, h = v.groupby(["p", "c"])[["r", "m", "d", "i", "b"]].sum() / 1e3, v1.groupby(["p", "c"])["r"].sum().rename("a") / 1e3
-        m = g.join(h, how="outer").fillna(0).round(1).reset_index()
+        m = g.join(h, how="outer").fillna(0)
+        m = m.round(1).where(m.abs() >= 1e3, m.round(2)).reset_index()                       # valor pequeno leva mais uma casa, para a margem bater com a da base
         m = m[(m["r"] != 0) | (m["a"] != 0)].astype({"i": int, "b": int})
         o["mx"] = {c: m[c].tolist() for c in ["p", "c", "r", "m", "d", "i", "b"] + (["a"] if tem1 else [])}
         # ponte da DCM
@@ -198,7 +199,11 @@ class Painel:
         a, b = (g["m"] / g["r"]).idxmax(), (g["d"] / g["r"]).idxmin()
         pa, pb = pct(g.at[a, "m"] / g.at[a, "r"]), pct(g.at[b, "d"] / g.at[b, "r"])
         sp = sum(o["uf"]["SP"]["r"]) / g["r"].sum()
-        fr["mapa"] = (f"O {a} tem a maior margem bruta ({pa}) e a menor DCM ({pb}), porque o frete e a garantia pesam mais lá." if a == b else
+        fv = self._corta(self.t["fato_vendas"], p["_a"], p["_b"])
+        fv = fv.groupby(self.uf["regiao"].reindex(fv["uf"]).to_numpy())[["custo_logistica", "custo_garantia", "receita_liquida"]].sum()
+        pesa = lambda c: (fv[c] / fv["receita_liquida"]).idxmax() == a
+        por = "o frete pesa" if pesa("custo_logistica") else "a garantia pesa" if pesa("custo_garantia") else "frete e garantia somados pesam"
+        fr["mapa"] = (f"O {a} tem a maior margem bruta ({pa}) e a menor DCM ({pb}), porque {por} mais lá." if a == b else
                       f"O {a} tem a maior margem bruta ({pa}). Depois de frete e garantia, a menor DCM é do {b} ({pb}).") + f" São Paulo sozinho faz {pct(sp, 0)} da receita."
         # clientes
         c = self.cli["cliente"].tolist()
@@ -225,7 +230,7 @@ class Painel:
         fr["matriz"] = f"{NOME_CANAL.get(n, n)} tem a menor DCM entre os canais ({pct(dc)}) e " + (f"foi o único acima do orçado ({pct(dv, 0, True)})." if dv > 0.005 and sum(x[2] > 0.005 for x in ch) == 1 else f"vendeu {pct(abs(dv), 0)} {'acima' if dv > 0 else 'abaixo'} do orçado.")
         if z["r"].sum() >= 1e6:
             nomes = [self.rot[i] for i in z.groupby(level=0)["r"].sum().sort_values(ascending=False).index[:2]]
-            fr["matriz"] += f" Há {rs(z['r'].sum())} de receita em combinações com DCM abaixo de 2%, {'quase tudo em' if len(nomes) == 1 else 'a maior parte em'} {' e '.join(n.lower() for n in nomes)}."
+            fr["matriz"] += f" Há {rs(z['r'].sum())} de receita em combinações com DCM abaixo de 2%, {'quase tudo em' if len(nomes) == 1 else 'a maior parte em'} {' e '.join(n.lower() for n in nomes)}. Levar todas a 2% renderia {rs((0.02 * z['r'] - z['d']).sum())}."
         return fr
 
     # ---------- série mensal ----------
@@ -280,7 +285,7 @@ class Painel:
         (jan, fev, mar), _ = self.chegada()
         vai = lambda x: f"{pct(abs(x))} {'mais caro' if x >= 0 else 'mais barato'}"
         return {"meses": list(g.index), "linhas": [dict(n=n, serie=[round(x / g[c].iloc[0] * 100, 1) for x in g[c]], var=round(a[c] / b[c] - 1, 4), efeito=round(e, 1), nota=nota.get(n, t)) for n, c, e, t in linhas],
-                "formacao": [round(x, 4) for x in (jan, fev, mar)], "frase": f"O mercado dos últimos 90 dias já definiu o custo do começo de {self.ano + 1}: contra dezembro, janeiro sai {vai(jan)} e fevereiro, {vai(fev) if jan * fev < 0 else pct(abs(fev))}."}
+                "formacao": [round(x, 4) for x in (jan, fev, mar)], "frase": f"O mercado dos últimos 90 dias já definiu o custo do começo de {self.ano + 1}: contra o fim de dezembro, janeiro sai {vai(jan)} e fevereiro, {vai(fev) if jan * fev < 0 else pct(abs(fev))}."}
 
     def chegada(self):
         """O custo de hoje usa o mercado de 60 a 90 dias atrás. Então o de janeiro e o de fevereiro já estão definidos, e março repete o mercado de dezembro.
@@ -301,6 +306,21 @@ class Painel:
         medio = (alta * gasto).sum(axis=1) / gasto.sum(axis=1)
         return (float(medio[1]), float(medio[2]), float(medio[3])), float((alta * gasto).sum().sum())
 
+    def previsto(self):
+        """Quanto dessa alta o orçamento do ano seguinte já tem: custo de materiais por peça orçado, mês a mês, contra o realizado em dezembro, sobre os gastos do ano."""
+        a, o = self.ano, self.t["fato_orcamento_produto_mensal"]
+        v = self.t["fato_vendas"]
+        v = v[v["data"].dt.year == a]
+        mes = v["data"].dt.month
+        gasto = v.groupby([v["produto_id"], mes])["custo_materiais"].sum().unstack()
+        dz = v[mes == 12].groupby("produto_id")[["custo_materiais", "quantidade"]].sum()
+        o = o[o["data_mes"].dt.year == a + 1]
+        if o.empty:
+            return 0.0
+        orc = o["custo_materiais"] / o["quantidade"].where(o["quantidade"] > 0)
+        orc = orc.groupby([o["produto_id"], o["data_mes"].dt.month]).mean().unstack()
+        return float((orc.div(dz["custo_materiais"] / dz["quantidade"], axis=0).sub(1) * gasto).sum().sum())
+
     # ---------- fechamento do ano ----------
     def fechamento(self):
         a, t = self.ano, self.t
@@ -317,18 +337,21 @@ class Painel:
         z = t["fato_ponte_mensal"]
         e = z[z["ano_mes"].str[:4] == str(a)].groupby("efeito")["valor"].sum()
         dif = {c: pl[c][0] - pl[c][1] for c in (310, 315, 320, 400, 206)}
-        pt = [["Volume e mix", e["Volume"] + e["Mix de produtos"]], ["Preço e canal", e["Preço e canal"]], ["Câmbio", e["Câmbio"]], ["Commodities e inflação", e["Commodities"] + e["Inflação de insumos"]],
+        pt = [["Volume e mix", e["Volume"] + e["Mix de produtos"]], ["Preço e canal", e["Preço e canal"]], ["Matérias-primas e câmbio", e["Câmbio"] + e["Commodities"] + e["Inflação de insumos"]],
               ["Fábrica, frete e garantia", e["Manufatura, frete e garantia"]], ["Despesas administrativas", dif[310]], ["Ociosidade de fábrica", dif[315]], ["Perda de crédito", dif[320]]]
-        pt[4][1] += dif[206] - (sum(x for _, x in pt[:5]))                       # centavos de arredondamento da ponte mensal
+        pt[3][1] += dif[206] - sum(x for _, x in pt[:4])                         # centavos de arredondamento da ponte mensal
         o["ponte_ebit"] = [["EBIT orçado", round(pl[400][1] / 1e3)], *[[n, round(x / 1e3)] for n, x in pt], ["EBIT realizado", round(pl[400][0] / 1e3)]]
         e_ = dict(pt)
-        cs = {"a alta das matérias-primas, já com o câmbio": e_["Câmbio"] + e_["Commodities e inflação"], "volume e mix": e_["Volume e mix"], "preço e canal": e_["Preço e canal"], "fábrica, frete e garantia": e_["Fábrica, frete e garantia"],
+        cs = {"a alta das matérias-primas, já com o câmbio": e_["Matérias-primas e câmbio"], "volume e mix": e_["Volume e mix"], "preço e canal": e_["Preço e canal"], "fábrica, frete e garantia": e_["Fábrica, frete e garantia"],
               "as despesas administrativas": dif[310], "a ociosidade de fábrica": dif[315], "a perda de crédito": dif[320]}
         c_ = min(cs, key=cs.get) if dif[400] < 0 else max(cs, key=cs.get)
         o["causa"] = {"titulo": f"A maior causa foi {c_}: {rs(abs(cs[c_]))}",
-                      "nota": f"Commodities e inflação tiraram {mi(e_['Commodities e inflação'])}, mas o câmbio devolveu {mi(e_['Câmbio'])}." if e_["Commodities e inflação"] < 0 < e_["Câmbio"] else ""}
+                      "nota": f"Em matérias-primas e câmbio, commodities e inflação tiraram {mi(e['Commodities'] + e['Inflação de insumos'])} e o câmbio devolveu {mi(e['Câmbio'])}." if e["Commodities"] + e["Inflação de insumos"] < 0 < e["Câmbio"] else ""}
         fm, fc = dif[206] / dif[400], dif[320] / dif[400]
-        causa = "metade do desvio veio da DCM e quase toda a outra metade, da perda de crédito" if abs(fm - 0.5) < 0.06 and abs(fc - 0.5) < 0.08 else f"{pct(fm, 0)} do desvio veio da DCM e {pct(fc, 0)}, da perda de crédito"
+        causa = "metade do desvio veio da DCM e quase toda a outra metade, da perda de crédito" if abs(fm - 0.5) < 0.06 and abs(fc - 0.5) < 0.08 else ""
+        if not causa:
+            f_ = sorted((("da DCM", fm), ("da perda de crédito", fc), ("das despesas administrativas", dif[310] / dif[400]), ("da ociosidade de fábrica", dif[315] / dif[400])), key=lambda x: -x[1])
+            causa = f"{pct(f_[0][1], 0)} do desvio veio {f_[0][0]}" + (f" e {pct(f_[1][1], 0)}, {f_[1][0]}" if f_[1][1] >= 0.05 else "")
         fim_ = f"prejuízo operacional de {rs(-pl[400][0])}" if pl[400][0] < 0 else f"lucro operacional de {rs(pl[400][0])}"
         o["frase"] = f"Fechamos {a} com {fim_}, contra {rs(pl[400][1])} de lucro orçado: {causa}." if dif[400] < 0 else f"Fechamos {a} com {fim_}, {rs(dif[400])} acima do orçado."
         # caixa
@@ -364,7 +387,7 @@ class Painel:
         tot = float(rq.to_numpy().sum()) * 1e3 + outras
         sobra = pl[104][0] + imp + outras - tot
         o["fitas"]["nota"] = (f"Em {a}, os {rs(tot)} são {rs(pl[104][0])} de receita líquida, {rs(imp)} de impostos na nota e {rs(outras)} de outras entradas, "
-                              + (f"menos {rs(sobra)} que os clientes ainda não pagaram." if sobra > 0 else f"mais {rs(-sobra)} recebidos de vendas do ano anterior."))
+                              + (f"menos {rs(sobra)} faturados acima do recebido no ano." if sobra > 0 else f"mais {rs(-sobra)} recebidos acima do faturado no ano."))
         # dívida
         b = t["fato_balanco_mensal"]
         b = b[b["ano_mes"] == f"{a}-12"].set_index("conta")["saldo"]
@@ -405,11 +428,12 @@ class Painel:
         verba = vn["b"].sum() * 0.01 * (1 - imp)
         falta = custo - verba
         quem = f"O dólar médio subiu {pct(sobe, 0)} entre outubro e dezembro. " if sobe >= 0.03 else ""
-        conta = f"{quem}O custo de materiais sobe {pct(jan)} em janeiro, {pct(fev)} em fevereiro e {pct(mar)} depois. Sobre os {rs(mat)} de {a}, dá {rs(custo)}."
+        ja = self.previsto()
+        conta = f"{quem}Contra o fim de dezembro, o custo de materiais sobe {pct(jan)} em janeiro, {pct(fev)} em fevereiro e {pct(mar)} depois. Sobre os {rs(mat)} de {a}, dá {rs(custo)}." + (f" O orçamento de {n} já prevê {rs(ja)} dessa alta." if ja >= 1e6 else f" O orçamento de {n} não prevê essa alta.")
         out = []
         if custo >= 20e6:
             out.append(dict(t=f"Repassar ao preço a alta {'do dólar' if quem else 'dos materiais'}", v=round(custo / 1e3), rotulo="de custo novo no ano", dono="Commercial Finance", prazo=f"15/01/{n}", conta=conta,
-                            apoio=f"Cortar 1 ponto de verba do varejo nacional traz {rs(verba)}. " + (f"Para manter a margem de dezembro{reaj} os {rs(falta)} que faltam pedem mais {pct(falta / rec)} de preço a partir de fevereiro." if falta > 0 else "Isso cobre a conta.")))
+                            apoio=f"Cortar 1 ponto de verba do varejo nacional traz {rs(verba)}. " + (f"Para manter em reais a margem de dezembro{reaj} os {rs(falta)} que faltam pedem mais {pct(falta / rec)} de preço a partir de fevereiro." if falta > 0 else "Isso cobre a conta.")))
         elif custo <= -20e6:
             out.append(dict(t="Guardar na margem a queda do custo de materiais", v=round(-custo / 1e3), rotulo="de custo a menos no ano", dono="Commercial Finance", prazo=f"15/01/{n}",
                             conta=f"O mercado dos últimos 90 dias já definiu um custo menor. Sobre os {rs(mat)} de materiais de {a}, são {rs(-custo)} a menos.", apoio="Não dar desconto novo por isso sem o aval de Finanças."))
@@ -426,11 +450,16 @@ class Painel:
         if fo["ate"]:
             dd = pd.Timestamp(fo["ate"][6:] + "-" + fo["ate"][3:5] + "-" + fo["ate"][:2]) - pd.DateOffset(years=n - y)
             pos[pos.index >= dd] += fo["descoberto"] * 1e3
-        com = max(minimo - pos.min(), 0)
+        com = []
+        if fo["ate"]:
+            for parte, quando in ((pos[pos.index < dd], ", antes dele"), (pos[pos.index >= dd], "")):
+                if len(parte) and minimo - parte.min() >= 0.5e6:
+                    com.append(f"{rs(minimo - parte.min())} em {parte.idxmin():%d/%m}{quando}")
+        o["saldo"]["aviso"] = f"Se {n} repetir {y}, fura o mínimo em {fura:%d/%m}." if sem else ""
         if sem:
             out.append(dict(t=f"Ter uma linha de reserva pronta antes de {em(fura.month)}", v=round(sem / 1e3), rotulo="de falta no pior dia", dono="Tesouraria e Crédito", prazo=f"{fura.replace(day=1) - pd.Timedelta(days=1):%d/%m}/{n}",
                             conta=f"Se o caixa repetir {y}{', sem empréstimo novo' if emp[f'{y}-01-01': f'{y}-06-30'].sum() else ''}, cai {rs(quedas[y])} até {em(tr.idxmin().month)}, para {rs(tr.min())}, e fura o mínimo de {rs(minimo)} em {fura:%d/%m}.",
-                            apoio=(f"Com os {rs(fo['descoberto'] * 1e3)} do seguro pagos em {fo['ate'][:5]}, {f'faltam {rs(com)}' if com else 'não falta caixa'}. A Tesouraria também responde por essa cobrança." if fo["ate"] else "Não há seguro a receber que mude essa conta.")))
+                            apoio=(f"Com os {rs(fo['descoberto'] * 1e3)} do seguro pagos em {fo['ate'][:5]}, {'faltam ' + ', e '.join(com) if com else 'não falta caixa'}. A Tesouraria também responde por essa cobrança." if fo["ate"] else "Não há seguro a receber que mude essa conta.")))
         # teto de crédito no maior cliente: o maior limite cuja perda cabe na folga do caixa
         nomes, cart = self.cli["cliente"].tolist(), o["carteira"]
         ev_rj = [e for e in self.cad.p.get("credito_evento", []) if set(e["clientes"]) & set(GRUPO_RJ)]
@@ -438,15 +467,18 @@ class Painel:
             q = t["fato_contas_receber_diario"]
             q = q[q["cliente_id"].isin(self.cli.loc[self.cli["cliente"].isin(GRUPO_RJ), "cliente_id"])]
             d = pd.Timestamp(ev_rj[-1]["data"])
-            presa = q[q["data"] == d]["em_recuperacao_judicial"].sum() / q[q["data"] == d - pd.Timedelta(days=1)]["saldo_a_receber"].sum()
+            congelou, tinha = q[q["data"] == d]["em_recuperacao_judicial"].sum(), q[q["data"] == d - pd.Timedelta(days=1)]["saldo_a_receber"].sum()
+            presa = congelou / tinha
             perda = presa * ev_rj[-1]["parcela_provisionada"]
             top = max((i for i in range(len(nomes)) if not nomes[i].startswith("Demais") and nomes[i] not in GRUPO_RJ), key=lambda i: cart[i][0])
-            lim, sal, folga = cart[top][4] * 1e3, cart[top][0] * 1e3, s[d1] - minimo
+            lim, folga = cart[top][4] * 1e3, s[d1] - minimo
+            uso = t["fato_contas_receber_diario"]
+            uso = uso[(uso["cliente_id"] == self.cli["cliente_id"].iloc[top]) & (uso["data"].dt.year == a)].set_index("data")["saldo_a_receber"]
             teto = np.floor(min(folga / perda, lim) / 50e6) * 50e6
-            if sal < teto < lim:
+            if uso.max() < teto < lim:
                 out.append(dict(t=f"Baixar de {rs(lim)} para {rs(teto)} o limite do maior cliente", v=round((lim - teto) * perda / 1e3), rotulo="de perda evitada", dono="Tesouraria e Crédito", prazo=f"28/02/{n}",
-                                conta=f"No {NOME_RJ}, {pct(presa, 0)} da carteira ficou presa e {pct(perda, 0)} foi perdida, já com seguro. Com o limite cheio, a perda aqui seria de {rs(lim * perda)}; com o teto, de {rs(teto * perda)}.",
-                                apoio=f"O teto cabe na folga do caixa ({rs(folga)} acima do mínimo) e no uso de hoje ({rs(sal)}). Precisa de seguro: sem ele, {rs(teto * presa)} ficariam presos. É teste de estresse, não previsão."))
+                                conta=f"No {NOME_RJ}, {rs(congelou)} de {rs(tinha)} ficaram presos ({pct(presa, 0)})" + (f"; hoje são {rs(fo['congelado'] * 1e3)}, depois de {rs(congelou - fo['congelado'] * 1e3)} do seguro" if congelou - fo["congelado"] * 1e3 >= 1e6 else "") + f". A perda foi de {pct(perda, 0)}, já com seguro. Aqui, com o limite cheio, seria de {rs(lim * perda)}; com o teto, de {rs(teto * perda)}.",
+                                apoio=f"O teto cobre o pico de uso de {a} ({rs(uso.max())} em {uso.idxmax():%d/%m}) e a perda cabe na folga de caixa de hoje. Mas {rs(teto * presa)} ficariam presos até o seguro pagar, e o caixa iria {rs(teto * presa - folga)} abaixo do mínimo" + (", mais do que a linha de reserva cobre." if teto * presa - folga > sem else ".")))
         return out
 
     # ---------- cadastro ----------
@@ -469,9 +501,43 @@ class Painel:
                 "mensal": self.mensal(), "custo": self.custo(), "fechamento": self.fechamento()}
 
 
+def conferir(o, tol=2000):
+    """O painel só sai se as partes somarem o todo. Valores em R$ mil, com R$ 2 mi de tolerância de arredondamento. Devolve a lista de diferenças."""
+    erros = []
+
+    def igual(onde, parte, todo):
+        if abs(parte - todo) > tol:
+            erros.append(f"{onde}: {parte:,.0f} contra {todo:,.0f}".replace(",", "."))
+
+    for p in o["periodos"]:
+        x, n = o["dados"][p["id"]], p["rotulo"]
+        for i, c, j in ((0, "r", "receita"), (1, "m", "mb"), (2, "d", "dcm")):
+            total = x["k"][j][0]
+            for parte in ("cat", "marca", "canal", "cli"):
+                igual(f"{n}, {j}, {parte}", sum(z[i] for z in x[parte]), total)
+            igual(f"{n}, {j}, estados", sum(sum(u[c]) for u in x["uf"].values()), total)
+            igual(f"{n}, {j}, matriz", sum(x["mx"][c]), total)
+        igual(f"{n}, ponte da DCM", sum(v for _, v in x["ponte"][:-1]), x["ponte"][-1][1])
+    f = o["fechamento"]
+    for nome in ("ponte_ebit", "ebit_caixa"):
+        igual(nome, sum(v for _, v in f[nome][:-1]), f[nome][-1][1])
+    q, x = {l[0]: l[1] for l in f["quadro"]}, next((o["dados"][p["id"]]["k"] for p in o["periodos"] if p["rotulo"] == f"Ano de {o['ano']}"), None)
+    if x:
+        for nome, j in (("Receita líquida", "receita"), ("Margem bruta", "mb"), ("DCM", "dcm"), ("EBIT", "ebit")):
+            igual(f"quadro do ano, {nome}", q[nome], x[j][0])
+    igual("quadro do ano, EBIT", q["DCM"] + sum(v for n, v in q.items() if n.startswith(("Despesas", "Ociosidade", "Perda"))), q["EBIT"])
+    igual("quadro do ano, lucro", q["EBIT"] + q["Resultado financeiro"] + q["Imposto de renda"], q["Lucro líquido"])
+    z = f["fitas"]
+    soma = lambda a: sum(v for v in a if not isinstance(v, str))
+    igual("fitas do caixa", sum(map(soma, z["entradas"])) + soma(z["seguro"]) + soma(z["rendimento"]) - sum(map(soma, z["saidas"])), z["saldo"][-1] - z["saldo"][0])
+    return erros
+
+
 def gerar(t, cad, meta):
-    """Grava dados/json/painel_executivo.json e devolve o tamanho em caracteres."""
+    """Grava dados/json/painel_executivo.json e devolve o tamanho em caracteres. Se as partes não somam, não grava."""
     o = Painel(t, cad, meta).tudo()
+    if erros := conferir(o):
+        raise ValueError("as partes do painel não somam o todo: " + "; ".join(erros[:5]))
     txt = json.dumps(o, ensure_ascii=False, separators=(",", ":"), allow_nan=False, default=lambda x: x.item() if isinstance(x, np.generic) else str(x))
     (DADOS / "json").mkdir(parents=True, exist_ok=True)
     (DADOS / "json" / "painel_executivo.json").write_text(txt, encoding="utf-8")
@@ -480,7 +546,7 @@ def gerar(t, cad, meta):
 
 def main():
     nomes = ["fato_vendas", "fato_resumo_diario", "fato_resultado_diario", "fato_resultado_mensal", "fato_saldo_caixa_diario", "fato_caixa_diario", "fato_contas_receber_diario", "fato_ponte_mensal",
-             "fato_orcamento_uf_mensal", "fato_orcamento_cliente_mensal", "fato_mercado_diario", "fato_materiais_mensal", "fato_custo_indice_diario", "fato_fluxo_caixa_mensal", "fato_balanco_mensal", "fato_impostos_mensal",
+             "fato_orcamento_uf_mensal", "fato_orcamento_cliente_mensal", "fato_orcamento_produto_mensal", "fato_mercado_diario", "fato_materiais_mensal", "fato_custo_indice_diario", "fato_fluxo_caixa_mensal", "fato_balanco_mensal", "fato_impostos_mensal",
              "dim_produto", "dim_cliente", "dim_categoria", "dim_canal", "dim_marca", "dim_uf"]
     t = {n: pd.read_parquet(DADOS / "parquet" / f"{n}.parquet") for n in nomes}
     antigo = json.loads((DADOS / "json" / "painel.json").read_text(encoding="utf-8"))

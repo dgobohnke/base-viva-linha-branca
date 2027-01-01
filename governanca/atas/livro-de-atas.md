@@ -373,3 +373,78 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 * Peso de cada produto: 60% ordem pública de mais vendidos, 40% premissa anterior. Em ar-condicionado, 20%, porque em janeiro o split esgota nas lojas. (dono: Finanças Comerciais)
 * Receita líquida por unidade passa de 58,5% para 66% do preço de site. O frete por metro cúbico sobe junto para continuar em 5% do custo. (dono: Custos Industriais e Logística)
 * Criar a regra V26: volume mensal entre 600 mil e 900 mil peças. (dono: Dados e BI)
+
+
+## R18 · Como deve ser o painel executivo de referência
+
+01/01/2027 · CFO, VP de Controladoria e FP&A, Executivo de Commercial Finance, Head de Marketing e Comunicação Interna
+
+**Pauta.** Definir um painel que responda o que é o negócio, como está a performance e como fechamos o ano.
+
+**O que os números mostraram.** Pedido do Diego: painel bonito e profissional, faturamento e margem bruta no mapa do Brasil, fluxo de caixa em fitas, categorias e produtos contra cliente e canal em matriz de cartões, fotos reais dos produtos e ícones das empresas.
+
+
+**Debate.**
+
+* CFO: Cada capítulo abre com uma frase que tem número. Mapa só com margem bruta engana: o Norte tem a maior margem bruta e a menor DCM.
+* VP de Controladoria e FP&A: Dívida líquida zero não é dívida zero: o risco sacado precisa ficar ao lado. E diferença de EBIT vai em reais, nunca em percentual.
+* Executivo de Commercial Finance: A matriz começa por canal. Orçado por cliente e categoria não existe na base, então ali a comparação é com o ano anterior.
+* Head de Marketing e Comunicação Interna: A ideia visual é uma prateleira de loja em que a etiqueta mostra o resultado, não o preço.
+
+
+**Decisões.**
+
+* Três capítulos, um por pergunta, com placar no topo e três decisões no fim, cada uma com conta, dono e prazo. (dono: CFO)
+* Guia visual com paleta testada para contraste e daltonismo, fotos das lojas oficiais e sigla quando o ícone não tem qualidade. (dono: Head de Marketing e Comunicação Interna)
+* Aviso de valores fictícios sempre à vista. (dono: Head de Marketing e Comunicação Interna)
+
+
+## R19 · Primeira avaliação do painel
+
+01/01/2027 · CFO Brasil, Controladoria, FP&A, Tesouraria e Crédito, Finanças de Suprimentos, Fiscal, Custos Industriais e Logística, Finanças Comerciais, Dados e BI, Auditoria e Controles, CFO, VP de Controladoria e FP&A, Executivo de Commercial Finance, Head de Marketing e Comunicação Interna
+
+**Pauta.** Cada área confere os números da sua parte e os executivos avaliam estrutura e identidade visual.
+
+**O que os números mostraram.** Duas aprovações (FP&A e Auditoria) e doze pedidos de ajuste. Os totais batiam com a base; os problemas estavam na leitura e em contas das decisões.
+
+
+**Debate.**
+
+* Finanças de Suprimentos: O custo novo não começa em março. O mercado dos últimos 90 dias já definiu janeiro e fevereiro. E quem puxa é o dólar, não a resina.
+* Tesouraria e Crédito: Repetindo 2025, o caixa fura o mínimo em 20 de março. Linha de reserva para 31 de março chega tarde.
+* CFO Brasil: Em 2025 entrou um empréstimo no meio do caminho. Sem ele, a falta é de R$ 240 mi, não de R$ 192 mi.
+* Finanças Comerciais: Ao escolher 2025, o saldo a receber continuava o de 2026.
+* Head de Marketing e Comunicação Interna: Seta vermelha para cima e verde para baixo confunde. Alta de dólar se escreve, não se pinta.
+
+
+**Decisões.**
+
+* Um nome, um valor: operação, bancos e recuperação judicial valem o mesmo na frase, na ponte e nas fitas. (dono: VP de Controladoria e FP&A)
+* DCM em todo cartão da matriz, com contorno onde se vende sem ganhar. (dono: Executivo de Commercial Finance)
+* A base do dia sai mesmo se o painel falhar, e a rotina confere a página pública no fim. (dono: Dados e BI)
+* Quando a história da base muda, todos os relatórios são refeitos. Os de dezembro ainda tinham números antigos. (dono: Auditoria e Controles)
+
+
+## R20 · Consenso sobre o painel
+
+01/01/2027 · Auditoria e Controles, CFO, VP de Controladoria e FP&A, Executivo de Commercial Finance, Head de Marketing e Comunicação Interna
+
+**Pauta.** Segunda e terceira rodadas de avaliação, até todos aprovarem.
+
+**O que os números mostraram.** Na segunda rodada, os quatro executivos ainda pediram ajuste. Na terceira, todos aprovaram: CFO (9, 9 e 8), VP de Controladoria e FP&A (9, 9 e 9), Executivo de Commercial Finance (9, 9 e 8,5) em estrutura, clareza e decisão, e Head de Marketing com nota 9 para a identidade visual.
+
+
+**Debate.**
+
+* Executivo de Commercial Finance: A seta ficava embaixo da DCM e parecia falar dela. Em cinco das oito setas verdes, a DCM estava abaixo do orçado.
+* CFO: 240 menos 220 dá 20, e a tela dizia 64. Falta dizer que os 64 são de antes do seguro.
+* VP de Controladoria e FP&A: O orçamento de 2027 já prevê R$ 215 mi dos R$ 252 mi de custo novo. Sem isso, a decisão parece maior do que é.
+* Head de Marketing e Comunicação Interna: Nome e ícone reais com recuperação judicial pedem fonte e data na tela.
+* Auditoria e Controles: No Norte é o frete que pesa. A garantia pesa até menos que no resto do país.
+
+
+**Decisões.**
+
+* Publicar. O desvio fica colado no valor que ele compara, e a DCM abaixo de 2% é escrita como baixa. (dono: Executivo de Commercial Finance)
+* O painel só é gravado se categoria, marca, canal, cliente, estado, matriz, pontes, fitas e quadro do ano somarem o todo. (dono: Auditoria e Controles)
+* Fato público sobre empresa real leva fonte e data. O resto é dito como simulado. (dono: Head de Marketing e Comunicação Interna)

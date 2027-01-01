@@ -6,6 +6,8 @@
 
 Uma fabricante de linha branca com cerca de R$ 10 bi de receita líquida por ano, fechando o dia todos os dias: vendas, margem, P&L, caixa, balanço, estoque e crédito. Sem mão humana, às 9h47.
 
+**[Abrir o painel executivo](https://dgobohnke.github.io/base-viva-linha-branca/painel/)**: o que é o negócio, como está a performance e como fechamos o ano.
+
 ## O que tem aqui
 
 | | |
@@ -14,6 +16,7 @@ Uma fabricante de linha branca com cerca de R$ 10 bi de receita líquida por ano
 | **P&L e caixa** | Diário e mensal, real contra orçado, com projeção do ano e no padrão das demonstrações publicadas |
 | **Custo puxado pelo mercado** | Dólar, commodities e preço do aço e das resinas no Brasil chegam ao custo direto com 60 a 90 dias de atraso |
 | **10 agentes de finanças** | Da tesouraria à auditoria, com missão, indicadores e quem confere quem. CFO, VP de Controladoria e FP&A, Executivo de Commercial Finance e Head de Marketing avaliam o que é publicado |
+| **Painel executivo** | Mapa do Brasil, matriz de cartões, fitas do caixa, pontes de margem e de resultado e três decisões, refeito todo dia ([definição e guia visual](painel/README.md)) |
 | **Rituais** | Flash diário, performance semanal, fechamento mensal, cada um com ata, decisão, dono e prazo |
 | **26 validações** | Se uma regra que bloqueia falhar, a base do dia não é publicada |
 
