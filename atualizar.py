@@ -11,10 +11,11 @@ O que acontece, nesta ordem:
   3. roda as 26 regras de validação; se uma regra que bloqueia falhar, nada é publicado
   4. confere se o passado continuou igual
   5. publica CSV, Parquet, JSON e SQLite em dados/
-  6. escreve os relatórios e as atas em relatorios/
+  6. escreve os relatórios e as atas em relatorios/ e os números do painel executivo em dados/json/
 """
 import argparse
 import datetime as dt
+import json
 import os
 import sys
 import time
@@ -25,7 +26,7 @@ import pandas as pd
 
 warnings.filterwarnings("ignore")
 
-from motor import montagem, publicar, validacoes  # noqa: E402
+from motor import montagem, painel_executivo, publicar, validacoes  # noqa: E402
 from motor.base import Base  # noqa: E402
 from motor.config import DADOS, RAIZ  # noqa: E402
 from motor.relatorios import Relatorios  # noqa: E402
@@ -55,9 +56,20 @@ def _escreve(pasta, nome, pag, rodape):
     (REL / pasta / f"{nome}.md").write_text(pag.md(rodape), encoding="utf-8")
 
 
+def _em_dia(vendas):
+    """Os relatórios guardados foram escritos com a mesma base de hoje? Se a história mudou, ou se não dá para saber, todos são refeitos."""
+    arq = REL / "versao.json"
+    if not arq.exists():
+        return False
+    v = json.loads(arq.read_text(encoding="utf-8"))
+    return validacoes.assinatura(vendas, pd.Timestamp(v["data_base"])) == v["assinatura"]
+
+
 def relatorios(b, val, modo):
-    """Escreve só o que falta. O dia, a semana e o mês mais recentes são sempre refeitos."""
+    """Escreve só o que falta. O dia, a semana e o mês mais recentes são sempre refeitos. Se o passado mudou, refaz tudo."""
     r = Relatorios(b, val)
+    if not _em_dia(b.t["fato_vendas"]):
+        modo = "tudo"
     fim, ini = pd.Timestamp(b.fim), pd.Timestamp(b.ini_pub)
     tudo = modo == "tudo"
     feitos = 0
@@ -79,6 +91,7 @@ def relatorios(b, val, modo):
         if tudo or m == meses[-1] or not (REL / "mensal" / f"{m}.html").exists():
             _escreve("mensal", str(m), r.mensal(str(m)), r._rodape())
             feitos += 1
+    (REL / "versao.json").write_text(json.dumps({"data_base": f"{fim:%Y-%m-%d}", "assinatura": validacoes.assinatura(b.t["fato_vendas"], fim)}), encoding="utf-8")
     return feitos, pd.DataFrame(r.reunioes), r.selo
 
 
@@ -133,6 +146,13 @@ def main():
 
     feitos, atas, selo = (0, pd.DataFrame(), b.cad.p["empresa"]["selo"]) if x.relatorios == "nenhum" else relatorios(b, val, x.relatorios)
 
+    meta = {"empresa": b.cad.p["empresa"]["nome"], "aviso": selo, "data_base": str(fim), "gerado_em": agora.isoformat(timespec="minutes"),
+            "validacao": f"{(val['status'] == 'aprovado').sum()} de {len(val)} regras aprovadas"}
+    try:
+        painel_executivo.gerar(b.t, b.cad, meta)
+    except Exception as e:  # a base do dia sai mesmo se o painel falhar: a página fica com o último dia bom e a rotina avisa
+        log.append(("aviso", f"O painel executivo não atualizou ({type(e).__name__}: {e})."))
+
     rodada = agora.strftime("%Y-%m-%d %H:%M")
     avisos = "; ".join(m for _, m in log) or "nenhum"
     nova = pd.DataFrame([{"rodada": rodada, "data_base": str(fim), "dias_novos": len(pd.date_range(b.ini_pub, fim)) if base_ant is None else max((pd.Timestamp(fim) - base_ant).days, 0),
@@ -145,11 +165,11 @@ def main():
     novas = pd.concat([montagem.linhas(), atas], ignore_index=True)
     for c in ("data_reuniao", "prazo"):
         novas[c] = pd.to_datetime(novas[c]).dt.strftime("%Y-%m-%d")
+    if len(ant):
+        ant = ant[~ant["ata_id"].isin(novas["ata_id"])]                # a ata refeita substitui a antiga inteira
     r = pd.concat([ant, novas], ignore_index=True).drop_duplicates(["ata_id", "item"], keep="last")
     b.t["log_reunioes"] = r.sort_values(["data_reuniao", "ata_id", "item"], ignore_index=True)
 
-    meta = {"empresa": b.cad.p["empresa"]["nome"], "aviso": selo, "data_base": str(fim), "gerado_em": agora.isoformat(timespec="minutes"),
-            "validacao": f"{(val['status'] == 'aprovado').sum()} de {len(val)} regras aprovadas"}
     publicar.tabelas(b.t, desde)
     publicar.painel(b, b.t["fato_vendas"], meta)
     publicar.sqlite(b.t)

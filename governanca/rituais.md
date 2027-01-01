@@ -3,7 +3,7 @@
 
 | Ritual | Quando | Duração | Quem | O que sai |
 |---|---|---|---|---|
-| Fechamento do dia | Todo dia, 9h47 (novas tentativas às 12h47 e às 15h47 se falhar) | automático | Dados e BI, Auditoria | Base do dia, 26 validações, log |
+| Fechamento do dia | Todo dia, 9h47 (novas tentativas até 18h17 se o dia ainda não saiu) | automático | Dados e BI, Auditoria | Base do dia, 26 validações, log |
 | Reunião diária | Dia útil, depois da carga (segunda junta o fim de semana) | 10 min | FP&A, Comercial, Suprimentos, Tesouraria, Custos, Dados | Flash diário com 6 decisões |
 | Performance semanal | Segunda ou o dia útil seguinte | 30 min | CFO e os donos de número | Receita, crédito, estoque no canal, radar de custo |
 | Fechamento mensal | 3º dia útil | 90 min | CFO e os nove agentes | P&L, fluxo de caixa, balanço, ponte de DCM e parecer |

@@ -1,0 +1,16 @@
+/* KitDash · matriz de cartões */
+.kd-mx{overflow:auto;padding:2px}.kd-grid{display:grid;gap:7px}
+.kd-hd{font-weight:600;color:var(--kd-mut);text-align:center;padding:4px;font-size:12px;align-self:end}.kd-hd.p{text-align:left}.kd-hd.s{color:var(--kd-blue)}
+.kd-fam{display:flex;align-items:center;gap:8px;font:650 13px var(--kd-font);color:var(--kd-ink);padding:6px 8px;border-radius:8px;border:0;background:none;text-align:left;width:100%}
+button.kd-fam{cursor:pointer}button.kd-fam:hover{background:#eaf0fa}button.kd-fam:focus-visible{outline:2px solid var(--kd-blue)}
+.kd-fam i{width:12px;height:12px;border-radius:3px;background:var(--c);flex:none}.kd-fam .car{margin-left:auto;color:var(--kd-mut);font-size:11px;white-space:nowrap}
+.kd-fam.sub{padding-left:calc(14px + 16px*var(--d));font-weight:500;color:#44515c;font-size:12px}
+.kd-card{border:1.5px solid var(--c);background:color-mix(in srgb,var(--c) 8%,#fff);color:var(--kd-ink);border-radius:10px;padding:7px 6px;text-align:center;cursor:pointer;transition:transform .1s,box-shadow .1s;min-height:72px;display:flex;flex-direction:column;justify-content:center}
+.kd-card:hover,.kd-card:focus{transform:translateY(-1px);box-shadow:0 4px 12px #17365d26;outline:none}.kd-card.sel,.kd-card:focus-visible{outline:3px solid #ffb000}
+.kd-card.st,.kd-card.tt{background:var(--c);color:#fff}.kd-card.sub{min-height:58px;border-width:1px}.kd-card.d2{background:#fff}
+.kd-card.zero{cursor:default;opacity:.45;transform:none;box-shadow:none}
+.kd-card .t{font-size:18px;font-weight:750;line-height:1.1}.kd-card.sub .t{font-size:15px}.kd-card .p{font-size:11px;font-weight:700;margin-top:1px}.kd-card .o{font-size:10px;opacity:.85;margin-top:2px}
+.kd-sb{display:flex;height:15px;border-radius:4px;overflow:hidden;margin:6px 4px 0;background:#e6e9ee;font-size:9px;font-weight:700;line-height:15px;color:#fff}.kd-sb div{overflow:hidden;white-space:nowrap;text-align:center}
+.kd-card.st .kd-sb,.kd-card.tt .kd-sb{box-shadow:0 0 0 1.5px #ffffffb0}.kd-card.sub .kd-sb{height:12px;line-height:12px;font-size:8.5px}
+.kd-tl{background:var(--kd-blue);color:#fff;border-radius:9px;display:flex;align-items:center;font-weight:700;font-size:15px;padding:8px 14px;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){.kd-card{transition:none}}

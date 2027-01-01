@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base viva de linha branca · valores fictícios</title>
+<meta name="description" content="Base simulada de uma fabricante de linha branca no Brasil, refeita todo dia. Painel executivo, relatórios e dados abertos. Valores fictícios, estudo sem vínculo com as marcas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17365d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231554ca'/%3E%3Cpath d='M6 12h20v11H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Lato:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--tinta:#17365d;--t2:#566a85;--linha:#dbe1e9;--azul:#1554ca;--num:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--tinta);font:16px/1.5 Lato,"Segoe UI",Arial,sans-serif}
+h1,h2,p{margin:0}
+.aviso{background:var(--tinta);color:#fff;font-size:13px;line-height:18px;padding:5px 0}
+.cx{max-width:1040px;margin:0 auto;padding:0 28px}
+main{padding:44px 0 64px}
+h1{font:600 56px/1.02 var(--num);text-wrap:balance}
+.sub{font-size:18px;color:var(--t2);margin-top:8px;max-width:68ch}
+.ate{font-size:14px;color:var(--t2);margin-top:8px;min-height:21px}
+.vaos{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}
+.vao{display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
+.trilho{background:var(--azul);height:78px;display:flex;align-items:center;padding:0 20px;box-shadow:inset 0 5px 0 #0f43a6}
+.etq{background:#fff;border-radius:5px;padding:8px 14px 9px;box-shadow:0 2px 0 #0f43a6;font:600 26px/1 var(--num)}
+.vao p{padding:16px 20px 0 0;color:var(--t2)}
+.vao:hover .etq,.vao:focus-visible .etq{color:var(--azul)}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+.rod{font-size:14px;color:var(--t2);margin-top:48px;border-top:1px solid var(--linha);padding-top:16px;max-width:84ch}
+.rod a{color:var(--azul)}
+@media(max-width:700px){.cx{padding:0 16px}main{padding:28px 0 48px}h1{font-size:38px}.sub{font-size:16px}.vaos{grid-template-columns:1fr;gap:26px}}
+</style>
+</head>
+<body>
+<div class="aviso"><div class="cx"><b>Valores fictícios</b> · Estudo sem vínculo com as marcas</div></div>
+<main><div class="cx">
+  <h1>Base viva de linha branca</h1>
+  <p class="sub">Uma fabricante simulada no Brasil, com vendas, resultado e caixa refeitos todo dia.</p>
+  <p class="ate" id="ate"></p>
+  <div class="vaos">
+    <a class="vao" href="painel/"><div class="trilho"><span class="etq">Painel executivo</span></div><p>O que é o negócio, como está a performance e como fechamos o ano.</p></a>
+    <a class="vao" href="relatorios/"><div class="trilho"><span class="etq">Relatórios</span></div><p>O diário, o semanal e o mensal, como a diretoria receberia.</p></a>
+    <a class="vao" href="https://github.com/dgobohnke/base-viva-linha-branca"><div class="trilho"><span class="etq">Dados e regras</span></div><p>Tabelas abertas, dicionário e como ligar no Power BI, no Excel ou no Python.</p></a>
+  </div>
+  <p class="rod">Projeto de portfólio de Diego Carrasco Böhnke. A empresa é simulada e todos os valores dela são fictícios. Não há vínculo com a Whirlpool, a Brastemp, a Consul nem com os clientes citados.</p>
+</div></main>
+<script>
+fetch('json/selo.json',{cache:'no-cache'}).then(r=>r.json()).then(s=>{document.getElementById('ate').textContent='Dados até '+s.message+'.'}).catch(()=>{});
+</script>
+</body>
+</html>

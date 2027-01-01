@@ -1,0 +1,6 @@
+/* KitDash · gráfico de fitas */
+.kd-fw{overflow:auto}.kd-fw svg{display:block;min-width:980px;width:100%}
+.kd-fw path.f{cursor:pointer;transition:fill-opacity .15s}.kd-fw path.f:hover{fill-opacity:.8}.kd-fw g.nd{cursor:pointer}.kd-fw g.nd:hover rect{opacity:.8}
+.kd-fw g.nd:focus{outline:none}.kd-fw g.nd:focus-visible rect{stroke:#ffb000;stroke-width:3px}
+.kd-fw text{font:11px var(--kd-font);fill:var(--kd-ink);pointer-events:none}.kd-fw text.v{fill:var(--kd-mut);font-size:10px}.kd-fw text.h{font-weight:700;fill:var(--kd-mut);text-transform:uppercase}
+.kd-fw g.meio text{paint-order:stroke;stroke:#ffffff8c;stroke-width:2.5px;stroke-linejoin:round}.kd-fw g.meio text.v{fill:#4b545b}

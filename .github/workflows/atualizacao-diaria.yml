@@ -1,12 +1,16 @@
 name: Atualização diária da base
 
-# Todo dia às 9h47 de São Paulo (12h47 UTC). Às 12h47 e às 15h47 há novas chances, que só trabalham se o dia ainda não foi publicado.
+# Todo dia às 9h47 de São Paulo (12h47 UTC). O relógio do GitHub atrasa ou pula horários, mais ainda em repositório novo:
+# por isso há novas chances até 18h17, que só trabalham se a base ou o painel do dia ainda não saiu.
 # Também roda quando as premissas mudam ou quando você aperta "Run workflow" na aba Actions.
 on:
   schedule:
     - cron: "47 12 * * *"
+    - cron: "17 14 * * *"
     - cron: "47 15 * * *"
+    - cron: "17 17 * * *"
     - cron: "47 18 * * *"
+    - cron: "17 21 * * *"
   workflow_dispatch:
     inputs:
       relatorios:
@@ -49,8 +53,10 @@ jobs:
           dia() { curl -sL "$1" | jq -r .message 2>/dev/null || true; }
           NO_RAMO=$(dia "https://raw.githubusercontent.com/${{ github.repository }}/$RAMO/json/selo.json")
           NA_RELEASE=$(dia "https://github.com/${{ github.repository }}/releases/download/base-diaria/selo.json")
-          echo "Ramo: ${NO_RAMO:-nada}. Release: ${NA_RELEASE:-nada}. Esperado: $ONTEM."
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$NO_RAMO" = "$ONTEM" ] && [ "$NA_RELEASE" = "$ONTEM" ]; then
+          PAINEL=$(curl -sL "https://${{ github.repository_owner }}.github.io/${GITHUB_REPOSITORY#*/}/painel/dados.json" | jq -r .data_base 2>/dev/null || true)
+          echo "Ramo: ${NO_RAMO:-nada}. Release: ${NA_RELEASE:-nada}. Painel: ${PAINEL:-nada}. Esperado: $ONTEM."
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$NO_RAMO" = "$ONTEM" ] && [ "$NA_RELEASE" = "$ONTEM" ] \
+             && [ "$PAINEL" = "$(TZ=America/Sao_Paulo date -d yesterday +%F)" ]; then
             echo "pular=sim" >> "$GITHUB_OUTPUT"
           fi
 
@@ -79,9 +85,10 @@ jobs:
           if git fetch --depth=1 origin "$RAMO"; then
             rm -rf /tmp/ontem && mkdir /tmp/ontem
             git archive FETCH_HEAD | tar -x -C /tmp/ontem
-            mkdir -p dados/csv relatorios
+            mkdir -p dados/csv dados/json relatorios
             cp /tmp/ontem/fonte_mercado_*.csv dados/ 2>/dev/null || true
             cp /tmp/ontem/csv/log_*.csv dados/csv/ 2>/dev/null || true
+            cp /tmp/ontem/json/painel_executivo.json dados/json/ 2>/dev/null || true      # se o painel de hoje falhar, fica o de ontem
             cp -r /tmp/ontem/relatorios/. relatorios/ 2>/dev/null || true
           else
             echo "Primeira carga: ainda não existe o ramo $RAMO."
@@ -120,10 +127,15 @@ jobs:
           echo "Publicado: $DIA"
 
       - name: Atualizar o painel público (GitHub Pages)
-        continue-on-error: true      # sem o Pages ligado, a base continua saindo
+        id: pages
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq .status      # o push do robô não publica sozinho
+        run: |
+          if ! gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then
+            echo "GitHub Pages desligado: a base sai, mas não há painel público."; exit 0
+          fi
+          echo "ligado=sim" >> "$GITHUB_OUTPUT"
+          for n in 1 2 3; do gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq .status && break; sleep 20; done      # o push do robô não publica sozinho
 
       - name: Guardar os arquivos pesados na release (Parquet e SQLite)
         env:
@@ -142,6 +154,18 @@ jobs:
           echo "Arquivos trocados: $enviados"
           exit $falhou
 
+      - name: Conferir se o painel público está com o dia certo
+        if: steps.pages.outputs.ligado == 'sim'
+        run: |
+          DIA=$(jq -r .data_base "$PASTA/dados/json/painel.json")
+          for n in $(seq 1 16); do
+            NO_AR=$(curl -sL "https://${{ github.repository_owner }}.github.io/${GITHUB_REPOSITORY#*/}/painel/dados.json?nc=$n$RANDOM" | jq -r .data_base 2>/dev/null || true)
+            echo "No ar: ${NO_AR:-nada}. Base: $DIA."
+            [ "$NO_AR" = "$DIA" ] && exit 0
+            sleep 30
+          done
+          exit 1
+
       - name: Fechar o aviso de falha, se havia
         env:
           GH_TOKEN: ${{ github.token }}
@@ -157,5 +181,5 @@ jobs:
         run: |
           ABERTOS=$(gh issue list --state open --search "Rotina diária falhou in:title" --json number --jq length)
           if [ "$ABERTOS" = "0" ]; then
-            gh issue create --title "Rotina diária falhou" --body "Uma parte do dia não foi publicada. Os dashboards continuam com o último dado que subiu, e há novas tentativas às 12h47 e às 15h47. O que aconteceu: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            gh issue create --title "Rotina diária falhou" --body "Uma parte do dia não foi publicada. Os dashboards continuam com o último dado que subiu, e há novas tentativas ao longo do dia. O que aconteceu: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
