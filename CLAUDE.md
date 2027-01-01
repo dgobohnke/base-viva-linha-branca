@@ -15,7 +15,7 @@ Base de dados simulada de uma fabricante de linha branca no Brasil, atualizada t
 * `motor/`: gera vendas, custos, P&L, caixa, balanço, estoque, relatórios e atas. Cada sorteio depende só da semente e da data, então refazer dá sempre o mesmo número.
 * `atualizar.py`: a rotina do dia. `python atualizar.py --ate AAAA-MM-DD` fecha até uma data.
 * `.github/workflows/atualizacao-diaria.yml`: roda às 9h47 de São Paulo. CSV, JSON e relatórios vão para o ramo `dados`; Parquet e SQLite, para a release `base-diaria`. O ramo `main` só tem código.
-* `.claude/agents/`: os 10 agentes de finanças. `.claude/commands/`: as reuniões.
+* `.claude/agents/`: os 10 agentes de finanças e os 4 executivos que avaliam o painel. `.claude/commands/`: as reuniões.
 * Os arquivos em `.claude/agents/`, `governanca/estrutura.md` e o livro de atas são gerados: edite `config/agentes.toml`, `governanca/rituais.md` ou `governanca/reunioes_montagem.toml` e rode `python -m motor.documentos`.
 
 ## Tarefas comuns

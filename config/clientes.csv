@@ -1,28 +1,29 @@
-cliente,grupo_economico,canal,modo,part_2024,part_2025,part_2026,part_2027,prazo_dias,incentivo,fator_preco,fator_frete,peso_brastemp,ufs,afinidade_categoria,limite_credito_mi
-Casas Bahia,Grupo Casas Bahia,Varejo nacional,varejo,14.0,13.8,13.4,13.4,146,0.128,0.955,0.75,1.35,SP:34;RJ:17;MG:10;PR:5;SC:3;RS:2;GO:4;DF:3;MS:2;MT:2;BA:5;PE:4;CE:4;ES:2;PB:1;RN:1,,1000
-Ponto (ex Via Varejo),Grupo Casas Bahia,Varejo nacional,varejo,3.0,2.5,2.0,1.7,146,0.125,0.957,0.78,1.45,SP:42;RJ:26;MG:12;ES:5;PR:4;RS:4;GO:3;DF:4,,200
-Magazine Luiza,Magazine Luiza,Varejo nacional,varejo,15.0,14.8,14.4,14.6,90,0.124,0.956,0.76,1.05,SP:31;MG:13;PR:9;RS:7;SC:5;GO:5;BA:6;PE:5;CE:5;PB:2;RN:2;MA:2;PI:1;MS:2;MT:2;RJ:3;PA:1;AL:1;SE:1,Micro-ondas:1.1,900
-Havan,Havan,Varejo nacional,varejo,4.0,4.2,4.5,4.9,70,0.092,0.970,0.82,0.90,SC:26;PR:18;SP:19;MT:7;GO:5;RS:5;MG:7;MS:4;RO:2;BA:2;TO:1;PA:2;ES:1;AC:1,,260
-Carrefour,Grupo Carrefour Brasil,Varejo nacional,varejo,2.6,2.3,2.0,1.8,66,0.110,0.958,0.80,0.85,SP:40;RJ:9;MG:9;PR:7;RS:7;DF:7;GO:5;PE:5;CE:3;BA:4;ES:2;AM:2,Micro-ondas:1.6;Air treatment:1.3;Lava-louças:0.5,120
-Fast Shop,Fast Shop,Varejo nacional,varejo,2.0,1.8,1.7,1.6,60,0.105,0.975,0.90,2.60,SP:62;RJ:14;MG:6;PR:5;DF:4;PE:2;BA:3;RS:2;ES:2,Lava-louças:2.4;Air treatment:1.6;Cocção:1.1;Refrigeração:0.9,90
-Leroy Merlin,Grupo Adeo,Varejo nacional,varejo,1.2,1.2,1.2,1.3,56,0.088,0.972,0.88,1.40,SP:44;RJ:12;MG:9;PR:8;RS:6;DF:6;GO:5;ES:2;SC:3;CE:2;BA:2;MS:1,Cocção:4.2;Refrigeração:0.25;Lavanderia:0.35;Air treatment:3.0;Lava-louças:1.8;Micro-ondas:1.5,70
-Lojas Cem,Lojas Cem,Varejo regional,varejo,3.2,3.2,3.3,3.4,50,0.078,0.985,0.85,0.95,SP:72;MG:14;RJ:9;PR:5,,170
-Gazin,Gazin,Varejo regional,varejo,3.0,3.0,3.1,3.3,68,0.084,0.986,0.95,0.70,PR:24;MS:14;MT:20;RO:12;AC:5;GO:8;BA:6;PA:4;TO:3;SC:2;MG:2,,170
-Armazém Paraíba,Grupo Claudino,Varejo regional,varejo,2.2,2.2,2.3,2.4,74,0.080,0.988,1.05,0.55,PI:26;MA:27;BA:14;CE:10;PB:6;RN:7;PE:5;TO:5,Air treatment:1.7,120
-Lojas Colombo,Lojas Colombo,Varejo regional,varejo,1.6,1.5,1.5,1.5,72,0.082,0.984,0.88,1.05,RS:62;PR:17;SC:21,Air treatment:0.8,85
-Koerich,Koerich,Varejo regional,varejo,1.3,1.3,1.4,1.5,64,0.078,0.987,0.78,1.00,SC:94;PR:6,,75
-Quero-Quero,Lojas Quero-Quero,Varejo regional,varejo,1.3,1.4,1.5,1.6,76,0.080,0.985,0.95,0.60,RS:58;SC:15;PR:20;MS:4;SP:3,,85
-Berlanda,Lojas Berlanda,Varejo regional,varejo,0.9,0.9,0.9,1.0,62,0.076,0.988,0.80,0.75,SC:91;PR:5;RS:4,,50
-Zenir,Zenir,Varejo regional,varejo,0.9,0.9,0.9,1.0,70,0.078,0.989,1.05,0.55,CE:88;PI:6;RN:6,Air treatment:1.5,50
-Bemol,Bemol,Varejo regional,varejo,1.2,1.2,1.3,1.3,58,0.074,0.992,1.00,0.85,AM:68;RO:13;RR:9;AC:10,Air treatment:3.2;Lava-louças:0.7,65
-Eletrozema,Grupo Zema,Varejo regional,varejo,1.1,1.1,1.1,1.2,66,0.078,0.987,0.95,0.70,MG:78;SP:9;GO:9;ES:4,,60
-Novo Mundo,Novo Mundo,Varejo regional,varejo,1.1,1.1,1.1,1.1,64,0.080,0.985,1.00,0.75,GO:56;DF:13;MT:13;TO:9;BA:5;MG:4,,45
-Demais redes regionais,Diversos,Varejo regional,varejo,5.6,5.5,5.6,5.8,60,0.074,0.990,1.00,0.70,BR,,320
-Mercado Livre,Mercado Livre,Marketplace,marketplace,5.0,6.5,8.2,10.2,40,0.090,0.972,1.12,0.95,SP:34;MG:11;RJ:10;PR:7;RS:6;SC:6;BA:5;GO:3;PE:4;CE:3;DF:3;ES:2;PB:1;RN:1;MT:1;MS:1;PA:2,Micro-ondas:1.9;Air treatment:1.8;Lava-louças:1.4;Cocção:1.1;Refrigeração:0.85;Lavanderia:0.95,500
-Amazon,Amazon Brasil,Marketplace,marketplace,3.5,4.0,4.6,5.2,48,0.092,0.970,1.10,1.10,SP:37;RJ:12;MG:11;PR:6;RS:6;SC:5;BA:5;PE:4;DF:4;CE:3;GO:3;ES:2;PA:2,Micro-ondas:2.1;Air treatment:1.6;Lava-louças:1.7;Cocção:1.0;Refrigeração:0.80;Lavanderia:0.95,280
-Demais marketplaces,Diversos,Marketplace,marketplace,0.8,0.9,1.0,1.1,40,0.095,0.968,1.15,0.80,BR,Micro-ondas:2.4;Air treatment:1.4;Refrigeração:0.75,60
-Compra Certa,Venda própria,D2C,digital,10.4,10.8,11.0,11.3,9,0.055,1.125,1.85,1.05,BR,Lava-louças:1.2,400
-Loja Brastemp,Venda própria,D2C,digital,5.9,6.2,6.5,6.7,9,0.052,1.175,1.95,99,BR,Lava-louças:1.9;Cocção:1.1,250
-Loja Consul,Venda própria,D2C,digital,4.2,4.5,4.7,4.8,9,0.052,1.160,1.95,0.01,BR,Air treatment:1.9;Micro-ondas:0.9,180
-Compra Direta Empresas,Venda própria,B2B,b2b,3.4,3.5,3.7,3.8,38,0.045,0.965,0.92,0.90,SP:36;RJ:10;MG:10;PR:8;SC:7;RS:6;BA:5;GO:4;DF:3;PE:4;CE:4;ES:2;MT:1,Cocção:1.7;Air treatment:1.7;Refrigeração:0.95;Lavanderia:0.7;Micro-ondas:1.2,160
-Martins Atacado,Martins,Atacado,atacado,1.6,1.6,1.5,1.5,58,0.082,0.952,0.80,0.55,MG:30;GO:10;SP:12;BA:12;PE:8;PA:7;MA:6;CE:6;MT:5;TO:4,,85
+cliente,grupo_economico,canal,modo,part_2024,part_2025,part_2026,part_2027,prazo_dias,incentivo,fator_preco,fator_frete,peso_brastemp,ufs,afinidade_categoria,limite_credito_mi,valor_linha_mil
+Casas Bahia,Grupo Casas Bahia,Varejo nacional,varejo,14.0,13.8,13.4,13.4,146,0.128,0.955,0.75,1.35,SP:34;RJ:17;MG:10;PR:5;SC:3;RS:2;GO:4;DF:3;MS:2;MT:2;BA:5;PE:4;CE:4;ES:2;PB:1;RN:1,Peças de reposição:0,1000,
+Ponto (ex Via Varejo),Grupo Casas Bahia,Varejo nacional,varejo,3.0,2.5,2.0,1.7,146,0.125,0.957,0.78,1.45,SP:42;RJ:26;MG:12;ES:5;PR:4;RS:4;GO:3;DF:4,Peças de reposição:0,200,
+Magazine Luiza,Magazine Luiza,Varejo nacional,varejo,15.0,14.8,14.4,14.6,90,0.124,0.956,0.76,1.05,SP:31;MG:13;PR:9;RS:7;SC:5;GO:5;BA:6;PE:5;CE:5;PB:2;RN:2;MA:2;PI:1;MS:2;MT:2;RJ:3;PA:1;AL:1;SE:1,Micro-ondas:1.1;Peças de reposição:0,900,
+Havan,Havan,Varejo nacional,varejo,4.0,4.2,4.5,4.9,70,0.092,0.970,0.82,0.90,SC:26;PR:18;SP:19;MT:7;GO:5;RS:5;MG:7;MS:4;RO:2;BA:2;TO:1;PA:2;ES:1;AC:1,Peças de reposição:0,260,
+Carrefour,Grupo Carrefour Brasil,Varejo nacional,varejo,2.6,2.3,2.0,1.8,66,0.110,0.958,0.80,0.85,SP:40;RJ:9;MG:9;PR:7;RS:7;DF:7;GO:5;PE:5;CE:3;BA:4;ES:2;AM:2,Micro-ondas:1.6;Air treatment:1.3;Lava-louças:0.5;Peças de reposição:0,120,
+Fast Shop,Fast Shop,Varejo nacional,varejo,2.0,1.8,1.7,1.6,60,0.105,0.975,0.90,2.60,SP:62;RJ:14;MG:6;PR:5;DF:4;PE:2;BA:3;RS:2;ES:2,Lava-louças:2.4;Air treatment:1.6;Cocção:1.1;Refrigeração:0.9;Peças de reposição:0,90,
+Leroy Merlin,Grupo Adeo,Varejo nacional,varejo,1.2,1.2,1.2,1.3,56,0.088,0.972,0.88,1.40,SP:44;RJ:12;MG:9;PR:8;RS:6;DF:6;GO:5;ES:2;SC:3;CE:2;BA:2;MS:1,Cocção:4.2;Refrigeração:0.25;Lavanderia:0.35;Air treatment:3.0;Lava-louças:1.8;Micro-ondas:1.5;Peças de reposição:0,70,
+Lojas Cem,Lojas Cem,Varejo regional,varejo,3.2,3.2,3.3,3.4,50,0.078,0.985,0.85,0.95,SP:72;MG:14;RJ:9;PR:5,Peças de reposição:0,170,
+Gazin,Gazin,Varejo regional,varejo,3.0,3.0,3.1,3.3,68,0.084,0.986,0.95,0.70,PR:24;MS:14;MT:20;RO:12;AC:5;GO:8;BA:6;PA:4;TO:3;SC:2;MG:2,Peças de reposição:0,170,
+Armazém Paraíba,Grupo Claudino,Varejo regional,varejo,2.2,2.2,2.3,2.4,74,0.080,0.988,1.05,0.55,PI:26;MA:27;BA:14;CE:10;PB:6;RN:7;PE:5;TO:5,Air treatment:1.7;Peças de reposição:0,120,
+Lojas Colombo,Lojas Colombo,Varejo regional,varejo,1.6,1.5,1.5,1.5,72,0.082,0.984,0.88,1.05,RS:62;PR:17;SC:21,Air treatment:0.8;Peças de reposição:0,85,
+Koerich,Koerich,Varejo regional,varejo,1.3,1.3,1.4,1.5,64,0.078,0.987,0.78,1.00,SC:94;PR:6,Peças de reposição:0,75,
+Quero-Quero,Lojas Quero-Quero,Varejo regional,varejo,1.3,1.4,1.5,1.6,76,0.080,0.985,0.95,0.60,RS:58;SC:15;PR:20;MS:4;SP:3,Peças de reposição:0,85,
+Berlanda,Lojas Berlanda,Varejo regional,varejo,0.9,0.9,0.9,1.0,62,0.076,0.988,0.80,0.75,SC:91;PR:5;RS:4,Peças de reposição:0,50,
+Zenir,Zenir,Varejo regional,varejo,0.9,0.9,0.9,1.0,70,0.078,0.989,1.05,0.55,CE:88;PI:6;RN:6,Air treatment:1.5;Peças de reposição:0,50,
+Bemol,Bemol,Varejo regional,varejo,1.2,1.2,1.3,1.3,58,0.074,0.992,1.00,0.85,AM:68;RO:13;RR:9;AC:10,Air treatment:3.2;Lava-louças:0.7;Peças de reposição:0,65,
+Eletrozema,Grupo Zema,Varejo regional,varejo,1.1,1.1,1.1,1.2,66,0.078,0.987,0.95,0.70,MG:78;SP:9;GO:9;ES:4,Peças de reposição:0,60,
+Novo Mundo,Novo Mundo,Varejo regional,varejo,1.1,1.1,1.1,1.1,64,0.080,0.985,1.00,0.75,GO:56;DF:13;MT:13;TO:9;BA:5;MG:4,Peças de reposição:0,45,
+Demais redes regionais,Diversos,Varejo regional,varejo,5.6,5.5,5.6,5.8,60,0.074,0.990,1.00,0.70,BR,Peças de reposição:0,320,
+Mercado Livre,Mercado Livre,Marketplace,marketplace,5.0,6.5,8.2,10.2,40,0.090,0.972,1.12,0.95,SP:34;MG:11;RJ:10;PR:7;RS:6;SC:6;BA:5;GO:3;PE:4;CE:3;DF:3;ES:2;PB:1;RN:1;MT:1;MS:1;PA:2,Micro-ondas:1.9;Air treatment:1.8;Lava-louças:1.4;Cocção:1.1;Refrigeração:0.85;Lavanderia:0.95;Peças de reposição:0.9,500,
+Amazon,Amazon Brasil,Marketplace,marketplace,3.5,4.0,4.6,5.2,48,0.092,0.970,1.10,1.10,SP:37;RJ:12;MG:11;PR:6;RS:6;SC:5;BA:5;PE:4;DF:4;CE:3;GO:3;ES:2;PA:2,Micro-ondas:2.1;Air treatment:1.6;Lava-louças:1.7;Cocção:1.0;Refrigeração:0.80;Lavanderia:0.95;Peças de reposição:0.6,280,
+Demais marketplaces,Diversos,Marketplace,marketplace,0.8,0.9,1.0,1.1,40,0.095,0.968,1.15,0.80,BR,Micro-ondas:2.4;Air treatment:1.4;Refrigeração:0.75;Peças de reposição:0.9,60,
+Compra Certa,Venda própria,D2C,digital,10.4,10.8,11.0,11.3,9,0.055,1.125,1.85,1.05,BR,Lava-louças:1.2;Peças de reposição:1,400,
+Loja Brastemp,Venda própria,D2C,digital,5.9,6.2,6.5,6.7,9,0.052,1.175,1.95,99,BR,Lava-louças:1.9;Cocção:1.1;Peças de reposição:0.8,250,
+Loja Consul,Venda própria,D2C,digital,4.2,4.5,4.7,4.8,9,0.052,1.160,1.95,0.01,BR,Air treatment:1.9;Micro-ondas:0.9;Peças de reposição:1.3,180,
+Compra Direta Empresas,Venda própria,B2B,b2b,3.4,3.5,3.7,3.8,38,0.045,0.965,0.92,0.90,SP:36;RJ:10;MG:10;PR:8;SC:7;RS:6;BA:5;GO:4;DF:3;PE:4;CE:4;ES:2;MT:1,Cocção:1.7;Air treatment:1.7;Refrigeração:0.95;Lavanderia:0.7;Micro-ondas:1.2;Peças de reposição:0.3,160,
+Martins Atacado,Martins,Atacado,atacado,1.6,1.6,1.5,1.5,58,0.082,0.952,0.80,0.55,MG:30;GO:10;SP:12;BA:12;PE:8;PA:7;MA:6;CE:6;MT:5;TO:4,Peças de reposição:0.3,85,
+Rede autorizada,Assistências técnicas,B2B,b2b,0.62,0.62,0.63,0.63,35,0.040,0.860,1.40,1.00,BR,Refrigeração:0;Lavanderia:0;Cocção:0;Micro-ondas:0;Lava-louças:0;Air treatment:0;Peças de reposição:1,20,9

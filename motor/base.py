@@ -95,7 +95,7 @@ class Base:
             columns={"incentivo": "incentivo_medio"})
         desc = {"Varejo nacional": "Grandes redes com atuação em várias regiões", "Varejo regional": "Redes fortes em um ou poucos estados",
                 "Marketplace": "Plataformas digitais", "D2C": "Venda direta ao consumidor: Compra Certa e lojas das marcas",
-                "B2B": "Empresas, construtoras e hotelaria", "Atacado": "Distribuição para o pequeno varejo"}
+                "B2B": "Empresas, construtoras, hotelaria e assistência técnica", "Atacado": "Distribuição para o pequeno varejo"}
         canais = list(dict.fromkeys(k["canal"]))
         t["dim_canal"] = pd.DataFrame({"canal": canais, "descricao": [desc[x] for x in canais], "ordem": range(1, len(canais) + 1)})
         t["dim_uf"] = cad.ufs[["uf", "estado", "regiao", "parte_demanda"]].rename(columns={"parte_demanda": "parte_demanda_pct"})

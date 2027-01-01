@@ -8,7 +8,7 @@
 O que acontece, nesta ordem:
   1. busca dólar, Selic, IPCA, commodities e preço ao produtor (Banco Central, FRED e IBGE)
   2. gera os dias que faltam: vendas, custos, P&L, caixa, balanço e estoque
-  3. roda as 25 regras de validação; se uma regra que bloqueia falhar, nada é publicado
+  3. roda as 26 regras de validação; se uma regra que bloqueia falhar, nada é publicado
   4. confere se o passado continuou igual
   5. publica CSV, Parquet, JSON e SQLite em dados/
   6. escreve os relatórios e as atas em relatorios/

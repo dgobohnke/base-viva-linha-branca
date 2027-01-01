@@ -58,7 +58,7 @@ class Demanda:
             idx = base * np.array(cat["estacao"])
             idx = idx / idx.mean()
             curva = np.interp(xd, xm, np.tile(idx, len(xm) // 12))
-            forca = self._forca_eventos(cat["dia_das_maes"])
+            forca = self._forca_eventos(cat["dia_das_maes"]) ** cat.get("forca_eventos", 1.0)
             digital[:, c] = curva * forca
             loja[:, c] = curva * forca ** s["expoente_loja"]
         self.consumo_digital, self.consumo_loja = digital, loja

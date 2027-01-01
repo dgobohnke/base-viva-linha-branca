@@ -1,11 +1,12 @@
 name: Atualização diária da base
 
-# Todo dia às 9h47 de São Paulo (12h47 UTC). Às 12h47 há uma segunda chance, que só trabalha se a primeira não publicou.
+# Todo dia às 9h47 de São Paulo (12h47 UTC). Às 12h47 e às 15h47 há novas chances, que só trabalham se o dia ainda não foi publicado.
 # Também roda quando as premissas mudam ou quando você aperta "Run workflow" na aba Actions.
 on:
   schedule:
     - cron: "47 12 * * *"
     - cron: "47 15 * * *"
+    - cron: "47 18 * * *"
   workflow_dispatch:
     inputs:
       relatorios:
@@ -17,6 +18,7 @@ on:
       - "config/**"
       - "motor/**"
       - "governanca/**"
+      - "painel/**"
       - "atualizar.py"
       - "requirements.txt"
       - ".github/workflows/atualizacao-diaria.yml"
@@ -24,6 +26,7 @@ on:
 permissions:
   contents: write
   issues: write          # abre um aviso se a rotina falhar
+  pages: write           # pede ao GitHub Pages para publicar o painel do dia
 
 concurrency:
   group: base-viva
@@ -99,6 +102,11 @@ jobs:
           cp -r dados/. /tmp/publica/
           rm -rf /tmp/publica/*.sqlite /tmp/publica/*.zip /tmp/publica/parquet      # os pesados vão para a release, não para o ramo
           cp -r relatorios /tmp/publica/relatorios
+          touch /tmp/publica/.nojekyll
+          if [ -f painel/index.html ]; then                                         # endereço público: o GitHub Pages serve este ramo
+            cp -r painel /tmp/publica/painel && cp /tmp/publica/json/painel_executivo.json /tmp/publica/painel/dados.json
+            cp painel/inicio.html /tmp/publica/index.html
+          fi
           cp governanca/LEIA-DADOS.md /tmp/publica/README.md
           cd /tmp/publica
           git init -q -b "$RAMO"
@@ -110,6 +118,12 @@ jobs:
           git commit -q -m "Base atualizada até $DIA"
           git push -q --force "$DESTINO" "$RAMO"                 # um único commit por dia: o ramo não acumula histórico
           echo "Publicado: $DIA"
+
+      - name: Atualizar o painel público (GitHub Pages)
+        continue-on-error: true      # sem o Pages ligado, a base continua saindo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq .status      # o push do robô não publica sozinho
 
       - name: Guardar os arquivos pesados na release (Parquet e SQLite)
         env:
@@ -143,5 +157,5 @@ jobs:
         run: |
           ABERTOS=$(gh issue list --state open --search "Rotina diária falhou in:title" --json number --jq length)
           if [ "$ABERTOS" = "0" ]; then
-            gh issue create --title "Rotina diária falhou" --body "Uma parte do dia não foi publicada. Os dashboards continuam com o último dado que subiu, e há nova tentativa às 12h47. O que aconteceu: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            gh issue create --title "Rotina diária falhou" --body "Uma parte do dia não foi publicada. Os dashboards continuam com o último dado que subiu, e há novas tentativas às 12h47 e às 15h47. O que aconteceu: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi

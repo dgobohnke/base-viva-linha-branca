@@ -1,6 +1,6 @@
 # Livro de atas da montagem
 
-Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos papéis dos 10 agentes em 31/12/2026. Os números são os que a base mostrou em cada etapa. A auditoria da R13 foi feita por três agentes separados, que não participaram da montagem.
+Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos papéis dos agentes, a partir de 31/12/2026. Os números são os que a base mostrou em cada etapa. A auditoria da R13 foi feita por três agentes separados, que não participaram da montagem.
 
 > Valores da empresa são fictícios.
 
@@ -349,3 +349,27 @@ Reuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos pap
 * Publicar primeiro o que os dashboards leem, repetir cada envio até 5 vezes e trocar só o arquivo que mudou. (dono: Dados e BI)
 * Período sem dado no Banco Central não conta como falha. Falha de verdade mostra o código da resposta. (dono: Dados e BI)
 * Se a rotina cair, o GitHub abre um aviso, e a rodada seguinte que der certo fecha o aviso sozinha. (dono: Auditoria e Controles)
+
+
+## R17 · Volume de peças e ranking público de produtos
+
+01/01/2027 · Finanças Comerciais, Custos Industriais e Logística, Dados e BI, VP de Controladoria e FP&A
+
+**Pauta.** O Diego pediu de 600 mil a 900 mil peças por mês, com reposição, e os principais produtos definidos por bases abertas.
+
+**O que os números mostraram.** Antes: de 512 mil a 850 mil peças por mês, sem reposição. Depois: de 611 mil a 897 mil, com média de 178 mil peças de reposição. Receita de 2026 em R$ 9,80 bi, 26 de 26 regras aprovadas e passado intacto no teste.
+
+
+**Debate.**
+
+* Finanças Comerciais: Seis lojas publicam o catálogo por ordem de mais vendidos. A BRM46 é a primeira na loja da marca e em geladeiras no Mercado Livre, e na base era a segunda.
+* Custos Industriais e Logística: Só somar as peças de reposição passaria de 1 milhão no quarto trimestre de 2024. A receita por unidade estava baixa: o lojista ficava com perto de 30%, quando o usual é algo perto de 18%.
+* VP de Controladoria e FP&A: A receita total continua presa aos trimestres publicados. Muda a história inteira da base, então precisa ficar escrito.
+
+
+**Decisões.**
+
+* Incluir a categoria Peças de reposição, com 14 itens, e a Rede autorizada como cliente. Margem de contribuição de 30% a 45% é premissa. (dono: Custos Industriais e Logística)
+* Peso de cada produto: 60% ordem pública de mais vendidos, 40% premissa anterior. Em ar-condicionado, 20%, porque em janeiro o split esgota nas lojas. (dono: Finanças Comerciais)
+* Receita líquida por unidade passa de 58,5% para 66% do preço de site. O frete por metro cúbico sobe junto para continuar em 5% do custo. (dono: Custos Industriais e Logística)
+* Criar a regra V26: volume mensal entre 600 mil e 900 mil peças. (dono: Dados e BI)

@@ -10,7 +10,7 @@ TABELAS = {
     "dim_insumo": ("Cadastro", "Os 6 insumos, com a commodity que segue, a elasticidade ao dólar e o peso do preço ao produtor do IBGE."),
     "dim_uf": ("Cadastro", "27 estados com região e parte da demanda (renda e varejo do IBGE)."),
     "dim_conta": ("Cadastro", "Plano de contas do P&L com o código equivalente das demonstrações da CVM."),
-    "dim_agente": ("Cadastro", "Os 10 agentes de finanças e a quem cada um reporta."),
+    "dim_agente": ("Cadastro", "Os 10 agentes de finanças, os 4 executivos que avaliam e a quem cada um reporta."),
     "dim_evento": ("Cadastro", "Fatos que mexem na história: recuperação judicial, enchente, reajuste de preço."),
     "fato_vendas": ("Diário", "O detalhe de tudo: dia, produto, cliente e estado, da receita bruta à DCM."),
     "fato_resumo_diario": ("Diário", "Comece por aqui. Real e Orçado por dia, categoria, marca e canal."),
@@ -41,7 +41,7 @@ TABELAS = {
     "fato_orcamento_uf_mensal": ("Mensal", "Orçamento de receita por estado."),
     "fato_demonstracoes_trimestrais": ("Trimestral", "Demonstrações no padrão CVM: simulado ao lado do publicado pela controladora."),
     "log_execucoes": ("Governança", "Cada rodada da rotina: quando, até que dia, quantas linhas, se o passado ficou intacto."),
-    "log_validacoes": ("Governança", "Resultado das 25 regras em cada rodada."),
+    "log_validacoes": ("Governança", "Resultado das 26 regras em cada rodada."),
     "log_reunioes": ("Governança", "Atas: tema, constatação, decisão, dono e prazo."),
 }
 

@@ -26,7 +26,7 @@ def linhas():
 
 def markdown(nomes):
     """Livro de atas em Markdown. nomes: id do agente para nome."""
-    o = ["# Livro de atas da montagem\n\nReuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos papéis dos 10 agentes em 31/12/2026. "
+    o = ["# Livro de atas da montagem\n\nReuniões para decidir, testar e corrigir a base, conduzidas pelo Claude nos papéis dos agentes, a partir de 31/12/2026. "
          "Os números são os que a base mostrou em cada etapa. A auditoria da R13 foi feita por três agentes separados, que não participaram da montagem.\n\n"
          "> Valores da empresa são fictícios.\n"]
     for r in ler():

@@ -144,6 +144,11 @@ def executar(b):
             quedas.append((antes["dcm"] / antes["receita_liquida"] - sem["dcm"] / sem["receita_liquida"]) * 100)
     r.append(_linha("V25", "A08", "Black Friday custa margem: DCM da venda direta cai na semana", f"queda de {num(min(quedas), 1)} a {num(max(quedas), 1)} p.p." if quedas else "sem Black Friday no período",
                     "ao menos 3 p.p.", not quedas or min(quedas) >= 3, "avisa"))
+    lo, hi = b.cad.p["volume"]["pecas_por_mes"]
+    q = z.groupby("ano_mes")["quantidade"].sum()
+    q = q if fim.is_month_end else q.iloc[:-1]                         # o mês corrente ainda não terminou
+    r.append(_linha("V26", "A07", "Volume mensal entre 600 mil e 900 mil peças, com reposição", f"de {num(q.min() / 1e3)} mil ({q.idxmin()}) a {num(q.max() / 1e3)} mil ({q.idxmax()})",
+                    f"{num(lo / 1e3)} mil a {num(hi / 1e3)} mil", q.min() >= lo and q.max() <= hi, "avisa"))
     return pd.DataFrame(r)
 
 

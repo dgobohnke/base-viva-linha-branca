@@ -1,0 +1,87 @@
+sku,categoria,marca,parte_das_unidades_na_marca,posicao_brastemp,posicao_consul,posicao_compracerta,posicao_bemol,posicao_queroquero,posicao_webcontinental,mercado_livre,lido_em
+BRM46,Refrigeração,Brastemp,0.2825,1,,3,,,4,"1º em geladeiras, mais de 10 mil vendidos",2027-01-01
+BRM52,Refrigeração,Brastemp,0.1194,5,,1,,,3,,2027-01-01
+BRM60,Refrigeração,Brastemp,0.0756,13,,17,,20,9,,2027-01-01
+BRM62,Refrigeração,Brastemp,0.0420,18,,20,,,162,,2027-01-01
+BRE66,Refrigeração,Brastemp,0.1462,3,,6,,1,8,,2027-01-01
+BRE68,Refrigeração,Brastemp,0.0232,57,,19,,,206,,2027-01-01
+BRO78,Refrigeração,Brastemp,0.0687,7,,14,,,55,,2027-01-01
+BRO88,Refrigeração,Brastemp,0.0880,2,,2,,,7,,2027-01-01
+BVR28,Refrigeração,Brastemp,0.0883,20,,9,,6,2,,2027-01-01
+BRA08,Refrigeração,Brastemp,0.0662,55,,58,,,148,,2027-01-01
+CRA30,Refrigeração,Consul,0.0280,,23,20,35,,18,,2027-01-01
+CRB36,Refrigeração,Consul,0.0300,,7,15,22,,157,mais de mil vendidos,2027-01-01
+CRB39,Refrigeração,Consul,0.0396,,19,16,28,,10,,2027-01-01
+CRD37,Refrigeração,Consul,0.1663,,2,1,3,2,13,"5º em geladeiras, mais de 10 mil vendidos",2027-01-01
+CRM40,Refrigeração,Consul,0.0935,,11,8,7,13,1,6º em geladeiras,2027-01-01
+CRM44,Refrigeração,Consul,0.1599,,4,2,8,8,14,mais de 5 mil avaliações,2027-01-01
+CRM50,Refrigeração,Consul,0.0541,,17,32,6,21,6,6º em geladeiras,2027-01-01
+CRM56,Refrigeração,Consul,0.1096,,9,6,20,3,15,mais vendido na loja Zema,2027-01-01
+CRE45,Refrigeração,Consul,0.0362,,3,36,38,24,17,,2027-01-01
+CHA31,Refrigeração,Consul,0.1130,28,1,42,19,11,63,,2027-01-01
+CHB53,Refrigeração,Consul,0.0440,,6,4,32,19,88,,2027-01-01
+CVU20,Refrigeração,Consul,0.0394,,20,34,25,,38,,2027-01-01
+CVU30,Refrigeração,Consul,0.0139,,35,19,,,70,,2027-01-01
+CRC08,Refrigeração,Consul,0.0395,,37,58,12,,3,,2027-01-01
+CRC12,Refrigeração,Consul,0.0329,,42,50,81,33,9,,2027-01-01
+BWF14,Lavanderia,Brastemp,0.3739,4,,4,,,10,"13 kg, mais de 5 mil vendidos",2027-01-01
+BWF16,Lavanderia,Brastemp,0.1826,15,,33,,,19,"16 kg, mais de 5 mil vendidos",2027-01-01
+BWF18,Lavanderia,Brastemp,0.1768,23,,22,,2,110,mais vendido na loja Zema,2027-01-01
+BWY16,Lavanderia,Brastemp,0.0233,25,,47,,,123,,2027-01-01
+BWD16,Lavanderia,Brastemp,0.0066,72,,,,,,,2027-01-01
+BW17L,Lavanderia,Brastemp,0.0080,94,,85,,,,,2027-01-01
+BWR12,Lavanderia,Brastemp,0.0189,44,,86,,,,,2027-01-01
+BNF12,Lavanderia,Brastemp,0.1119,14,,18,,,25,,2027-01-01
+BSI10,Lavanderia,Brastemp,0.0534,95,,87,,7,18,,2027-01-01
+BSR10,Lavanderia,Brastemp,0.0447,71,,124,,8,144,,2027-01-01
+CWM09,Lavanderia,Consul,0.0456,,29,26,55,,161,,2027-01-01
+CWB10,Lavanderia,Consul,0.1633,,5,11,18,5,31,,2027-01-01
+CWM12,Lavanderia,Consul,0.1795,,8,5,61,,,"2º em lavadoras, mais de 10 mil vendidos",2027-01-01
+CWH13,Lavanderia,Consul,0.2006,,15,28,50,12,24,"13 kg, mais de 5 mil vendidos",2027-01-01
+CWN14,Lavanderia,Consul,0.1764,,16,14,2,,61,"15 kg, mais de 5 mil vendidos",2027-01-01
+CWN16,Lavanderia,Consul,0.1884,,30,12,4,,78,mais vendido na loja Zema,2027-01-01
+CWK18,Lavanderia,Consul,0.0461,,24,21,,,,,2027-01-01
+BFO4N,Cocção,Brastemp,0.2973,46,,51,,9,111,mais vendido em fogões Brastemp,2027-01-01
+BFS5N,Cocção,Brastemp,0.2332,70,,53,,16,13,mais vendido em fogões 5 bocas,2027-01-01
+BFS6N,Cocção,Brastemp,0.0192,48,,69,,,,,2027-01-01
+BFD5N,Cocção,Brastemp,0.0371,65,,83,,,23,,2027-01-01
+BYO4E,Cocção,Brastemp,0.0091,,,,,,81,,2027-01-01
+BYS5P,Cocção,Brastemp,0.0217,121,,,,,40,,2027-01-01
+BDS62,Cocção,Brastemp,0.0161,123,,115,,,121,,2027-01-01
+BDS75,Cocção,Brastemp,0.0743,79,,88,,,12,mais vendido em cooktops,2027-01-01
+BDJ60,Cocção,Brastemp,0.0476,93,,161,,,20,,2027-01-01
+BOB84,Cocção,Brastemp,0.1055,32,,29,,17,14,,2027-01-01
+BOA84,Cocção,Brastemp,0.0825,49,,91,,15,27,,2027-01-01
+BAI91,Cocção,Brastemp,0.0563,101,,70,,,39,,2027-01-01
+CFO4N,Cocção,Consul,0.2789,,26,46,14,25,11,,2027-01-01
+CFO4V,Cocção,Consul,0.1767,,50,23,37,10,41,,2027-01-01
+CFS5N,Cocção,Consul,0.1448,,25,45,21,16,163,,2027-01-01
+CFS5V,Cocção,Consul,0.0872,,39,44,24,,,,2027-01-01
+CFS6N,Cocção,Consul,0.0367,,55,,63,,,,2027-01-01
+CD060,Cocção,Consul,0.0544,,60,37,43,,,,2027-01-01
+CD075,Cocção,Consul,0.0638,,69,60,,23,,,2027-01-01
+COB84,Cocção,Consul,0.1312,,48,42,23,36,19,,2027-01-01
+CA060,Cocção,Consul,0.0125,,,68,,,,,2027-01-01
+CAP90,Cocção,Consul,0.0138,,77,,,,,,2027-01-01
+BMS23,Micro-ondas,Brastemp,0.1512,35,,31,,,46,,2027-01-01
+BMS46,Micro-ondas,Brastemp,0.6598,47,,24,,4,48,mais vendido em micro-ondas,2027-01-01
+BMG45,Micro-ondas,Brastemp,0.0448,78,,71,,,146,,2027-01-01
+BMJ38,Micro-ondas,Brastemp,0.0227,81,,72,,,,,2027-01-01
+BMC29,Micro-ondas,Brastemp,0.0397,91,,107,,,71,,2027-01-01
+BM146,Micro-ondas,Brastemp,0.0819,69,,66,,,22,,2027-01-01
+CMS23,Micro-ondas,Consul,0.6410,,28,24,1,1,26,,2027-01-01
+CMS46,Micro-ondas,Consul,0.2419,,38,22,9,,28,,2027-01-01
+CMA20,Micro-ondas,Consul,0.0745,,,,65,,16,,2027-01-01
+CM146,Micro-ondas,Consul,0.0426,,53,55,,,,,2027-01-01
+BLF08,Lava-louças,Brastemp,0.6597,26,,48,,5,1,mais vendido em lava-louças 8 serviços,2027-01-01
+BLF10,Lava-louças,Brastemp,0.0133,,,,,,,,2027-01-01
+BLF45,Lava-louças,Brastemp,0.0978,30,,13,,,38,,2027-01-01
+BLF61,Lava-louças,Brastemp,0.1725,24,,5,,23,17,,2027-01-01
+BLF62,Lava-louças,Brastemp,0.0567,42,,23,,,5,,2027-01-01
+CBK09,Air treatment,Consul,0.1784,,,,67,,,mais vendido em split Consul 9.000 BTU,2027-01-01
+CBK12,Air treatment,Consul,0.1074,,,,,,,mais vendido em split Consul,2027-01-01
+CBK18,Air treatment,Consul,0.1583,,51,54,,,2,,2027-01-01
+CBK22,Air treatment,Consul,0.0657,,52,63,,,,,2027-01-01
+CBR12,Air treatment,Consul,0.0225,,,,,,,,2027-01-01
+CCK07,Air treatment,Consul,0.2729,,43,51,5,,7,,2027-01-01
+CCN10,Air treatment,Consul,0.1949,,14,86,11,,5,,2027-01-01

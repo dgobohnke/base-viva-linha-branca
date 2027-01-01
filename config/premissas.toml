@@ -17,6 +17,9 @@ inicio_publicado = 2024-01-01     # primeiro dia que aparece na base
 # ------------------------------------------------------------
 # RECEITA LÍQUIDA
 # ------------------------------------------------------------
+[volume]
+pecas_por_mes = [600e3, 900e3]   # faixa esperada de peças faturadas por mês, com reposição (a regra V26 acompanha)
+
 [receita]
 # Parte da receita da controladora que é venda no Brasil.
 # Referência: 96% dos clientes a receber eram do mercado interno (ITR do 2T25, nota 5).
@@ -127,7 +130,9 @@ crescimento_padrao = 0.045
 # ------------------------------------------------------------
 [custo]
 alvo_custo_total = { materiais = 0.70, manufatura = 0.07, logistica = 0.05, garantia = 0.03, sga = 0.15 }
-preco_liquido_sobre_consumidor = 0.585   # receita líquida média por unidade / preço ao consumidor no site
+# Receita líquida média por unidade / preço ao consumidor no site. De cada R$ 100 no site, a venda direta fica com cerca de
+# R$ 76 depois dos impostos e a venda ao varejo com cerca de R$ 63 (o lojista ganha perto de 18% sobre a venda sem imposto).
+preco_liquido_sobre_consumidor = 0.660
 defasagem_ini = 60            # o custo de hoje usa a média de mercado de 60 a 90 dias atrás
 defasagem_fim = 90
 repasse_dias = 150            # janela que o preço leva para acompanhar o custo
@@ -159,7 +164,7 @@ fabrica = "Joinville (SC)"
 dcm_min = 0.20
 dcm_max = 0.30
 participacao = { "2024" = 0.495, "2025" = 0.500, "2026" = 0.505, "2027" = 0.503 }
-frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 145.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8175, manufatura = 0.0860, garantia = 0.0332 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.24, "Resinas plásticas" = 0.27, "Cobre" = 0.06, "Alumínio" = 0.05, "Eletrônica e compressores" = 0.20, "Embalagem, vidro e outros" = 0.18 }
 ipi = 0.050
@@ -174,7 +179,7 @@ fabrica = "Rio Claro (SP)"
 dcm_min = 0.10
 dcm_max = 0.15
 participacao = { "2024" = 0.238, "2025" = 0.240, "2026" = 0.243, "2027" = 0.243 }
-frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 145.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8195, manufatura = 0.0840, garantia = 0.0373 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.30, "Resinas plásticas" = 0.24, "Cobre" = 0.07, "Alumínio" = 0.06, "Eletrônica e compressores" = 0.17, "Embalagem, vidro e outros" = 0.16 }
 ipi = 0.050
@@ -189,7 +194,7 @@ fabrica = "Rio Claro (SP)"
 dcm_min = 0.05
 dcm_max = 0.10
 participacao = { "2024" = 0.129, "2025" = 0.130, "2026" = 0.130, "2027" = 0.131 }
-frete_m3 = 129.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 145.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8055, manufatura = 0.0960, garantia = 0.0332 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.46, "Resinas plásticas" = 0.04, "Cobre" = 0.03, "Alumínio" = 0.09, "Eletrônica e compressores" = 0.08, "Embalagem, vidro e outros" = 0.30 }
 ipi = 0.030
@@ -203,7 +208,7 @@ fabrica = "Manaus (AM)"
 dcm_min = 0.00
 dcm_max = 0.10
 participacao = { "2024" = 0.050, "2025" = 0.050, "2026" = 0.049, "2027" = 0.049 }
-frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 276.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8400, manufatura = 0.0562, garantia = 0.0425 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.22, "Resinas plásticas" = 0.14, "Cobre" = 0.07, "Alumínio" = 0.03, "Eletrônica e compressores" = 0.44, "Embalagem, vidro e outros" = 0.10 }
 ipi = 0.0
@@ -217,7 +222,7 @@ fabrica = "Manaus (AM)"
 dcm_min = 0.00
 dcm_max = 0.10
 participacao = { "2024" = 0.040, "2025" = 0.040, "2026" = 0.042, "2027" = 0.043 }
-frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 276.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8300, manufatura = 0.0693, garantia = 0.0394 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.26, "Resinas plásticas" = 0.24, "Cobre" = 0.06, "Alumínio" = 0.03, "Eletrônica e compressores" = 0.28, "Embalagem, vidro e outros" = 0.13 }
 ipi = 0.0
@@ -231,7 +236,7 @@ fabrica = "Manaus (AM)"
 dcm_min = 0.00
 dcm_max = 0.10
 participacao = { "2024" = 0.048, "2025" = 0.040, "2026" = 0.031, "2027" = 0.031 }
-frete_m3 = 245.0              # R$ por m3 de produto embalado, na distância média
+frete_m3 = 276.0              # R$ por m3 de produto embalado, na distância média
 custo = { materiais = 0.8465, manufatura = 0.0508, garantia = 0.0415 }   # divisão do custo sem o frete
 insumos = { "Aço" = 0.14, "Resinas plásticas" = 0.13, "Cobre" = 0.18, "Alumínio" = 0.14, "Eletrônica e compressores" = 0.33, "Embalagem, vidro e outros" = 0.08 }
 ipi = 0.0
@@ -239,6 +244,26 @@ ipi = 0.0
 estacao = [1.60, 1.35, 0.98, 0.66, 0.48, 0.42, 0.45, 0.62, 1.05, 1.38, 1.40, 1.61]
 dia_das_maes = 1.00
 cobertura_estoque_dias = 50
+
+[[categoria]]
+# Peças de reposição (incluídas em 01/01/2027): muito volume, pouco valor e margem alta. Entram para o total de peças
+# ficar entre 600 mil e 900 mil por mês. Referência pública: cerca de 300 mil peças por mês iam para as assistências
+# técnicas em 2014 (Transporta Brasil, set/2014). A faixa de DCM é premissa: o pós-venda costuma ganhar mais por item.
+nome = "Peças de reposição"
+fabrica = "Centro de peças (SP)"
+dcm_min = 0.30
+dcm_max = 0.45
+participacao = { "2024" = 0.0088, "2025" = 0.0091, "2026" = 0.0095, "2027" = 0.0097 }
+frete_m3 = 450.0              # encomenda fracionada: R$ por m3 bem mais alto que o de um eletrodoméstico
+custo = { materiais = 0.9300, manufatura = 0.0400, garantia = 0.0150 }   # peça comprada pronta: quase não passa pela fábrica
+insumos = { "Aço" = 0.16, "Resinas plásticas" = 0.30, "Cobre" = 0.09, "Alumínio" = 0.05, "Eletrônica e compressores" = 0.24, "Embalagem, vidro e outros" = 0.16 }
+ipi = 0.050
+estacao = [1.12, 1.15, 1.10, 1.03, 1.00, 0.97, 1.00, 0.99, 0.97, 0.93, 0.85, 0.89]   # calor e volta das férias: mais conserto; novembro é mês de trocar, não de consertar
+dia_das_maes = 1.00
+forca_eventos = 0.10          # Black Friday e Natal quase não mexem com conserto
+cobertura_estoque_dias = 60
+unidades_por_linha = 150      # venda direta: agrupa mais itens por linha para a tabela não inchar
+estados_por_dia = 4
 
 # ------------------------------------------------------------
 # SAZONALIDADE DO CONSUMO
@@ -258,7 +283,7 @@ expoente_loja = 0.75          # Black Friday é mais forte no digital do que na 
 # A venda direta dá o desconto na data. O varejo recebe verba quando compra da fábrica para a data.
 # ------------------------------------------------------------
 [promocao]
-peso_categoria = { "Refrigeração" = 1.0, "Lavanderia" = 0.7, "Cocção" = 0.5, "Micro-ondas" = 0.6, "Lava-louças" = 0.7, "Air treatment" = 0.4 }
+peso_categoria = { "Refrigeração" = 1.0, "Lavanderia" = 0.7, "Cocção" = 0.5, "Micro-ondas" = 0.6, "Lava-louças" = 0.7, "Air treatment" = 0.4, "Peças de reposição" = 0.0 }
 
 [[promocao.campanha]]
 nome = "Compra do varejo para a Black Friday"

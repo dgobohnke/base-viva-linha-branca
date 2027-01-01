@@ -105,6 +105,11 @@ class Vendas:
         dig = np.where(modo == 1)[0]
         b2 = np.where(modo != 1)[0]
         tam = np.where(modo == 2, 200e3, 420e3)                                    # valor típico de uma linha de pedido
+        proprio = cad.clientes["valor_linha_mil"].to_numpy(dtype=float) * 1e3
+        tam = np.where(np.isnan(proprio), tam, proprio)
+        teto_l = np.where((modo == 2) | ~np.isnan(proprio), 40, 9)                  # máximo de linhas em um pedido
+        por_linha = np.array([c.get("unidades_por_linha", 12) for c in cad.categorias])[cat]
+        teto_uf = np.array([c.get("estados_por_dia", 18) for c in cad.categorias])[cat]
         corte = np.where(np.isin(modo, [0, 3, 4]), 170e3, 45e3)
         blocos, cum_ano = [], {}
         for d in range(i_ini, i_fim + 1):
@@ -127,7 +132,7 @@ class Vendas:
             ci, ki = np.nonzero(ativo)
             if len(ci):
                 valor = esp[ci, ki] / prob[ci, ki]
-                n = 1 + np.minimum(rng.poisson(valor / tam[ki] + 0.75), np.where(modo[ki] == 2, 40, 9))
+                n = 1 + np.minimum(rng.poisson(valor / tam[ki] + 0.75), teto_l[ki])
                 pos = np.repeat(np.arange(len(ci)), n)
                 c_l, k_l = ci[pos], ki[pos]
                 if ano not in cum_ano:
@@ -148,7 +153,7 @@ class Vendas:
             q = rng.poisson(med * np.exp(rng.normal(0, 0.22, med.shape) - 0.22 ** 2 / 2))
             kk, ss = np.nonzero(q)
             q = q[kk, ss]
-            j = np.minimum(q, np.clip(1 + q // 12, np.where(q >= 6, 3, 2), 18))     # em quantos estados o produto cai no dia
+            j = np.minimum(q, np.clip(1 + q // por_linha[ss], np.where(q >= 6, 3, 2), teto_uf[ss]))     # em quantos estados o produto cai no dia
             pos = np.repeat(np.arange(len(q)), j)
             ordem = np.arange(len(pos)) - np.repeat(np.cumsum(j) - j, j)
             q_l = q[pos] // j[pos] + (ordem < q[pos] % j[pos])

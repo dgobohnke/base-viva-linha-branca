@@ -10,12 +10,12 @@ Uma fabricante de linha branca com cerca de R$ 10 bi de receita líquida por ano
 
 | | |
 |---|---|
-| **Vendas** | Produto, marca, canal, cliente e estado, da receita bruta à DCM, desde janeiro de 2024 |
+| **Vendas** | Produto, marca, canal, cliente e estado, da receita bruta à DCM, desde janeiro de 2024. De 600 mil a 900 mil peças por mês, com peças de reposição |
 | **P&L e caixa** | Diário e mensal, real contra orçado, com projeção do ano e no padrão das demonstrações publicadas |
 | **Custo puxado pelo mercado** | Dólar, commodities e preço do aço e das resinas no Brasil chegam ao custo direto com 60 a 90 dias de atraso |
-| **10 agentes de finanças** | Do CFO à auditoria, com missão, indicadores e quem confere quem |
+| **10 agentes de finanças** | Da tesouraria à auditoria, com missão, indicadores e quem confere quem. CFO, VP de Controladoria e FP&A, Executivo de Commercial Finance e Head de Marketing avaliam o que é publicado |
 | **Rituais** | Flash diário, performance semanal, fechamento mensal, cada um com ata, decisão, dono e prazo |
-| **25 validações** | Se uma regra que bloqueia falhar, a base do dia não é publicada |
+| **26 validações** | Se uma regra que bloqueia falhar, a base do dia não é publicada |
 
 ## Por onde começar
 
@@ -40,6 +40,8 @@ real.groupby("categoria")[["receita_liquida", "dcm"]].sum()
 | Sazonalidade | Pesquisa Mensal de Comércio do IBGE para eletrodomésticos, mais as datas do varejo |
 | Receita por estado | Massa de renda e varejo por estado (IBGE) |
 | Produtos e preços | Lojas das marcas, dezembro de 2026 |
+| Quais produtos vendem mais | Ordem de mais vendidos em 6 lojas com catálogo aberto e sinais do Mercado Livre ([ranking](config/ranking_publico.csv)), janeiro de 2027 |
+| Peças de reposição | Volume inspirado nas 300 mil peças por mês que iam para as assistências técnicas em 2014 (Transporta Brasil) |
 | Câmbio e inflação do orçamento | Boletim Focus no fim do ano anterior (Banco Central) |
 | Crédito | Recuperação judicial do Grupo Casas Bahia em agosto de 2026, com saldo e provisão proporcionais aos publicados |
 | Custo de materiais | Dólar e commodities, mais o preço ao produtor de aço e resinas (IPP do IBGE) |

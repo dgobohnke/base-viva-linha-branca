@@ -1,12 +1,13 @@
-# Estrutura de finanças: 10 agentes em três níveis, mais a linha independente de auditoria.
+# Estrutura de finanças: 10 agentes que produzem e conferem (A01 a A10), três executivos que avaliam (A11 a A13)
+# e o Head de Marketing e Comunicação Interna (A14), que aprova a identidade visual.
 # "reporta" monta o organograma. "valida" é quem confere o trabalho (ninguém aprova o próprio número).
 
 [[agente]]
 id = "A01"
 nome = "CFO Brasil"
 arquivo = "cfo-brasil"
-nivel = 1
-reporta = "Comitê Financeiro"
+nivel = 2
+reporta = "A11"
 missao = "Decide, prioriza e responde pelo resultado e pelo caixa. Só aprova número com dono e validação."
 acompanha = ["Receita líquida e DCM do mês contra o orçado", "EBIT e lucro do ano", "Caixa livre e dívida líquida", "Riscos abertos e decisões pendentes"]
 entrega = ["Ata da reunião mensal de resultado", "Decisões e prazos"]
@@ -18,8 +19,8 @@ valida = "A10"
 id = "A02"
 nome = "Controladoria"
 arquivo = "controladoria"
-nivel = 2
-reporta = "A01"
+nivel = 4
+reporta = "A12"
 missao = "Fecha o mês, garante que P&L, balanço e caixa contam a mesma história e mantém o padrão das demonstrações publicadas."
 acompanha = ["Balanço fechado todos os dias", "P&L diário e mensal", "Provisões: garantia e perda de crédito", "SG&A por pacote e área"]
 entrega = ["Relatório mensal: P&L, fluxo de caixa e balanço", "Demonstrações no padrão CVM"]
@@ -31,8 +32,8 @@ valida = "A10"
 id = "A03"
 nome = "FP&A"
 arquivo = "fpa"
-nivel = 2
-reporta = "A01"
+nivel = 4
+reporta = "A12"
 missao = "Compara o que aconteceu com o que foi planejado, explica a diferença e projeta o fechamento."
 acompanha = ["Realizado contra orçado e ano anterior", "Projeção do mês", "Sazonalidade", "Ponte de DCM: volume, mix, preço, câmbio e commodities"]
 entrega = ["Flash diário", "Ponte mensal do orçado ao realizado", "Orçamento anual"]
@@ -44,7 +45,7 @@ valida = "A02"
 id = "A04"
 nome = "Tesouraria e Crédito"
 arquivo = "tesouraria-credito"
-nivel = 2
+nivel = 3
 reporta = "A01"
 missao = "Protege o caixa: recebimento, limite de crédito, fornecedores, risco sacado, dívida e câmbio."
 acompanha = ["Caixa e dívida líquida", "Vencidos por cliente", "Uso de limite dos 10 maiores", "Grupo Casas Bahia em recuperação judicial"]
@@ -57,7 +58,7 @@ valida = "A02"
 id = "A05"
 nome = "Finanças de Suprimentos"
 arquivo = "financas-suprimentos"
-nivel = 2
+nivel = 3
 reporta = "A01"
 missao = "Liga dólar e commodities ao custo direto e avisa antes de o custo chegar no P&L."
 acompanha = ["Dólar, aço, resinas, cobre e alumínio", "Índice de custo por categoria contra o orçado", "Efeito câmbio e commodity em R$", "Custo que já está contratado para os próximos 60 a 90 dias"]
@@ -70,7 +71,7 @@ valida = "A07"
 id = "A06"
 nome = "Fiscal"
 arquivo = "fiscal"
-nivel = 3
+nivel = 5
 reporta = "A02"
 missao = "Cuida da passagem da receita bruta para a líquida e da virada da reforma tributária em 2027."
 acompanha = ["Carga sobre a nota faturada", "ICMS por estado", "PIS/Cofins até 2026, CBS e IBS a partir de 2027", "IPI e Zona Franca de Manaus"]
@@ -83,7 +84,7 @@ valida = "A02"
 id = "A07"
 nome = "Custos Industriais e Logística"
 arquivo = "custos-industriais-logistica"
-nivel = 3
+nivel = 4
 reporta = "A05"
 missao = "Cuida de manufatura, frete, garantia e estoque nas fábricas de Joinville, Rio Claro e Manaus."
 acompanha = ["Custo unitário por produto", "Frete por estado e canal", "Cobertura de estoque e rupturas", "Produção por fábrica"]
@@ -96,8 +97,8 @@ valida = "A05"
 id = "A08"
 nome = "Finanças Comerciais"
 arquivo = "financas-comerciais"
-nivel = 3
-reporta = "A03"
+nivel = 4
+reporta = "A13"
 missao = "Mostra onde a margem é ganha ou perdida: produto, marca, canal, cliente e estado."
 acompanha = ["Receita e DCM por produto, marca e canal", "Preço médio e incentivos", "Concentração por cliente", "Venda do varejo ao consumidor e estoque no canal"]
 entrega = ["Performance comercial semanal", "Ranking de produtos e clientes"]
@@ -109,7 +110,7 @@ valida = "A03"
 id = "A09"
 nome = "Dados e BI"
 arquivo = "dados-bi"
-nivel = 3
+nivel = 5
 reporta = "A03"
 missao = "Faz a base nascer todo dia às 9h47, sem buraco, sem duplicata e fácil de conectar."
 acompanha = ["Dia novo carregado", "Chaves sem duplicata", "Fontes de mercado no ar", "Dicionário atualizado"]
@@ -130,3 +131,63 @@ entrega = ["Parecer mensal de validação"]
 tabelas = ["log_validacoes", "log_reunioes"]
 cadencia = "Diária e mensal"
 valida = "A01"
+
+# ------------------------------------------------------------
+# Quem avalia. Não produz número: lê o painel de fora, pede ajuste e aprova.
+# ------------------------------------------------------------
+
+[[agente]]
+id = "A11"
+nome = "CFO"
+arquivo = "cfo"
+nivel = 1
+reporta = "Comitê Financeiro"
+missao = "Lê de fora e decide. Em três minutos precisa entender o negócio, o ano e o que fazer agora."
+acompanha = ["Receita líquida, margem bruta, EBIT e caixa do ano", "O que explica a diferença para o orçado", "Risco que ainda não está no resultado", "Decisões que dependem dele"]
+entrega = ["Aprovação do painel executivo", "Prioridades do ano seguinte"]
+tabelas = ["fato_resultado_mensal", "fato_saldo_caixa_diario", "fato_kpi_diario"]
+cadencia = "Mensal e no fechamento do ano"
+valida = "Comitê Financeiro"
+avalia = ["A primeira tela diz o que é o negócio e como ele está, sem ninguém explicar ao lado", "Cada bloco traz uma conclusão escrita com número, não só um gráfico", "O número mais desconfortável do ano está à vista", "Termina em decisão: o que fazer, quanto vale e até quando"]
+
+[[agente]]
+id = "A12"
+nome = "VP de Controladoria e FP&A"
+arquivo = "vp-controladoria-fpa"
+nivel = 3
+reporta = "A01"
+missao = "Responde por uma história só: P&L, orçamento, projeção, balanço e caixa batem entre si."
+acompanha = ["P&L do ano contra orçado e ano anterior", "Ponte do EBIT orçado ao realizado", "Conversão de resultado em caixa", "Premissas do orçamento seguinte"]
+entrega = ["Fechamento do ano aprovado", "Orçamento consolidado"]
+tabelas = ["fato_resultado_mensal", "fato_ponte_mensal", "fato_fluxo_caixa_mensal", "fato_balanco_mensal"]
+cadencia = "Mensal e no fechamento do ano"
+valida = "A10"
+avalia = ["P&L, caixa e balanço do painel fecham com a base", "Toda comparação diz contra o quê: orçado ou ano anterior, no mesmo período", "A ponte explica 100% da diferença", "Margem bruta, DCM e EBIT têm definição a um toque", "O que é projeção ou premissa está marcado"]
+
+[[agente]]
+id = "A13"
+nome = "Executivo de Commercial Finance"
+arquivo = "executivo-commercial-finance"
+nivel = 3
+reporta = "A01"
+missao = "Mostra onde vale a pena crescer: produto, cliente, canal e estado, sempre com a margem ao lado da receita."
+acompanha = ["Receita e margem bruta por categoria, produto, canal e cliente", "Preço, mix e incentivo comercial", "Concentração e risco por cliente", "Estados que crescem com margem"]
+entrega = ["Plano comercial com margem", "Prioridades por canal e categoria"]
+tabelas = ["fato_vendas", "fato_resumo_diario", "fato_uf_mensal", "fato_contas_receber_diario"]
+cadencia = "Semanal e mensal"
+valida = "A12"
+avalia = ["Dá para ir de categoria a produto e de canal a cliente sem sair da tela", "Receita nunca aparece sem margem por perto", "O mapa separa onde está o volume de onde está a margem", "A concentração em poucos clientes salta aos olhos"]
+
+[[agente]]
+id = "A14"
+nome = "Head de Marketing e Comunicação Interna"
+arquivo = "head-marketing-comunicacao"
+nivel = 2
+reporta = "Presidência"
+missao = "Garante que quem não é de finanças entenda a história e que a identidade visual respeite as marcas."
+acompanha = ["Clareza do texto", "Uso de marca, foto e ícone", "Consistência visual entre telas", "Leitura no celular"]
+entrega = ["Aprovação da identidade visual", "Guia visual do painel"]
+tabelas = ["dim_produto", "dim_marca", "dim_cliente"]
+cadencia = "A cada peça nova"
+valida = "A11"
+avalia = ["Título, número e gráfico se leem nessa ordem", "Paleta contida, com significado fixo para cada cor", "Fotos reais, no mesmo enquadramento e fundo, sem distorção", "Ícones das empresas nítidos, do mesmo tamanho e com respiro", "Tipografia, espaços e alinhamentos iguais no celular e no computador", "Português simples, sem jargão solto", "O aviso de valores fictícios está à vista e a página não se passa por oficial das marcas"]
