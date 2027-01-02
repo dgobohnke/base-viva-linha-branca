@@ -1,0 +1,101 @@
+produto_id,sku,descricao,marca,categoria,subcategoria,fabrica,preco_consumidor_ref,dcm_alvo,cubagem_m3,peso_kg
+1,BRM46,Geladeira duplex frost free 385 L,Brastemp,Refrigeração,Geladeira duplex,Joinville (SC),3290.0,0.262,0.869,73.5
+2,BRM52,Geladeira duplex frost free 415 L,Brastemp,Refrigeração,Geladeira duplex,Joinville (SC),3590.0,0.272,0.931,78.5
+3,BRM60,Geladeira duplex conectada 476 L,Brastemp,Refrigeração,Geladeira duplex,Joinville (SC),3950.0,0.282,1.06,88.5
+4,BRM62,Geladeira duplex conectada 512 L,Brastemp,Refrigeração,Geladeira duplex,Joinville (SC),4590.0,0.287,1.135,94.5
+5,BRE66,Geladeira inverse conectada 500 L,Brastemp,Refrigeração,Geladeira inverse,Joinville (SC),4790.0,0.291,1.177,98.1
+6,BRE68,Geladeira inverse conectada 477 L,Brastemp,Refrigeração,Geladeira inverse,Joinville (SC),4490.0,0.287,1.125,94.0
+7,BRO78,Geladeira french door 486 L,Brastemp,Refrigeração,Geladeira french door,Joinville (SC),5490.0,0.294,1.21,101.0
+8,BRO88,Geladeira french door 630 L,Brastemp,Refrigeração,Geladeira french door,Joinville (SC),7190.0,0.294,1.549,127.6
+9,BVR28,Freezer vertical flex 276 L,Brastemp,Refrigeração,Freezer,Joinville (SC),4390.0,0.275,0.64,55.5
+10,BRA08,Frigobar retrô 76 L,Brastemp,Refrigeração,Frigobar,Joinville (SC),2090.0,0.289,0.22,22.5
+11,CRA30,Geladeira 1 porta degelo seco 263 L,Consul,Refrigeração,Geladeira 1 porta,Joinville (SC),1990.0,0.219,0.612,53.4
+12,CRB36,Geladeira 1 porta frost free 297 L,Consul,Refrigeração,Geladeira 1 porta,Joinville (SC),2450.0,0.234,0.684,59.0
+13,CRB39,Geladeira 1 porta frost free 337 L,Consul,Refrigeração,Geladeira 1 porta,Joinville (SC),2760.0,0.243,0.768,65.6
+14,CRD37,Geladeira duplex cycle defrost 332 L,Consul,Refrigeração,Geladeira duplex,Joinville (SC),2320.0,0.226,0.757,64.8
+15,CRM40,Geladeira duplex frost free 333 L,Consul,Refrigeração,Geladeira duplex,Joinville (SC),2690.0,0.248,0.759,64.9
+16,CRM44,Geladeira duplex frost free 377 L,Consul,Refrigeração,Geladeira duplex,Joinville (SC),2850.0,0.257,0.852,72.2
+17,CRM50,Geladeira duplex frost free 412 L,Consul,Refrigeração,Geladeira duplex,Joinville (SC),3490.0,0.265,0.925,78.0
+18,CRM56,Geladeira duplex frost free 455 L,Consul,Refrigeração,Geladeira duplex,Joinville (SC),3690.0,0.272,1.015,85.1
+19,CRE45,Geladeira freezer embaixo 399 L,Consul,Refrigeração,Geladeira inverse,Joinville (SC),3660.0,0.274,0.952,80.4
+20,CHA31,Freezer horizontal 307 L,Consul,Refrigeração,Freezer,Joinville (SC),2410.0,0.242,0.705,60.7
+21,CHB53,Freezer horizontal 528 L,Consul,Refrigeração,Freezer,Joinville (SC),4170.0,0.252,1.169,97.1
+22,CVU20,Freezer vertical 189 L,Consul,Refrigeração,Freezer,Joinville (SC),2400.0,0.251,0.457,41.2
+23,CVU30,Freezer vertical 293 L,Consul,Refrigeração,Freezer,Joinville (SC),3560.0,0.257,0.675,58.3
+24,CRC08,Frigobar 76 L,Consul,Refrigeração,Frigobar,Joinville (SC),1420.0,0.245,0.22,22.5
+25,CRC12,Frigobar 117 L,Consul,Refrigeração,Frigobar,Joinville (SC),1640.0,0.25,0.306,29.3
+26,BWF14,Lavadora 14 kg,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),2290.0,0.137,0.552,40.7
+27,BWF16,Lavadora 16 kg,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),2490.0,0.141,0.588,42.8
+28,BWF18,Lavadora 18 kg,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),2760.0,0.144,0.624,44.9
+29,BWY16,Lavadora 16 kg duas lavagens ao mesmo tempo,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),2870.0,0.146,0.588,42.8
+30,BWD16,Lavadora 16 kg dupla ação,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),3070.0,0.146,0.588,42.8
+31,BW17L,Lavadora 17 kg linha premium,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),3860.0,0.146,0.606,43.9
+32,BWR12,Lavadora 12 kg água quente,Brastemp,Lavanderia,Lavadora superior,Rio Claro (SP),2300.0,0.134,0.516,38.6
+33,BNF12,Lavadora frontal conectada 12 kg,Brastemp,Lavanderia,Lavadora frontal,Rio Claro (SP),3450.0,0.142,0.47,72.0
+34,BSI10,Secadora suspensa 10 kg,Brastemp,Lavanderia,Secadora,Rio Claro (SP),2700.0,0.131,0.34,26.0
+35,BSR10,Secadora de piso 10 kg,Brastemp,Lavanderia,Secadora,Rio Claro (SP),2450.0,0.129,0.45,38.0
+36,CWM09,Lavadora 9 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),1790.0,0.117,0.462,35.5
+37,CWB10,Lavadora 10 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),1890.0,0.121,0.48,36.5
+38,CWM12,Lavadora 12 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),2060.0,0.127,0.516,38.6
+39,CWH13,Lavadora 13 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),2050.0,0.13,0.534,39.6
+40,CWN14,Lavadora 14 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),2140.0,0.132,0.552,40.7
+41,CWN16,Lavadora 16 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),2250.0,0.135,0.588,42.8
+42,CWK18,Lavadora 18 kg,Consul,Lavanderia,Lavadora superior,Rio Claro (SP),2600.0,0.139,0.624,44.9
+43,BFO4N,Fogão 4 bocas,Brastemp,Cocção,Fogão de piso,Rio Claro (SP),1590.0,0.08,0.36,28.0
+44,BFS5N,Fogão 5 bocas,Brastemp,Cocção,Fogão de piso,Rio Claro (SP),2180.0,0.088,0.55,41.0
+45,BFS6N,Fogão 6 bocas,Brastemp,Cocção,Fogão de piso,Rio Claro (SP),2170.0,0.09,0.57,44.0
+46,BFD5N,Fogão 5 bocas forno duplo,Brastemp,Cocção,Fogão de piso,Rio Claro (SP),3530.0,0.096,0.62,57.0
+47,BYO4E,Fogão de embutir 4 bocas,Brastemp,Cocção,Fogão de embutir,Rio Claro (SP),2220.0,0.09,0.33,32.0
+48,BYS5P,Fogão de embutir 5 bocas,Brastemp,Cocção,Fogão de embutir,Rio Claro (SP),3530.0,0.096,0.5,46.0
+49,BDS62,Cooktop a gás 4 bocas,Brastemp,Cocção,Cooktop,Rio Claro (SP),890.0,0.083,0.05,8.0
+50,BDS75,Cooktop a gás 5 bocas,Brastemp,Cocção,Cooktop,Rio Claro (SP),1020.0,0.087,0.07,11.0
+51,BDJ60,Cooktop de indução 4 bocas,Brastemp,Cocção,Cooktop,Rio Claro (SP),2540.0,0.092,0.07,11.0
+52,BOB84,Forno elétrico de embutir 84 L,Brastemp,Cocção,Forno,Rio Claro (SP),2000.0,0.093,0.3,36.0
+53,BOA84,Forno a gás de embutir 78 L,Brastemp,Cocção,Forno,Rio Claro (SP),1990.0,0.089,0.3,35.0
+54,BAI91,Coifa de parede 90 cm,Brastemp,Cocção,Coifa,Rio Claro (SP),1710.0,0.094,0.22,15.0
+55,CFO4N,Fogão 4 bocas,Consul,Cocção,Fogão de piso,Rio Claro (SP),1250.0,0.066,0.36,26.0
+56,CFO4V,Fogão 4 bocas mesa de vidro,Consul,Cocção,Fogão de piso,Rio Claro (SP),1630.0,0.073,0.36,30.0
+57,CFS5N,Fogão 5 bocas,Consul,Cocção,Fogão de piso,Rio Claro (SP),1740.0,0.075,0.55,38.0
+58,CFS5V,Fogão 5 bocas mesa de vidro,Consul,Cocção,Fogão de piso,Rio Claro (SP),1940.0,0.079,0.55,42.0
+59,CFS6N,Fogão 6 bocas,Consul,Cocção,Fogão de piso,Rio Claro (SP),2200.0,0.08,0.57,42.0
+60,CD060,Cooktop a gás 4 bocas,Consul,Cocção,Cooktop,Rio Claro (SP),600.0,0.069,0.05,7.0
+61,CD075,Cooktop a gás 5 bocas,Consul,Cocção,Cooktop,Rio Claro (SP),760.0,0.073,0.07,10.0
+62,COB84,Forno elétrico de embutir 84 L,Consul,Cocção,Forno,Rio Claro (SP),1740.0,0.081,0.3,35.0
+63,CA060,Coifa de parede 60 cm,Consul,Cocção,Coifa,Rio Claro (SP),1130.0,0.083,0.14,10.0
+64,CAP90,Coifa de parede 90 cm,Consul,Cocção,Coifa,Rio Claro (SP),1970.0,0.085,0.24,18.0
+65,BMS23,Micro-ondas 23 L,Brastemp,Micro-ondas,Micro-ondas de bancada,Manaus (AM),730.0,0.058,0.062,12.0
+66,BMS46,Micro-ondas 32 L,Brastemp,Micro-ondas,Micro-ondas de bancada,Manaus (AM),840.0,0.064,0.085,15.0
+67,BMG45,Micro-ondas 32 L com grill,Brastemp,Micro-ondas,Micro-ondas de bancada,Manaus (AM),1290.0,0.072,0.087,16.5
+68,BMJ38,Micro-ondas 38 L com grill,Brastemp,Micro-ondas,Micro-ondas de bancada,Manaus (AM),1490.0,0.077,0.1,18.0
+69,BMC29,Micro-ondas 29 L com air fryer,Brastemp,Micro-ondas,Micro-ondas de bancada,Manaus (AM),1840.0,0.081,0.09,18.0
+70,BM146,Micro-ondas de embutir 32 L,Brastemp,Micro-ondas,Micro-ondas de embutir,Manaus (AM),1800.0,0.085,0.11,19.0
+71,CMS23,Micro-ondas 23 L,Consul,Micro-ondas,Micro-ondas de bancada,Manaus (AM),660.0,0.041,0.062,12.0
+72,CMS46,Micro-ondas 32 L,Consul,Micro-ondas,Micro-ondas de bancada,Manaus (AM),800.0,0.048,0.085,15.0
+73,CMA20,Micro-ondas 20 L,Consul,Micro-ondas,Micro-ondas de bancada,Manaus (AM),690.0,0.037,0.055,11.0
+74,CM146,Micro-ondas de embutir 32 L,Consul,Micro-ondas,Micro-ondas de embutir,Manaus (AM),1510.0,0.066,0.11,19.0
+75,BLF08,Lava-louças 8 serviços,Brastemp,Lava-louças,Lava-louças compacta,Manaus (AM),2230.0,0.074,0.17,22.0
+76,BLF10,Lava-louças 10 serviços,Brastemp,Lava-louças,Lava-louças de piso,Manaus (AM),3090.0,0.079,0.29,36.0
+77,BLF45,Lava-louças conectada 11 serviços,Brastemp,Lava-louças,Lava-louças de piso,Manaus (AM),3300.0,0.085,0.3,38.0
+78,BLF61,Lava-louças 15 serviços,Brastemp,Lava-louças,Lava-louças de piso,Manaus (AM),4120.0,0.091,0.43,48.0
+79,BLF62,Lava-louças 15 serviços linha premium,Brastemp,Lava-louças,Lava-louças de piso,Manaus (AM),5650.0,0.096,0.43,51.0
+80,CBK09,Split inverter 9.000 BTU,Consul,Air treatment,Ar-condicionado split,Manaus (AM),2400.0,0.046,0.24,36.0
+81,CBK12,Split inverter 12.000 BTU,Consul,Air treatment,Ar-condicionado split,Manaus (AM),2650.0,0.051,0.25,38.0
+82,CBK18,Split inverter 18.000 BTU,Consul,Air treatment,Ar-condicionado split,Manaus (AM),4300.0,0.059,0.36,50.0
+83,CBK22,Split inverter 22.000 BTU,Consul,Air treatment,Ar-condicionado split,Manaus (AM),4990.0,0.064,0.42,58.0
+84,CBR12,Split inverter 12.000 BTU quente e frio,Consul,Air treatment,Ar-condicionado split,Manaus (AM),3300.0,0.057,0.26,39.0
+85,CCK07,Janela inverter 7.000 BTU,Consul,Air treatment,Ar-condicionado de janela,Manaus (AM),2250.0,0.053,0.14,26.0
+86,CCN10,Janela 10.000 BTU,Consul,Air treatment,Ar-condicionado de janela,Manaus (AM),2300.0,0.047,0.18,33.0
+87,W11199342,Refil de filtro para purificador,Consul,Peças de reposição,Filtros e refis,Centro de peças (SP),67.9,0.4,0.003,0.3
+88,W11135728,Mangueira de entrada de água 1 m,Consul,Peças de reposição,Lavadora,Centro de peças (SP),33.9,0.37,0.004,0.3
+89,W10882241,Agitador da lavadora,Consul,Peças de reposição,Lavadora,Centro de peças (SP),76.9,0.36,0.012,0.9
+90,W11553928,Filtro de fiapos com tampa,Consul,Peças de reposição,Lavadora,Centro de peças (SP),28.9,0.38,0.002,0.1
+91,W10476183,Prateleira de garrafas da porta,Consul,Peças de reposição,Geladeira,Centro de peças (SP),39.9,0.36,0.008,0.5
+92,W10563076,Borracha de vedação da porta,Consul,Peças de reposição,Geladeira,Centro de peças (SP),115.9,0.38,0.007,0.8
+93,W10257566,Termofusível bivolt,Consul,Peças de reposição,Geladeira,Centro de peças (SP),26.9,0.39,0.001,0.1
+94,W10866789,Kit de gás para fogão de piso,Consul,Peças de reposição,Fogão,Centro de peças (SP),69.9,0.35,0.004,0.6
+95,W11245249,Válvula dupla de entrada de água,Brastemp,Peças de reposição,Lavadora,Centro de peças (SP),87.9,0.39,0.002,0.3
+96,W11796525,Placa de potência da lavadora,Brastemp,Peças de reposição,Lavadora,Centro de peças (SP),130.9,0.4,0.003,0.4
+97,W10347201,Tampa da gaveta de legumes,Brastemp,Peças de reposição,Geladeira,Centro de peças (SP),98.7,0.37,0.01,1.1
+98,W11393065,Filtro de água da geladeira,Brastemp,Peças de reposição,Filtros e refis,Centro de peças (SP),223.9,0.41,0.003,0.4
+99,W11132264,Trempe para fogão e cooktop,Brastemp,Peças de reposição,Fogão,Centro de peças (SP),71.9,0.36,0.006,1.2
+100,W10741593,Resistência de degelo,Brastemp,Peças de reposição,Geladeira,Centro de peças (SP),78.9,0.38,0.003,0.3

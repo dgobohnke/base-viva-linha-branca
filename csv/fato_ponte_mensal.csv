@@ -1,0 +1,2332 @@
+data_mes,ano_mes,categoria,ordem,efeito,valor,mes_fechado
+2024-01-01,2024-01,Refrigeração,1,DCM orçada,100518048.62,1
+2024-01-01,2024-01,Refrigeração,2,Volume,-3009057.44,1
+2024-01-01,2024-01,Refrigeração,3,Mix de produtos,-1045786.14,1
+2024-01-01,2024-01,Refrigeração,4,Preço e canal,-1270227.42,1
+2024-01-01,2024-01,Refrigeração,5,Câmbio,5840.94,1
+2024-01-01,2024-01,Refrigeração,6,Commodities,-563.16,1
+2024-01-01,2024-01,Refrigeração,7,Inflação de insumos,1327.35,1
+2024-01-01,2024-01,Refrigeração,8,"Manufatura, frete e garantia",94560.26,1
+2024-01-01,2024-01,Refrigeração,9,DCM realizada,95294143.0,1
+2024-01-01,2024-01,Lavanderia,1,DCM orçada,23000420.46,1
+2024-01-01,2024-01,Lavanderia,2,Volume,-944207.86,1
+2024-01-01,2024-01,Lavanderia,3,Mix de produtos,-6224.32,1
+2024-01-01,2024-01,Lavanderia,4,Preço e canal,-495588.44,1
+2024-01-01,2024-01,Lavanderia,5,Câmbio,3117.71,1
+2024-01-01,2024-01,Lavanderia,6,Commodities,-630.97,1
+2024-01-01,2024-01,Lavanderia,7,Inflação de insumos,-1068.38,1
+2024-01-01,2024-01,Lavanderia,8,"Manufatura, frete e garantia",-3337.2,1
+2024-01-01,2024-01,Lavanderia,9,DCM realizada,21552481.0,1
+2024-01-01,2024-01,Cocção,1,DCM orçada,7004724.05,1
+2024-01-01,2024-01,Cocção,2,Volume,-271036.22,1
+2024-01-01,2024-01,Cocção,3,Mix de produtos,132544.89,1
+2024-01-01,2024-01,Cocção,4,Preço e canal,-77032.03,1
+2024-01-01,2024-01,Cocção,5,Câmbio,1280.56,1
+2024-01-01,2024-01,Cocção,6,Commodities,-781.51,1
+2024-01-01,2024-01,Cocção,7,Inflação de insumos,563.99,1
+2024-01-01,2024-01,Cocção,8,"Manufatura, frete e garantia",-42896.71,1
+2024-01-01,2024-01,Cocção,9,DCM realizada,6747367.0,1
+2024-01-01,2024-01,Micro-ondas,1,DCM orçada,1794923.63,1
+2024-01-01,2024-01,Micro-ondas,2,Volume,-76127.55,1
+2024-01-01,2024-01,Micro-ondas,3,Mix de produtos,-6395.59,1
+2024-01-01,2024-01,Micro-ondas,4,Preço e canal,-65431.79,1
+2024-01-01,2024-01,Micro-ondas,5,Câmbio,836.2,1
+2024-01-01,2024-01,Micro-ondas,6,Commodities,-144.4,1
+2024-01-01,2024-01,Micro-ondas,7,Inflação de insumos,5045.45,1
+2024-01-01,2024-01,Micro-ondas,8,"Manufatura, frete e garantia",-4320.94,1
+2024-01-01,2024-01,Micro-ondas,9,DCM realizada,1648385.0,1
+2024-01-01,2024-01,Lava-louças,1,DCM orçada,2036324.01,1
+2024-01-01,2024-01,Lava-louças,2,Volume,-88881.69,1
+2024-01-01,2024-01,Lava-louças,3,Mix de produtos,-15430.7,1
+2024-01-01,2024-01,Lava-louças,4,Preço e canal,-77975.95,1
+2024-01-01,2024-01,Lava-louças,5,Câmbio,568.08,1
+2024-01-01,2024-01,Lava-louças,6,Commodities,-78.97,1
+2024-01-01,2024-01,Lava-louças,7,Inflação de insumos,1833.43,1
+2024-01-01,2024-01,Lava-louças,8,"Manufatura, frete e garantia",-6236.21,1
+2024-01-01,2024-01,Lava-louças,9,DCM realizada,1850122.0,1
+2024-01-01,2024-01,Air treatment,1,DCM orçada,2464354.6,1
+2024-01-01,2024-01,Air treatment,2,Volume,83020.75,1
+2024-01-01,2024-01,Air treatment,3,Mix de produtos,-37211.17,1
+2024-01-01,2024-01,Air treatment,4,Preço e canal,336260.69,1
+2024-01-01,2024-01,Air treatment,5,Câmbio,1415.07,1
+2024-01-01,2024-01,Air treatment,6,Commodities,-322.78,1
+2024-01-01,2024-01,Air treatment,7,Inflação de insumos,2044.74,1
+2024-01-01,2024-01,Air treatment,8,"Manufatura, frete e garantia",-29263.89,1
+2024-01-01,2024-01,Air treatment,9,DCM realizada,2820298.0,1
+2024-01-01,2024-01,Peças de reposição,1,DCM orçada,2758420.97,1
+2024-01-01,2024-01,Peças de reposição,2,Volume,-173944.78,1
+2024-01-01,2024-01,Peças de reposição,3,Mix de produtos,42273.24,1
+2024-01-01,2024-01,Peças de reposição,4,Preço e canal,-52308.24,1
+2024-01-01,2024-01,Peças de reposição,5,Câmbio,108.66,1
+2024-01-01,2024-01,Peças de reposição,6,Commodities,-3.96,1
+2024-01-01,2024-01,Peças de reposição,7,Inflação de insumos,20.48,1
+2024-01-01,2024-01,Peças de reposição,8,"Manufatura, frete e garantia",-7258.38,1
+2024-01-01,2024-01,Peças de reposição,9,DCM realizada,2567308.0,1
+2024-02-01,2024-02,Refrigeração,1,DCM orçada,92465471.86,1
+2024-02-01,2024-02,Refrigeração,2,Volume,-6409721.96,1
+2024-02-01,2024-02,Refrigeração,3,Mix de produtos,1706136.03,1
+2024-02-01,2024-02,Refrigeração,4,Preço e canal,-1970473.86,1
+2024-02-01,2024-02,Refrigeração,5,Câmbio,996130.47,1
+2024-02-01,2024-02,Refrigeração,6,Commodities,75814.78,1
+2024-02-01,2024-02,Refrigeração,7,Inflação de insumos,108577.82,1
+2024-02-01,2024-02,Refrigeração,8,"Manufatura, frete e garantia",255856.86,1
+2024-02-01,2024-02,Refrigeração,9,DCM realizada,87227792.0,1
+2024-02-01,2024-02,Lavanderia,1,DCM orçada,21271219.79,1
+2024-02-01,2024-02,Lavanderia,2,Volume,-1105110.24,1
+2024-02-01,2024-02,Lavanderia,3,Mix de produtos,-82954.93,1
+2024-02-01,2024-02,Lavanderia,4,Preço e canal,-816600.51,1
+2024-02-01,2024-02,Lavanderia,5,Câmbio,540777.39,1
+2024-02-01,2024-02,Lavanderia,6,Commodities,-14484.89,1
+2024-02-01,2024-02,Lavanderia,7,Inflação de insumos,57433.09,1
+2024-02-01,2024-02,Lavanderia,8,"Manufatura, frete e garantia",97916.31,1
+2024-02-01,2024-02,Lavanderia,9,DCM realizada,19948196.0,1
+2024-02-01,2024-02,Cocção,1,DCM orçada,6759189.1,1
+2024-02-01,2024-02,Cocção,2,Volume,-227011.17,1
+2024-02-01,2024-02,Cocção,3,Mix de produtos,-168859.62,1
+2024-02-01,2024-02,Cocção,4,Preço e canal,-285132.38,1
+2024-02-01,2024-02,Cocção,5,Câmbio,232684.37,1
+2024-02-01,2024-02,Cocção,6,Commodities,-107656.7,1
+2024-02-01,2024-02,Cocção,7,Inflação de insumos,5305.46,1
+2024-02-01,2024-02,Cocção,8,"Manufatura, frete e garantia",46788.95,1
+2024-02-01,2024-02,Cocção,9,DCM realizada,6255308.0,1
+2024-02-01,2024-02,Micro-ondas,1,DCM orçada,1735421.79,1
+2024-02-01,2024-02,Micro-ondas,2,Volume,-118500.05,1
+2024-02-01,2024-02,Micro-ondas,3,Mix de produtos,30343.5,1
+2024-02-01,2024-02,Micro-ondas,4,Preço e canal,-200822.41,1
+2024-02-01,2024-02,Micro-ondas,5,Câmbio,151982.93,1
+2024-02-01,2024-02,Micro-ondas,6,Commodities,-12322.0,1
+2024-02-01,2024-02,Micro-ondas,7,Inflação de insumos,18066.92,1
+2024-02-01,2024-02,Micro-ondas,8,"Manufatura, frete e garantia",10376.29,1
+2024-02-01,2024-02,Micro-ondas,9,DCM realizada,1614547.0,1
+2024-02-01,2024-02,Lava-louças,1,DCM orçada,1968830.45,1
+2024-02-01,2024-02,Lava-louças,2,Volume,22809.37,1
+2024-02-01,2024-02,Lava-louças,3,Mix de produtos,-108738.78,1
+2024-02-01,2024-02,Lava-louças,4,Preço e canal,-137059.82,1
+2024-02-01,2024-02,Lava-louças,5,Câmbio,108181.34,1
+2024-02-01,2024-02,Lava-louças,6,Commodities,1294.19,1
+2024-02-01,2024-02,Lava-louças,7,Inflação de insumos,12460.17,1
+2024-02-01,2024-02,Lava-louças,8,"Manufatura, frete e garantia",3682.08,1
+2024-02-01,2024-02,Lava-louças,9,DCM realizada,1871459.0,1
+2024-02-01,2024-02,Air treatment,1,DCM orçada,1839232.97,1
+2024-02-01,2024-02,Air treatment,2,Volume,328978.67,1
+2024-02-01,2024-02,Air treatment,3,Mix de produtos,-63877.86,1
+2024-02-01,2024-02,Air treatment,4,Preço e canal,-56003.47,1
+2024-02-01,2024-02,Air treatment,5,Câmbio,225085.51,1
+2024-02-01,2024-02,Air treatment,6,Commodities,-32338.86,1
+2024-02-01,2024-02,Air treatment,7,Inflação de insumos,16574.98,1
+2024-02-01,2024-02,Air treatment,8,"Manufatura, frete e garantia",37848.05,1
+2024-02-01,2024-02,Air treatment,9,DCM realizada,2295500.0,1
+2024-02-01,2024-02,Peças de reposição,1,DCM orçada,2492498.67,1
+2024-02-01,2024-02,Peças de reposição,2,Volume,-274083.11,1
+2024-02-01,2024-02,Peças de reposição,3,Mix de produtos,-32490.41,1
+2024-02-01,2024-02,Peças de reposição,4,Preço e canal,-25790.12,1
+2024-02-01,2024-02,Peças de reposição,5,Câmbio,17437.55,1
+2024-02-01,2024-02,Peças de reposição,6,Commodities,2189.63,1
+2024-02-01,2024-02,Peças de reposição,7,Inflação de insumos,1719.87,1
+2024-02-01,2024-02,Peças de reposição,8,"Manufatura, frete e garantia",-2327.09,1
+2024-02-01,2024-02,Peças de reposição,9,DCM realizada,2179155.0,1
+2024-03-01,2024-03,Refrigeração,1,DCM orçada,95246186.29,1
+2024-03-01,2024-03,Refrigeração,2,Volume,-6801024.43,1
+2024-03-01,2024-03,Refrigeração,3,Mix de produtos,465733.23,1
+2024-03-01,2024-03,Refrigeração,4,Preço e canal,-3848748.42,1
+2024-03-01,2024-03,Refrigeração,5,Câmbio,2358006.97,1
+2024-03-01,2024-03,Refrigeração,6,Commodities,269792.64,1
+2024-03-01,2024-03,Refrigeração,7,Inflação de insumos,-84346.12,1
+2024-03-01,2024-03,Refrigeração,8,"Manufatura, frete e garantia",110551.84,1
+2024-03-01,2024-03,Refrigeração,9,DCM realizada,87716152.0,1
+2024-03-01,2024-03,Lavanderia,1,DCM orçada,22918896.68,1
+2024-03-01,2024-03,Lavanderia,2,Volume,-1023958.24,1
+2024-03-01,2024-03,Lavanderia,3,Mix de produtos,-89625.35,1
+2024-03-01,2024-03,Lavanderia,4,Preço e canal,-2015365.92,1
+2024-03-01,2024-03,Lavanderia,5,Câmbio,1364615.49,1
+2024-03-01,2024-03,Lavanderia,6,Commodities,29902.32,1
+2024-03-01,2024-03,Lavanderia,7,Inflação de insumos,-48860.57,1
+2024-03-01,2024-03,Lavanderia,8,"Manufatura, frete e garantia",130004.6,1
+2024-03-01,2024-03,Lavanderia,9,DCM realizada,21265609.0,1
+2024-03-01,2024-03,Cocção,1,DCM orçada,7560848.13,1
+2024-03-01,2024-03,Cocção,2,Volume,-411130.73,1
+2024-03-01,2024-03,Cocção,3,Mix de produtos,-182791.18,1
+2024-03-01,2024-03,Cocção,4,Preço e canal,-568134.72,1
+2024-03-01,2024-03,Cocção,5,Câmbio,579453.04,1
+2024-03-01,2024-03,Cocção,6,Commodities,-236404.22,1
+2024-03-01,2024-03,Cocção,7,Inflação de insumos,-56605.76,1
+2024-03-01,2024-03,Cocção,8,"Manufatura, frete e garantia",-9688.56,1
+2024-03-01,2024-03,Cocção,9,DCM realizada,6675546.0,1
+2024-03-01,2024-03,Micro-ondas,1,DCM orçada,2014728.41,1
+2024-03-01,2024-03,Micro-ondas,2,Volume,-97241.53,1
+2024-03-01,2024-03,Micro-ondas,3,Mix de produtos,-20397.09,1
+2024-03-01,2024-03,Micro-ondas,4,Preço e canal,-401053.97,1
+2024-03-01,2024-03,Micro-ondas,5,Câmbio,414300.29,1
+2024-03-01,2024-03,Micro-ondas,6,Commodities,-17518.71,1
+2024-03-01,2024-03,Micro-ondas,7,Inflação de insumos,-7204.98,1
+2024-03-01,2024-03,Micro-ondas,8,"Manufatura, frete e garantia",40947.59,1
+2024-03-01,2024-03,Micro-ondas,9,DCM realizada,1926560.0,1
+2024-03-01,2024-03,Lava-louças,1,DCM orçada,2344811.38,1
+2024-03-01,2024-03,Lava-louças,2,Volume,-80955.12,1
+2024-03-01,2024-03,Lava-louças,3,Mix de produtos,83750.27,1
+2024-03-01,2024-03,Lava-louças,4,Preço e canal,-416158.06,1
+2024-03-01,2024-03,Lava-louças,5,Câmbio,306457.06,1
+2024-03-01,2024-03,Lava-louças,6,Commodities,16327.68,1
+2024-03-01,2024-03,Lava-louças,7,Inflação de insumos,-8591.88,1
+2024-03-01,2024-03,Lava-louças,8,"Manufatura, frete e garantia",42161.67,1
+2024-03-01,2024-03,Lava-louças,9,DCM realizada,2287803.0,1
+2024-03-01,2024-03,Air treatment,1,DCM orçada,1482091.82,1
+2024-03-01,2024-03,Air treatment,2,Volume,120641.28,1
+2024-03-01,2024-03,Air treatment,3,Mix de produtos,-3818.21,1
+2024-03-01,2024-03,Air treatment,4,Preço e canal,-208044.53,1
+2024-03-01,2024-03,Air treatment,5,Câmbio,384095.67,1
+2024-03-01,2024-03,Air treatment,6,Commodities,-32593.04,1
+2024-03-01,2024-03,Air treatment,7,Inflação de insumos,-4255.72,1
+2024-03-01,2024-03,Air treatment,8,"Manufatura, frete e garantia",32608.72,1
+2024-03-01,2024-03,Air treatment,9,DCM realizada,1770726.0,1
+2024-03-01,2024-03,Peças de reposição,1,DCM orçada,2659174.09,1
+2024-03-01,2024-03,Peças de reposição,2,Volume,-186913.99,1
+2024-03-01,2024-03,Peças de reposição,3,Mix de produtos,73247.7,1
+2024-03-01,2024-03,Peças de reposição,4,Preço e canal,-103395.93,1
+2024-03-01,2024-03,Peças de reposição,5,Câmbio,47335.96,1
+2024-03-01,2024-03,Peças de reposição,6,Commodities,7937.59,1
+2024-03-01,2024-03,Peças de reposição,7,Inflação de insumos,-1176.23,1
+2024-03-01,2024-03,Peças de reposição,8,"Manufatura, frete e garantia",-1016.18,1
+2024-03-01,2024-03,Peças de reposição,9,DCM realizada,2495193.0,1
+2024-04-01,2024-04,Refrigeração,1,DCM orçada,93289651.18,1
+2024-04-01,2024-04,Refrigeração,2,Volume,7194898.92,1
+2024-04-01,2024-04,Refrigeração,3,Mix de produtos,-1564804.27,1
+2024-04-01,2024-04,Refrigeração,4,Preço e canal,-3948469.01,1
+2024-04-01,2024-04,Refrigeração,5,Câmbio,1397156.27,1
+2024-04-01,2024-04,Refrigeração,6,Commodities,888477.66,1
+2024-04-01,2024-04,Refrigeração,7,Inflação de insumos,-247092.28,1
+2024-04-01,2024-04,Refrigeração,8,"Manufatura, frete e garantia",143460.54,1
+2024-04-01,2024-04,Refrigeração,9,DCM realizada,97153279.0,1
+2024-04-01,2024-04,Lavanderia,1,DCM orçada,23037554.98,1
+2024-04-01,2024-04,Lavanderia,2,Volume,1871712.48,1
+2024-04-01,2024-04,Lavanderia,3,Mix de produtos,-272487.02,1
+2024-04-01,2024-04,Lavanderia,4,Preço e canal,-1600395.91,1
+2024-04-01,2024-04,Lavanderia,5,Câmbio,839476.78,1
+2024-04-01,2024-04,Lavanderia,6,Commodities,425249.07,1
+2024-04-01,2024-04,Lavanderia,7,Inflação de insumos,-148559.29,1
+2024-04-01,2024-04,Lavanderia,8,"Manufatura, frete e garantia",-29200.1,1
+2024-04-01,2024-04,Lavanderia,9,DCM realizada,24123351.0,1
+2024-04-01,2024-04,Cocção,1,DCM orçada,7547109.93,1
+2024-04-01,2024-04,Cocção,2,Volume,617606.72,1
+2024-04-01,2024-04,Cocção,3,Mix de produtos,-41061.96,1
+2024-04-01,2024-04,Cocção,4,Preço e canal,-466374.93,1
+2024-04-01,2024-04,Cocção,5,Câmbio,375475.68,1
+2024-04-01,2024-04,Cocção,6,Commodities,-67065.15,1
+2024-04-01,2024-04,Cocção,7,Inflação de insumos,-130401.28,1
+2024-04-01,2024-04,Cocção,8,"Manufatura, frete e garantia",-90131.01,1
+2024-04-01,2024-04,Cocção,9,DCM realizada,7745158.0,1
+2024-04-01,2024-04,Micro-ondas,1,DCM orçada,2169402.45,1
+2024-04-01,2024-04,Micro-ondas,2,Volume,265680.91,1
+2024-04-01,2024-04,Micro-ondas,3,Mix de produtos,-33165.62,1
+2024-04-01,2024-04,Micro-ondas,4,Preço e canal,-493255.13,1
+2024-04-01,2024-04,Micro-ondas,5,Câmbio,308039.9,1
+2024-04-01,2024-04,Micro-ondas,6,Commodities,53475.1,1
+2024-04-01,2024-04,Micro-ondas,7,Inflação de insumos,-37690.19,1
+2024-04-01,2024-04,Micro-ondas,8,"Manufatura, frete e garantia",-4234.41,1
+2024-04-01,2024-04,Micro-ondas,9,DCM realizada,2228253.0,1
+2024-04-01,2024-04,Lava-louças,1,DCM orçada,2637112.27,1
+2024-04-01,2024-04,Lava-louças,2,Volume,135221.76,1
+2024-04-01,2024-04,Lava-louças,3,Mix de produtos,-66362.14,1
+2024-04-01,2024-04,Lava-louças,4,Preço e canal,-393298.1,1
+2024-04-01,2024-04,Lava-louças,5,Câmbio,208175.39,1
+2024-04-01,2024-04,Lava-louças,6,Commodities,99467.36,1
+2024-04-01,2024-04,Lava-louças,7,Inflação de insumos,-31513.48,1
+2024-04-01,2024-04,Lava-louças,8,"Manufatura, frete e garantia",9218.95,1
+2024-04-01,2024-04,Lava-louças,9,DCM realizada,2598022.0,1
+2024-04-01,2024-04,Air treatment,1,DCM orçada,969870.61,1
+2024-04-01,2024-04,Air treatment,2,Volume,-184.12,1
+2024-04-01,2024-04,Air treatment,3,Mix de produtos,-30302.8,1
+2024-04-01,2024-04,Air treatment,4,Preço e canal,-143113.98,1
+2024-04-01,2024-04,Air treatment,5,Câmbio,131911.51,1
+2024-04-01,2024-04,Air treatment,6,Commodities,13028.42,1
+2024-04-01,2024-04,Air treatment,7,Inflação de insumos,-11340.92,1
+2024-04-01,2024-04,Air treatment,8,"Manufatura, frete e garantia",-13395.72,1
+2024-04-01,2024-04,Air treatment,9,DCM realizada,916473.0,1
+2024-04-01,2024-04,Peças de reposição,1,DCM orçada,2679529.5,1
+2024-04-01,2024-04,Peças de reposição,2,Volume,360766.83,1
+2024-04-01,2024-04,Peças de reposição,3,Mix de produtos,-119545.92,1
+2024-04-01,2024-04,Peças de reposição,4,Preço e canal,-126607.29,1
+2024-04-01,2024-04,Peças de reposição,5,Câmbio,28434.03,1
+2024-04-01,2024-04,Peças de reposição,6,Commodities,19240.65,1
+2024-04-01,2024-04,Peças de reposição,7,Inflação de insumos,-4389.06,1
+2024-04-01,2024-04,Peças de reposição,8,"Manufatura, frete e garantia",-6336.74,1
+2024-04-01,2024-04,Peças de reposição,9,DCM realizada,2831092.0,1
+2024-05-01,2024-05,Refrigeração,1,DCM orçada,91266951.47,1
+2024-05-01,2024-05,Refrigeração,2,Volume,8557240.26,1
+2024-05-01,2024-05,Refrigeração,3,Mix de produtos,-364949.33,1
+2024-05-01,2024-05,Refrigeração,4,Preço e canal,-3465605.01,1
+2024-05-01,2024-05,Refrigeração,5,Câmbio,675547.84,1
+2024-05-01,2024-05,Refrigeração,6,Commodities,1477565.59,1
+2024-05-01,2024-05,Refrigeração,7,Inflação de insumos,-442522.83,1
+2024-05-01,2024-05,Refrigeração,8,"Manufatura, frete e garantia",-205351.99,1
+2024-05-01,2024-05,Refrigeração,9,DCM realizada,97498876.0,1
+2024-05-01,2024-05,Lavanderia,1,DCM orçada,23861845.03,1
+2024-05-01,2024-05,Lavanderia,2,Volume,2056049.72,1
+2024-05-01,2024-05,Lavanderia,3,Mix de produtos,207517.78,1
+2024-05-01,2024-05,Lavanderia,4,Preço e canal,-2082215.47,1
+2024-05-01,2024-05,Lavanderia,5,Câmbio,417797.8,1
+2024-05-01,2024-05,Lavanderia,6,Commodities,1053104.87,1
+2024-05-01,2024-05,Lavanderia,7,Inflação de insumos,-257229.04,1
+2024-05-01,2024-05,Lavanderia,8,"Manufatura, frete e garantia",-157187.69,1
+2024-05-01,2024-05,Lavanderia,9,DCM realizada,25099683.0,1
+2024-05-01,2024-05,Cocção,1,DCM orçada,8024296.27,1
+2024-05-01,2024-05,Cocção,2,Volume,720557.76,1
+2024-05-01,2024-05,Cocção,3,Mix de produtos,-69520.33,1
+2024-05-01,2024-05,Cocção,4,Preço e canal,-841243.76,1
+2024-05-01,2024-05,Cocção,5,Câmbio,184082.36,1
+2024-05-01,2024-05,Cocção,6,Commodities,825173.77,1
+2024-05-01,2024-05,Cocção,7,Inflação de insumos,-200271.1,1
+2024-05-01,2024-05,Cocção,8,"Manufatura, frete e garantia",-71927.97,1
+2024-05-01,2024-05,Cocção,9,DCM realizada,8571147.0,1
+2024-05-01,2024-05,Micro-ondas,1,DCM orçada,2384317.17,1
+2024-05-01,2024-05,Micro-ondas,2,Volume,203989.8,1
+2024-05-01,2024-05,Micro-ondas,3,Mix de produtos,-163773.5,1
+2024-05-01,2024-05,Micro-ondas,4,Preço e canal,-384122.95,1
+2024-05-01,2024-05,Micro-ondas,5,Câmbio,126999.84,1
+2024-05-01,2024-05,Micro-ondas,6,Commodities,160587.05,1
+2024-05-01,2024-05,Micro-ondas,7,Inflação de insumos,-46636.07,1
+2024-05-01,2024-05,Micro-ondas,8,"Manufatura, frete e garantia",4234.66,1
+2024-05-01,2024-05,Micro-ondas,9,DCM realizada,2285596.0,1
+2024-05-01,2024-05,Lava-louças,1,DCM orçada,2819095.84,1
+2024-05-01,2024-05,Lava-louças,2,Volume,253912.05,1
+2024-05-01,2024-05,Lava-louças,3,Mix de produtos,11944.73,1
+2024-05-01,2024-05,Lava-louças,4,Preço e canal,-327869.51,1
+2024-05-01,2024-05,Lava-louças,5,Câmbio,93321.33,1
+2024-05-01,2024-05,Lava-louças,6,Commodities,194116.47,1
+2024-05-01,2024-05,Lava-louças,7,Inflação de insumos,-46055.47,1
+2024-05-01,2024-05,Lava-louças,8,"Manufatura, frete e garantia",-20125.44,1
+2024-05-01,2024-05,Lava-louças,9,DCM realizada,2978340.0,1
+2024-05-01,2024-05,Air treatment,1,DCM orçada,798075.01,1
+2024-05-01,2024-05,Air treatment,2,Volume,33653.18,1
+2024-05-01,2024-05,Air treatment,3,Mix de produtos,2933.48,1
+2024-05-01,2024-05,Air treatment,4,Preço e canal,-88730.67,1
+2024-05-01,2024-05,Air treatment,5,Câmbio,57668.73,1
+2024-05-01,2024-05,Air treatment,6,Commodities,3017.12,1
+2024-05-01,2024-05,Air treatment,7,Inflação de insumos,-20031.23,1
+2024-05-01,2024-05,Air treatment,8,"Manufatura, frete e garantia",-2562.61,1
+2024-05-01,2024-05,Air treatment,9,DCM realizada,784023.0,1
+2024-05-01,2024-05,Peças de reposição,1,DCM orçada,2624158.3,1
+2024-05-01,2024-05,Peças de reposição,2,Volume,253143.36,1
+2024-05-01,2024-05,Peças de reposição,3,Mix de produtos,-28369.87,1
+2024-05-01,2024-05,Peças de reposição,4,Preço e canal,-74174.06,1
+2024-05-01,2024-05,Peças de reposição,5,Câmbio,13545.06,1
+2024-05-01,2024-05,Peças de reposição,6,Commodities,18094.29,1
+2024-05-01,2024-05,Peças de reposição,7,Inflação de insumos,-8226.44,1
+2024-05-01,2024-05,Peças de reposição,8,"Manufatura, frete e garantia",-435.64,1
+2024-05-01,2024-05,Peças de reposição,9,DCM realizada,2797735.0,1
+2024-06-01,2024-06,Refrigeração,1,DCM orçada,91247004.93,1
+2024-06-01,2024-06,Refrigeração,2,Volume,3176074.97,1
+2024-06-01,2024-06,Refrigeração,3,Mix de produtos,1266969.87,1
+2024-06-01,2024-06,Refrigeração,4,Preço e canal,77617.64,1
+2024-06-01,2024-06,Refrigeração,5,Câmbio,-1184737.7,1
+2024-06-01,2024-06,Refrigeração,6,Commodities,-605271.13,1
+2024-06-01,2024-06,Refrigeração,7,Inflação de insumos,-682463.22,1
+2024-06-01,2024-06,Refrigeração,8,"Manufatura, frete e garantia",-673446.36,1
+2024-06-01,2024-06,Refrigeração,9,DCM realizada,92621749.0,1
+2024-06-01,2024-06,Lavanderia,1,DCM orçada,25007714.84,1
+2024-06-01,2024-06,Lavanderia,2,Volume,1292379.05,1
+2024-06-01,2024-06,Lavanderia,3,Mix de produtos,193558.55,1
+2024-06-01,2024-06,Lavanderia,4,Preço e canal,186910.28,1
+2024-06-01,2024-06,Lavanderia,5,Câmbio,-780072.13,1
+2024-06-01,2024-06,Lavanderia,6,Commodities,-136779.19,1
+2024-06-01,2024-06,Lavanderia,7,Inflação de insumos,-471738.86,1
+2024-06-01,2024-06,Lavanderia,8,"Manufatura, frete e garantia",-331142.53,1
+2024-06-01,2024-06,Lavanderia,9,DCM realizada,24960830.0,1
+2024-06-01,2024-06,Cocção,1,DCM orçada,7902431.52,1
+2024-06-01,2024-06,Cocção,2,Volume,161826.67,1
+2024-06-01,2024-06,Cocção,3,Mix de produtos,9115.79,1
+2024-06-01,2024-06,Cocção,4,Preço e canal,-463124.58,1
+2024-06-01,2024-06,Cocção,5,Câmbio,-310787.34,1
+2024-06-01,2024-06,Cocção,6,Commodities,787934.75,1
+2024-06-01,2024-06,Cocção,7,Inflação de insumos,-290209.55,1
+2024-06-01,2024-06,Cocção,8,"Manufatura, frete e garantia",-149002.27,1
+2024-06-01,2024-06,Cocção,9,DCM realizada,7648185.0,1
+2024-06-01,2024-06,Micro-ondas,1,DCM orçada,1951786.21,1
+2024-06-01,2024-06,Micro-ondas,2,Volume,134958.82,1
+2024-06-01,2024-06,Micro-ondas,3,Mix de produtos,-56957.02,1
+2024-06-01,2024-06,Micro-ondas,4,Preço e canal,48425.63,1
+2024-06-01,2024-06,Micro-ondas,5,Câmbio,-200529.21,1
+2024-06-01,2024-06,Micro-ondas,6,Commodities,-9209.1,1
+2024-06-01,2024-06,Micro-ondas,7,Inflação de insumos,-70058.38,1
+2024-06-01,2024-06,Micro-ondas,8,"Manufatura, frete e garantia",-62890.97,1
+2024-06-01,2024-06,Micro-ondas,9,DCM realizada,1735526.0,1
+2024-06-01,2024-06,Lava-louças,1,DCM orçada,2158757.25,1
+2024-06-01,2024-06,Lava-louças,2,Volume,-1544.95,1
+2024-06-01,2024-06,Lava-louças,3,Mix de produtos,-29743.39,1
+2024-06-01,2024-06,Lava-louças,4,Preço e canal,22332.98,1
+2024-06-01,2024-06,Lava-louças,5,Câmbio,-125906.11,1
+2024-06-01,2024-06,Lava-louças,6,Commodities,-7180.62,1
+2024-06-01,2024-06,Lava-louças,7,Inflação de insumos,-39826.1,1
+2024-06-01,2024-06,Lava-louças,8,"Manufatura, frete e garantia",-44041.06,1
+2024-06-01,2024-06,Lava-louças,9,DCM realizada,1932848.0,1
+2024-06-01,2024-06,Air treatment,1,DCM orçada,785955.5,1
+2024-06-01,2024-06,Air treatment,2,Volume,159826.5,1
+2024-06-01,2024-06,Air treatment,3,Mix de produtos,-4547.96,1
+2024-06-01,2024-06,Air treatment,4,Preço e canal,144446.65,1
+2024-06-01,2024-06,Air treatment,5,Câmbio,-124053.48,1
+2024-06-01,2024-06,Air treatment,6,Commodities,-271300.9,1
+2024-06-01,2024-06,Air treatment,7,Inflação de insumos,-67298.16,1
+2024-06-01,2024-06,Air treatment,8,"Manufatura, frete e garantia",-36913.14,1
+2024-06-01,2024-06,Air treatment,9,DCM realizada,586115.0,1
+2024-06-01,2024-06,Peças de reposição,1,DCM orçada,2540163.67,1
+2024-06-01,2024-06,Peças de reposição,2,Volume,39092.39,1
+2024-06-01,2024-06,Peças de reposição,3,Mix de produtos,-12867.91,1
+2024-06-01,2024-06,Peças de reposição,4,Preço e canal,18331.99,1
+2024-06-01,2024-06,Peças de reposição,5,Câmbio,-22693.28,1
+2024-06-01,2024-06,Peças de reposição,6,Commodities,-32051.13,1
+2024-06-01,2024-06,Peças de reposição,7,Inflação de insumos,-9495.29,1
+2024-06-01,2024-06,Peças de reposição,8,"Manufatura, frete e garantia",-12673.44,1
+2024-06-01,2024-06,Peças de reposição,9,DCM realizada,2507807.0,1
+2024-07-01,2024-07,Refrigeração,1,DCM orçada,102385278.87,1
+2024-07-01,2024-07,Refrigeração,2,Volume,3683753.15,1
+2024-07-01,2024-07,Refrigeração,3,Mix de produtos,-1168860.87,1
+2024-07-01,2024-07,Refrigeração,4,Preço e canal,4830370.61,1
+2024-07-01,2024-07,Refrigeração,5,Câmbio,-3381101.29,1
+2024-07-01,2024-07,Refrigeração,6,Commodities,-3456519.21,1
+2024-07-01,2024-07,Refrigeração,7,Inflação de insumos,-500849.64,1
+2024-07-01,2024-07,Refrigeração,8,"Manufatura, frete e garantia",-674656.62,1
+2024-07-01,2024-07,Refrigeração,9,DCM realizada,101717415.0,1
+2024-07-01,2024-07,Lavanderia,1,DCM orçada,27242489.12,1
+2024-07-01,2024-07,Lavanderia,2,Volume,861489.31,1
+2024-07-01,2024-07,Lavanderia,3,Mix de produtos,255229.14,1
+2024-07-01,2024-07,Lavanderia,4,Preço e canal,2800354.66,1
+2024-07-01,2024-07,Lavanderia,5,Câmbio,-2123928.73,1
+2024-07-01,2024-07,Lavanderia,6,Commodities,-2118639.61,1
+2024-07-01,2024-07,Lavanderia,7,Inflação de insumos,-313631.65,1
+2024-07-01,2024-07,Lavanderia,8,"Manufatura, frete e garantia",-511000.26,1
+2024-07-01,2024-07,Lavanderia,9,DCM realizada,26092362.0,1
+2024-07-01,2024-07,Cocção,1,DCM orçada,8440059.75,1
+2024-07-01,2024-07,Cocção,2,Volume,383587.66,1
+2024-07-01,2024-07,Cocção,3,Mix de produtos,34882.32,1
+2024-07-01,2024-07,Cocção,4,Preço e canal,560756.91,1
+2024-07-01,2024-07,Cocção,5,Câmbio,-888216.61,1
+2024-07-01,2024-07,Cocção,6,Commodities,-111124.2,1
+2024-07-01,2024-07,Cocção,7,Inflação de insumos,-294145.89,1
+2024-07-01,2024-07,Cocção,8,"Manufatura, frete e garantia",-206737.93,1
+2024-07-01,2024-07,Cocção,9,DCM realizada,7919062.0,1
+2024-07-01,2024-07,Micro-ondas,1,DCM orçada,2091773.36,1
+2024-07-01,2024-07,Micro-ondas,2,Volume,-2004.11,1
+2024-07-01,2024-07,Micro-ondas,3,Mix de produtos,-125395.53,1
+2024-07-01,2024-07,Micro-ondas,4,Preço e canal,580247.03,1
+2024-07-01,2024-07,Micro-ondas,5,Câmbio,-523582.82,1
+2024-07-01,2024-07,Micro-ondas,6,Commodities,-284278.02,1
+2024-07-01,2024-07,Micro-ondas,7,Inflação de insumos,-47206.71,1
+2024-07-01,2024-07,Micro-ondas,8,"Manufatura, frete e garantia",-83972.19,1
+2024-07-01,2024-07,Micro-ondas,9,DCM realizada,1605581.0,1
+2024-07-01,2024-07,Lava-louças,1,DCM orçada,2274330.01,1
+2024-07-01,2024-07,Lava-louças,2,Volume,204836.57,1
+2024-07-01,2024-07,Lava-louças,3,Mix de produtos,-1722.59,1
+2024-07-01,2024-07,Lava-louças,4,Preço e canal,307107.47,1
+2024-07-01,2024-07,Lava-louças,5,Câmbio,-385224.34,1
+2024-07-01,2024-07,Lava-louças,6,Commodities,-273125.67,1
+2024-07-01,2024-07,Lava-louças,7,Inflação de insumos,-47413.18,1
+2024-07-01,2024-07,Lava-louças,8,"Manufatura, frete e garantia",-67255.26,1
+2024-07-01,2024-07,Lava-louças,9,DCM realizada,2011533.0,1
+2024-07-01,2024-07,Air treatment,1,DCM orçada,1047456.46,1
+2024-07-01,2024-07,Air treatment,2,Volume,44873.52,1
+2024-07-01,2024-07,Air treatment,3,Mix de produtos,22454.39,1
+2024-07-01,2024-07,Air treatment,4,Preço e canal,838764.6,1
+2024-07-01,2024-07,Air treatment,5,Câmbio,-399012.24,1
+2024-07-01,2024-07,Air treatment,6,Commodities,-743802.13,1
+2024-07-01,2024-07,Air treatment,7,Inflação de insumos,-36428.05,1
+2024-07-01,2024-07,Air treatment,8,"Manufatura, frete e garantia",-71711.55,1
+2024-07-01,2024-07,Air treatment,9,DCM realizada,702595.0,1
+2024-07-01,2024-07,Peças de reposição,1,DCM orçada,2823446.77,1
+2024-07-01,2024-07,Peças de reposição,2,Volume,63727.9,1
+2024-07-01,2024-07,Peças de reposição,3,Mix de produtos,75986.98,1
+2024-07-01,2024-07,Peças de reposição,4,Preço e canal,91773.93,1
+2024-07-01,2024-07,Peças de reposição,5,Câmbio,-67693.96,1
+2024-07-01,2024-07,Peças de reposição,6,Commodities,-92507.53,1
+2024-07-01,2024-07,Peças de reposição,7,Inflação de insumos,-7886.42,1
+2024-07-01,2024-07,Peças de reposição,8,"Manufatura, frete e garantia",-17810.66,1
+2024-07-01,2024-07,Peças de reposição,9,DCM realizada,2869037.0,1
+2024-08-01,2024-08,Refrigeração,1,DCM orçada,102085795.0,1
+2024-08-01,2024-08,Refrigeração,2,Volume,5208217.97,1
+2024-08-01,2024-08,Refrigeração,3,Mix de produtos,-1071205.47,1
+2024-08-01,2024-08,Refrigeração,4,Preço e canal,7209752.86,1
+2024-08-01,2024-08,Refrigeração,5,Câmbio,-6346228.18,1
+2024-08-01,2024-08,Refrigeração,6,Commodities,-1671793.57,1
+2024-08-01,2024-08,Refrigeração,7,Inflação de insumos,-632008.44,1
+2024-08-01,2024-08,Refrigeração,8,"Manufatura, frete e garantia",-746946.17,1
+2024-08-01,2024-08,Refrigeração,9,DCM realizada,104035584.0,1
+2024-08-01,2024-08,Lavanderia,1,DCM orçada,24408682.83,1
+2024-08-01,2024-08,Lavanderia,2,Volume,-147830.71,1
+2024-08-01,2024-08,Lavanderia,3,Mix de produtos,73375.38,1
+2024-08-01,2024-08,Lavanderia,4,Preço e canal,3577465.25,1
+2024-08-01,2024-08,Lavanderia,5,Câmbio,-3390326.97,1
+2024-08-01,2024-08,Lavanderia,6,Commodities,-820836.5,1
+2024-08-01,2024-08,Lavanderia,7,Inflação de insumos,-317899.04,1
+2024-08-01,2024-08,Lavanderia,8,"Manufatura, frete e garantia",-479962.24,1
+2024-08-01,2024-08,Lavanderia,9,DCM realizada,22902668.0,1
+2024-08-01,2024-08,Cocção,1,DCM orçada,7985856.55,1
+2024-08-01,2024-08,Cocção,2,Volume,314778.05,1
+2024-08-01,2024-08,Cocção,3,Mix de produtos,74396.56,1
+2024-08-01,2024-08,Cocção,4,Preço e canal,1004273.91,1
+2024-08-01,2024-08,Cocção,5,Câmbio,-1544366.42,1
+2024-08-01,2024-08,Cocção,6,Commodities,357361.94,1
+2024-08-01,2024-08,Cocção,7,Inflação de insumos,-268783.32,1
+2024-08-01,2024-08,Cocção,8,"Manufatura, frete e garantia",-139328.27,1
+2024-08-01,2024-08,Cocção,9,DCM realizada,7784189.0,1
+2024-08-01,2024-08,Micro-ondas,1,DCM orçada,2050540.98,1
+2024-08-01,2024-08,Micro-ondas,2,Volume,63652.89,1
+2024-08-01,2024-08,Micro-ondas,3,Mix de produtos,-25697.16,1
+2024-08-01,2024-08,Micro-ondas,4,Preço e canal,921179.31,1
+2024-08-01,2024-08,Micro-ondas,5,Câmbio,-997664.8,1
+2024-08-01,2024-08,Micro-ondas,6,Commodities,-143649.3,1
+2024-08-01,2024-08,Micro-ondas,7,Inflação de insumos,-76648.75,1
+2024-08-01,2024-08,Micro-ondas,8,"Manufatura, frete e garantia",-97608.17,1
+2024-08-01,2024-08,Micro-ondas,9,DCM realizada,1694105.0,1
+2024-08-01,2024-08,Lava-louças,1,DCM orçada,2217189.88,1
+2024-08-01,2024-08,Lava-louças,2,Volume,-34877.87,1
+2024-08-01,2024-08,Lava-louças,3,Mix de produtos,27312.41,1
+2024-08-01,2024-08,Lava-louças,4,Preço e canal,562077.41,1
+2024-08-01,2024-08,Lava-louças,5,Câmbio,-632424.43,1
+2024-08-01,2024-08,Lava-louças,6,Commodities,-81803.37,1
+2024-08-01,2024-08,Lava-louças,7,Inflação de insumos,-45639.53,1
+2024-08-01,2024-08,Lava-louças,8,"Manufatura, frete e garantia",-62504.5,1
+2024-08-01,2024-08,Lava-louças,9,DCM realizada,1949330.0,1
+2024-08-01,2024-08,Air treatment,1,DCM orçada,1497514.6,1
+2024-08-01,2024-08,Air treatment,2,Volume,-112646.18,1
+2024-08-01,2024-08,Air treatment,3,Mix de produtos,38102.02,1
+2024-08-01,2024-08,Air treatment,4,Preço e canal,1500935.4,1
+2024-08-01,2024-08,Air treatment,5,Câmbio,-955015.75,1
+2024-08-01,2024-08,Air treatment,6,Commodities,-859341.94,1
+2024-08-01,2024-08,Air treatment,7,Inflação de insumos,-85475.32,1
+2024-08-01,2024-08,Air treatment,8,"Manufatura, frete e garantia",-135161.82,1
+2024-08-01,2024-08,Air treatment,9,DCM realizada,888911.0,1
+2024-08-01,2024-08,Peças de reposição,1,DCM orçada,2713712.71,1
+2024-08-01,2024-08,Peças de reposição,2,Volume,74966.14,1
+2024-08-01,2024-08,Peças de reposição,3,Mix de produtos,40567.02,1
+2024-08-01,2024-08,Peças de reposição,4,Preço e canal,173057.07,1
+2024-08-01,2024-08,Peças de reposição,5,Câmbio,-120581.2,1
+2024-08-01,2024-08,Peças de reposição,6,Commodities,-58654.72,1
+2024-08-01,2024-08,Peças de reposição,7,Inflação de insumos,-10135.47,1
+2024-08-01,2024-08,Peças de reposição,8,"Manufatura, frete e garantia",-3559.55,1
+2024-08-01,2024-08,Peças de reposição,9,DCM realizada,2809372.0,1
+2024-09-01,2024-09,Refrigeração,1,DCM orçada,103546858.62,1
+2024-09-01,2024-09,Refrigeração,2,Volume,1944354.82,1
+2024-09-01,2024-09,Refrigeração,3,Mix de produtos,-649983.85,1
+2024-09-01,2024-09,Refrigeração,4,Preço e canal,12913842.58,1
+2024-09-01,2024-09,Refrigeração,5,Câmbio,-11918766.85,1
+2024-09-01,2024-09,Refrigeração,6,Commodities,-844964.9,1
+2024-09-01,2024-09,Refrigeração,7,Inflação de insumos,-671144.47,1
+2024-09-01,2024-09,Refrigeração,8,"Manufatura, frete e garantia",-1210940.96,1
+2024-09-01,2024-09,Refrigeração,9,DCM realizada,103109255.0,1
+2024-09-01,2024-09,Lavanderia,1,DCM orçada,23201290.4,1
+2024-09-01,2024-09,Lavanderia,2,Volume,324699.19,1
+2024-09-01,2024-09,Lavanderia,3,Mix de produtos,157498.0,1
+2024-09-01,2024-09,Lavanderia,4,Preço e canal,5659832.87,1
+2024-09-01,2024-09,Lavanderia,5,Câmbio,-6351238.43,1
+2024-09-01,2024-09,Lavanderia,6,Commodities,-100628.77,1
+2024-09-01,2024-09,Lavanderia,7,Inflação de insumos,-364290.01,1
+2024-09-01,2024-09,Lavanderia,8,"Manufatura, frete e garantia",-731270.25,1
+2024-09-01,2024-09,Lavanderia,9,DCM realizada,21795893.0,1
+2024-09-01,2024-09,Cocção,1,DCM orçada,7646839.67,1
+2024-09-01,2024-09,Cocção,2,Volume,316216.62,1
+2024-09-01,2024-09,Cocção,3,Mix de produtos,180150.52,1
+2024-09-01,2024-09,Cocção,4,Preço e canal,1574860.21,1
+2024-09-01,2024-09,Cocção,5,Câmbio,-2885217.63,1
+2024-09-01,2024-09,Cocção,6,Commodities,1246038.45,1
+2024-09-01,2024-09,Cocção,7,Inflação de insumos,-282604.68,1
+2024-09-01,2024-09,Cocção,8,"Manufatura, frete e garantia",-330386.15,1
+2024-09-01,2024-09,Cocção,9,DCM realizada,7465897.0,1
+2024-09-01,2024-09,Micro-ondas,1,DCM orçada,1957331.77,1
+2024-09-01,2024-09,Micro-ondas,2,Volume,35778.96,1
+2024-09-01,2024-09,Micro-ondas,3,Mix de produtos,10691.67,1
+2024-09-01,2024-09,Micro-ondas,4,Preço e canal,1539291.52,1
+2024-09-01,2024-09,Micro-ondas,5,Câmbio,-1865289.29,1
+2024-09-01,2024-09,Micro-ondas,6,Commodities,-6510.69,1
+2024-09-01,2024-09,Micro-ondas,7,Inflação de insumos,-72862.56,1
+2024-09-01,2024-09,Micro-ondas,8,"Manufatura, frete e garantia",-173410.37,1
+2024-09-01,2024-09,Micro-ondas,9,DCM realizada,1425021.0,1
+2024-09-01,2024-09,Lava-louças,1,DCM orçada,2167527.92,1
+2024-09-01,2024-09,Lava-louças,2,Volume,19065.34,1
+2024-09-01,2024-09,Lava-louças,3,Mix de produtos,89882.26,1
+2024-09-01,2024-09,Lava-louças,4,Preço e canal,1078108.84,1
+2024-09-01,2024-09,Lava-louças,5,Câmbio,-1268611.57,1
+2024-09-01,2024-09,Lava-louças,6,Commodities,-3217.39,1
+2024-09-01,2024-09,Lava-louças,7,Inflação de insumos,-56914.71,1
+2024-09-01,2024-09,Lava-louças,8,"Manufatura, frete e garantia",-118489.69,1
+2024-09-01,2024-09,Lava-louças,9,DCM realizada,1907351.0,1
+2024-09-01,2024-09,Air treatment,1,DCM orçada,2061934.84,1
+2024-09-01,2024-09,Air treatment,2,Volume,-12122.44,1
+2024-09-01,2024-09,Air treatment,3,Mix de produtos,-27089.33,1
+2024-09-01,2024-09,Air treatment,4,Preço e canal,2899788.84,1
+2024-09-01,2024-09,Air treatment,5,Câmbio,-2510331.3,1
+2024-09-01,2024-09,Air treatment,6,Commodities,-839983.44,1
+2024-09-01,2024-09,Air treatment,7,Inflação de insumos,-70425.15,1
+2024-09-01,2024-09,Air treatment,8,"Manufatura, frete e garantia",-241450.01,1
+2024-09-01,2024-09,Air treatment,9,DCM realizada,1260322.0,1
+2024-09-01,2024-09,Peças de reposição,1,DCM orçada,2598024.71,1
+2024-09-01,2024-09,Peças de reposição,2,Volume,62080.19,1
+2024-09-01,2024-09,Peças de reposição,3,Mix de produtos,15667.56,1
+2024-09-01,2024-09,Peças de reposição,4,Preço e canal,259843.82,1
+2024-09-01,2024-09,Peças de reposição,5,Câmbio,-215658.11,1
+2024-09-01,2024-09,Peças de reposição,6,Commodities,-46845.42,1
+2024-09-01,2024-09,Peças de reposição,7,Inflação de insumos,-8162.68,1
+2024-09-01,2024-09,Peças de reposição,8,"Manufatura, frete e garantia",-8741.07,1
+2024-09-01,2024-09,Peças de reposição,9,DCM realizada,2656209.0,1
+2024-10-01,2024-10,Refrigeração,1,DCM orçada,127822842.96,1
+2024-10-01,2024-10,Refrigeração,2,Volume,1293825.03,1
+2024-10-01,2024-10,Refrigeração,3,Mix de produtos,-172294.42,1
+2024-10-01,2024-10,Refrigeração,4,Preço e canal,20542074.36,1
+2024-10-01,2024-10,Refrigeração,5,Câmbio,-17854673.21,1
+2024-10-01,2024-10,Refrigeração,6,Commodities,-607080.54,1
+2024-10-01,2024-10,Refrigeração,7,Inflação de insumos,-511562.34,1
+2024-10-01,2024-10,Refrigeração,8,"Manufatura, frete e garantia",-1624475.84,1
+2024-10-01,2024-10,Refrigeração,9,DCM realizada,128888656.0,1
+2024-10-01,2024-10,Lavanderia,1,DCM orçada,27710220.22,1
+2024-10-01,2024-10,Lavanderia,2,Volume,-909465.95,1
+2024-10-01,2024-10,Lavanderia,3,Mix de produtos,201533.88,1
+2024-10-01,2024-10,Lavanderia,4,Preço e canal,8810941.82,1
+2024-10-01,2024-10,Lavanderia,5,Câmbio,-9057278.92,1
+2024-10-01,2024-10,Lavanderia,6,Commodities,249921.23,1
+2024-10-01,2024-10,Lavanderia,7,Inflação de insumos,-250205.8,1
+2024-10-01,2024-10,Lavanderia,8,"Manufatura, frete e garantia",-873127.48,1
+2024-10-01,2024-10,Lavanderia,9,DCM realizada,25882539.0,1
+2024-10-01,2024-10,Cocção,1,DCM orçada,8772529.89,1
+2024-10-01,2024-10,Cocção,2,Volume,38684.72,1
+2024-10-01,2024-10,Cocção,3,Mix de produtos,165636.24,1
+2024-10-01,2024-10,Cocção,4,Preço e canal,2253115.04,1
+2024-10-01,2024-10,Cocção,5,Câmbio,-4055855.05,1
+2024-10-01,2024-10,Cocção,6,Commodities,1849792.97,1
+2024-10-01,2024-10,Cocção,7,Inflação de insumos,-249902.46,1
+2024-10-01,2024-10,Cocção,8,"Manufatura, frete e garantia",-428499.34,1
+2024-10-01,2024-10,Cocção,9,DCM realizada,8345502.0,1
+2024-10-01,2024-10,Micro-ondas,1,DCM orçada,2218734.18,1
+2024-10-01,2024-10,Micro-ondas,2,Volume,-115477.81,1
+2024-10-01,2024-10,Micro-ondas,3,Mix de produtos,66761.79,1
+2024-10-01,2024-10,Micro-ondas,4,Preço e canal,2378497.89,1
+2024-10-01,2024-10,Micro-ondas,5,Câmbio,-2701266.82,1
+2024-10-01,2024-10,Micro-ondas,6,Commodities,69843.91,1
+2024-10-01,2024-10,Micro-ondas,7,Inflação de insumos,-39051.76,1
+2024-10-01,2024-10,Micro-ondas,8,"Manufatura, frete e garantia",-222968.38,1
+2024-10-01,2024-10,Micro-ondas,9,DCM realizada,1655073.0,1
+2024-10-01,2024-10,Lava-louças,1,DCM orçada,2568312.97,1
+2024-10-01,2024-10,Lava-louças,2,Volume,-113148.43,1
+2024-10-01,2024-10,Lava-louças,3,Mix de produtos,163152.5,1
+2024-10-01,2024-10,Lava-louças,4,Preço e canal,1681936.29,1
+2024-10-01,2024-10,Lava-louças,5,Câmbio,-1917338.27,1
+2024-10-01,2024-10,Lava-louças,6,Commodities,38263.97,1
+2024-10-01,2024-10,Lava-louças,7,Inflação de insumos,-39510.47,1
+2024-10-01,2024-10,Lava-louças,8,"Manufatura, frete e garantia",-132910.56,1
+2024-10-01,2024-10,Lava-louças,9,DCM realizada,2248758.0,1
+2024-10-01,2024-10,Air treatment,1,DCM orçada,2719612.41,1
+2024-10-01,2024-10,Air treatment,2,Volume,-290618.39,1
+2024-10-01,2024-10,Air treatment,3,Mix de produtos,77111.98,1
+2024-10-01,2024-10,Air treatment,4,Preço e canal,4366979.03,1
+2024-10-01,2024-10,Air treatment,5,Câmbio,-3879124.54,1
+2024-10-01,2024-10,Air treatment,6,Commodities,-773195.83,1
+2024-10-01,2024-10,Air treatment,7,Inflação de insumos,-27090.24,1
+2024-10-01,2024-10,Air treatment,8,"Manufatura, frete e garantia",-317974.43,1
+2024-10-01,2024-10,Air treatment,9,DCM realizada,1875700.0,1
+2024-10-01,2024-10,Peças de reposição,1,DCM orçada,2772534.31,1
+2024-10-01,2024-10,Peças de reposição,2,Volume,119547.86,1
+2024-10-01,2024-10,Peças de reposição,3,Mix de produtos,-88332.68,1
+2024-10-01,2024-10,Peças de reposição,4,Preço e canal,370256.13,1
+2024-10-01,2024-10,Peças de reposição,5,Câmbio,-268028.39,1
+2024-10-01,2024-10,Peças de reposição,6,Commodities,-42108.54,1
+2024-10-01,2024-10,Peças de reposição,7,Inflação de insumos,-6525.61,1
+2024-10-01,2024-10,Peças de reposição,8,"Manufatura, frete e garantia",-8248.09,1
+2024-10-01,2024-10,Peças de reposição,9,DCM realizada,2849095.0,1
+2024-11-01,2024-11,Refrigeração,1,DCM orçada,124446661.93,1
+2024-11-01,2024-11,Refrigeração,2,Volume,1276529.92,1
+2024-11-01,2024-11,Refrigeração,3,Mix de produtos,-1382771.8,1
+2024-11-01,2024-11,Refrigeração,4,Preço e canal,22192822.76,1
+2024-11-01,2024-11,Refrigeração,5,Câmbio,-17885600.55,1
+2024-11-01,2024-11,Refrigeração,6,Commodities,-810992.2,1
+2024-11-01,2024-11,Refrigeração,7,Inflação de insumos,-414508.77,1
+2024-11-01,2024-11,Refrigeração,8,"Manufatura, frete e garantia",-1074622.29,1
+2024-11-01,2024-11,Refrigeração,9,DCM realizada,126347519.0,1
+2024-11-01,2024-11,Lavanderia,1,DCM orçada,26200904.32,1
+2024-11-01,2024-11,Lavanderia,2,Volume,-83348.34,1
+2024-11-01,2024-11,Lavanderia,3,Mix de produtos,100104.45,1
+2024-11-01,2024-11,Lavanderia,4,Preço e canal,9443503.11,1
+2024-11-01,2024-11,Lavanderia,5,Câmbio,-9201545.19,1
+2024-11-01,2024-11,Lavanderia,6,Commodities,306856.29,1
+2024-11-01,2024-11,Lavanderia,7,Inflação de insumos,-211254.01,1
+2024-11-01,2024-11,Lavanderia,8,"Manufatura, frete e garantia",-715885.63,1
+2024-11-01,2024-11,Lavanderia,9,DCM realizada,25839335.0,1
+2024-11-01,2024-11,Cocção,1,DCM orçada,8294205.22,1
+2024-11-01,2024-11,Cocção,2,Volume,321702.03,1
+2024-11-01,2024-11,Cocção,3,Mix de produtos,105444.16,1
+2024-11-01,2024-11,Cocção,4,Preço e canal,2015214.93,1
+2024-11-01,2024-11,Cocção,5,Câmbio,-4036066.64,1
+2024-11-01,2024-11,Cocção,6,Commodities,2237063.95,1
+2024-11-01,2024-11,Cocção,7,Inflação de insumos,-189058.44,1
+2024-11-01,2024-11,Cocção,8,"Manufatura, frete e garantia",-137456.21,1
+2024-11-01,2024-11,Cocção,9,DCM realizada,8611049.0,1
+2024-11-01,2024-11,Micro-ondas,1,DCM orçada,1928264.74,1
+2024-11-01,2024-11,Micro-ondas,2,Volume,-77164.69,1
+2024-11-01,2024-11,Micro-ondas,3,Mix de produtos,44506.01,1
+2024-11-01,2024-11,Micro-ondas,4,Preço e canal,2537420.85,1
+2024-11-01,2024-11,Micro-ondas,5,Câmbio,-2709932.34,1
+2024-11-01,2024-11,Micro-ondas,6,Commodities,104985.82,1
+2024-11-01,2024-11,Micro-ondas,7,Inflação de insumos,-30798.91,1
+2024-11-01,2024-11,Micro-ondas,8,"Manufatura, frete e garantia",-195271.48,1
+2024-11-01,2024-11,Micro-ondas,9,DCM realizada,1602010.0,1
+2024-11-01,2024-11,Lava-louças,1,DCM orçada,2323723.73,1
+2024-11-01,2024-11,Lava-louças,2,Volume,78380.48,1
+2024-11-01,2024-11,Lava-louças,3,Mix de produtos,11274.3,1
+2024-11-01,2024-11,Lava-louças,4,Preço e canal,1790602.15,1
+2024-11-01,2024-11,Lava-louças,5,Câmbio,-1958727.57,1
+2024-11-01,2024-11,Lava-louças,6,Commodities,50469.07,1
+2024-11-01,2024-11,Lava-louças,7,Inflação de insumos,-32767.24,1
+2024-11-01,2024-11,Lava-louças,8,"Manufatura, frete e garantia",-91694.92,1
+2024-11-01,2024-11,Lava-louças,9,DCM realizada,2171260.0,1
+2024-11-01,2024-11,Air treatment,1,DCM orçada,2714061.2,1
+2024-11-01,2024-11,Air treatment,2,Volume,-202467.76,1
+2024-11-01,2024-11,Air treatment,3,Mix de produtos,-55212.2,1
+2024-11-01,2024-11,Air treatment,4,Preço e canal,4870584.23,1
+2024-11-01,2024-11,Air treatment,5,Câmbio,-4045250.45,1
+2024-11-01,2024-11,Air treatment,6,Commodities,-928443.0,1
+2024-11-01,2024-11,Air treatment,7,Inflação de insumos,-58219.71,1
+2024-11-01,2024-11,Air treatment,8,"Manufatura, frete e garantia",-279726.31,1
+2024-11-01,2024-11,Air treatment,9,DCM realizada,2015326.0,1
+2024-11-01,2024-11,Peças de reposição,1,DCM orçada,2420887.25,1
+2024-11-01,2024-11,Peças de reposição,2,Volume,21610.53,1
+2024-11-01,2024-11,Peças de reposição,3,Mix de produtos,62042.3,1
+2024-11-01,2024-11,Peças de reposição,4,Preço e canal,361356.81,1
+2024-11-01,2024-11,Peças de reposição,5,Câmbio,-226813.49,1
+2024-11-01,2024-11,Peças de reposição,6,Commodities,-43287.83,1
+2024-11-01,2024-11,Peças de reposição,7,Inflação de insumos,-4458.17,1
+2024-11-01,2024-11,Peças de reposição,8,"Manufatura, frete e garantia",-13469.39,1
+2024-11-01,2024-11,Peças de reposição,9,DCM realizada,2577868.0,1
+2024-12-01,2024-12,Refrigeração,1,DCM orçada,102298426.14,1
+2024-12-01,2024-12,Refrigeração,2,Volume,1123691.77,1
+2024-12-01,2024-12,Refrigeração,3,Mix de produtos,792406.53,1
+2024-12-01,2024-12,Refrigeração,4,Preço e canal,18289185.65,1
+2024-12-01,2024-12,Refrigeração,5,Câmbio,-12988172.59,1
+2024-12-01,2024-12,Refrigeração,6,Commodities,-2098905.65,1
+2024-12-01,2024-12,Refrigeração,7,Inflação de insumos,6416.72,1
+2024-12-01,2024-12,Refrigeração,8,"Manufatura, frete e garantia",-1064695.57,1
+2024-12-01,2024-12,Refrigeração,9,DCM realizada,106358353.0,1
+2024-12-01,2024-12,Lavanderia,1,DCM orçada,23206484.83,1
+2024-12-01,2024-12,Lavanderia,2,Volume,519582.62,1
+2024-12-01,2024-12,Lavanderia,3,Mix de produtos,159806.27,1
+2024-12-01,2024-12,Lavanderia,4,Preço e canal,7912759.96,1
+2024-12-01,2024-12,Lavanderia,5,Câmbio,-6873659.66,1
+2024-12-01,2024-12,Lavanderia,6,Commodities,-716906.85,1
+2024-12-01,2024-12,Lavanderia,7,Inflação de insumos,8748.62,1
+2024-12-01,2024-12,Lavanderia,8,"Manufatura, frete e garantia",-522530.79,1
+2024-12-01,2024-12,Lavanderia,9,DCM realizada,23694285.0,1
+2024-12-01,2024-12,Cocção,1,DCM orçada,7477346.79,1
+2024-12-01,2024-12,Cocção,2,Volume,196502.94,1
+2024-12-01,2024-12,Cocção,3,Mix de produtos,182494.65,1
+2024-12-01,2024-12,Cocção,4,Preço e canal,1786683.22,1
+2024-12-01,2024-12,Cocção,5,Câmbio,-2802902.48,1
+2024-12-01,2024-12,Cocção,6,Commodities,964774.91,1
+2024-12-01,2024-12,Cocção,7,Inflação de insumos,-37292.18,1
+2024-12-01,2024-12,Cocção,8,"Manufatura, frete e garantia",-107908.85,1
+2024-12-01,2024-12,Cocção,9,DCM realizada,7659699.0,1
+2024-12-01,2024-12,Micro-ondas,1,DCM orçada,2061978.7,1
+2024-12-01,2024-12,Micro-ondas,2,Volume,323.04,1
+2024-12-01,2024-12,Micro-ondas,3,Mix de produtos,30413.39,1
+2024-12-01,2024-12,Micro-ondas,4,Preço e canal,1914490.93,1
+2024-12-01,2024-12,Micro-ondas,5,Câmbio,-1901372.84,1
+2024-12-01,2024-12,Micro-ondas,6,Commodities,-69248.02,1
+2024-12-01,2024-12,Micro-ondas,7,Inflação de insumos,26930.26,1
+2024-12-01,2024-12,Micro-ondas,8,"Manufatura, frete e garantia",-111501.46,1
+2024-12-01,2024-12,Micro-ondas,9,DCM realizada,1952014.0,1
+2024-12-01,2024-12,Lava-louças,1,DCM orçada,2256328.17,1
+2024-12-01,2024-12,Lava-louças,2,Volume,-9727.54,1
+2024-12-01,2024-12,Lava-louças,3,Mix de produtos,-73179.03,1
+2024-12-01,2024-12,Lava-louças,4,Preço e canal,1345967.65,1
+2024-12-01,2024-12,Lava-louças,5,Câmbio,-1242097.45,1
+2024-12-01,2024-12,Lava-louças,6,Commodities,-86222.84,1
+2024-12-01,2024-12,Lava-louças,7,Inflação de insumos,10457.32,1
+2024-12-01,2024-12,Lava-louças,8,"Manufatura, frete e garantia",-84004.28,1
+2024-12-01,2024-12,Lava-louças,9,DCM realizada,2117522.0,1
+2024-12-01,2024-12,Air treatment,1,DCM orçada,2863907.5,1
+2024-12-01,2024-12,Air treatment,2,Volume,-315183.68,1
+2024-12-01,2024-12,Air treatment,3,Mix de produtos,49627.52,1
+2024-12-01,2024-12,Air treatment,4,Preço e canal,3949411.93,1
+2024-12-01,2024-12,Air treatment,5,Câmbio,-2938078.04,1
+2024-12-01,2024-12,Air treatment,6,Commodities,-1123272.98,1
+2024-12-01,2024-12,Air treatment,7,Inflação de insumos,47169.84,1
+2024-12-01,2024-12,Air treatment,8,"Manufatura, frete e garantia",-244486.1,1
+2024-12-01,2024-12,Air treatment,9,DCM realizada,2289096.0,1
+2024-12-01,2024-12,Peças de reposição,1,DCM orçada,2367362.89,1
+2024-12-01,2024-12,Peças de reposição,2,Volume,-12111.01,1
+2024-12-01,2024-12,Peças de reposição,3,Mix de produtos,-19677.19,1
+2024-12-01,2024-12,Peças de reposição,4,Preço e canal,390078.55,1
+2024-12-01,2024-12,Peças de reposição,5,Câmbio,-199920.48,1
+2024-12-01,2024-12,Peças de reposição,6,Commodities,-59569.53,1
+2024-12-01,2024-12,Peças de reposição,7,Inflação de insumos,-1919.9,1
+2024-12-01,2024-12,Peças de reposição,8,"Manufatura, frete e garantia",-10385.32,1
+2024-12-01,2024-12,Peças de reposição,9,DCM realizada,2453858.0,1
+2025-01-01,2025-01,Refrigeração,1,DCM orçada,104120109.73,1
+2025-01-01,2025-01,Refrigeração,2,Volume,3420715.81,1
+2025-01-01,2025-01,Refrigeração,3,Mix de produtos,281187.16,1
+2025-01-01,2025-01,Refrigeração,4,Preço e canal,-5779443.4,1
+2025-01-01,2025-01,Refrigeração,5,Câmbio,-4092.13,1
+2025-01-01,2025-01,Refrigeração,6,Commodities,-449.34,1
+2025-01-01,2025-01,Refrigeração,7,Inflação de insumos,1348.66,1
+2025-01-01,2025-01,Refrigeração,8,"Manufatura, frete e garantia",11054.51,1
+2025-01-01,2025-01,Refrigeração,9,DCM realizada,102050431.0,1
+2025-01-01,2025-01,Lavanderia,1,DCM orçada,23824116.34,1
+2025-01-01,2025-01,Lavanderia,2,Volume,439754.58,1
+2025-01-01,2025-01,Lavanderia,3,Mix de produtos,171668.31,1
+2025-01-01,2025-01,Lavanderia,4,Preço e canal,-2472342.1,1
+2025-01-01,2025-01,Lavanderia,5,Câmbio,-2171.22,1
+2025-01-01,2025-01,Lavanderia,6,Commodities,-400.26,1
+2025-01-01,2025-01,Lavanderia,7,Inflação de insumos,-710.42,1
+2025-01-01,2025-01,Lavanderia,8,"Manufatura, frete e garantia",-120258.23,1
+2025-01-01,2025-01,Lavanderia,9,DCM realizada,21839657.0,1
+2025-01-01,2025-01,Cocção,1,DCM orçada,7277521.13,1
+2025-01-01,2025-01,Cocção,2,Volume,401887.53,1
+2025-01-01,2025-01,Cocção,3,Mix de produtos,-100101.53,1
+2025-01-01,2025-01,Cocção,4,Preço e canal,-1047555.11,1
+2025-01-01,2025-01,Cocção,5,Câmbio,-907.4,1
+2025-01-01,2025-01,Cocção,6,Commodities,-659.63,1
+2025-01-01,2025-01,Cocção,7,Inflação de insumos,5104.13,1
+2025-01-01,2025-01,Cocção,8,"Manufatura, frete e garantia",-23426.12,1
+2025-01-01,2025-01,Cocção,9,DCM realizada,6511863.0,1
+2025-01-01,2025-01,Micro-ondas,1,DCM orçada,1878372.72,1
+2025-01-01,2025-01,Micro-ondas,2,Volume,9495.3,1
+2025-01-01,2025-01,Micro-ondas,3,Mix de produtos,-23372.22,1
+2025-01-01,2025-01,Micro-ondas,4,Preço e canal,-419387.8,1
+2025-01-01,2025-01,Micro-ondas,5,Câmbio,-566.23,1
+2025-01-01,2025-01,Micro-ondas,6,Commodities,-61.94,1
+2025-01-01,2025-01,Micro-ondas,7,Inflação de insumos,-57.88,1
+2025-01-01,2025-01,Micro-ondas,8,"Manufatura, frete e garantia",-14584.96,1
+2025-01-01,2025-01,Micro-ondas,9,DCM realizada,1429837.0,1
+2025-01-01,2025-01,Lava-louças,1,DCM orçada,2104820.82,1
+2025-01-01,2025-01,Lava-louças,2,Volume,47561.02,1
+2025-01-01,2025-01,Lava-louças,3,Mix de produtos,76055.29,1
+2025-01-01,2025-01,Lava-louças,4,Preço e canal,-401735.28,1
+2025-01-01,2025-01,Lava-louças,5,Câmbio,-406.03,1
+2025-01-01,2025-01,Lava-louças,6,Commodities,-76.04,1
+2025-01-01,2025-01,Lava-louças,7,Inflação de insumos,6232.99,1
+2025-01-01,2025-01,Lava-louças,8,"Manufatura, frete e garantia",5073.23,1
+2025-01-01,2025-01,Lava-louças,9,DCM realizada,1837526.0,1
+2025-01-01,2025-01,Air treatment,1,DCM orçada,2375190.06,1
+2025-01-01,2025-01,Air treatment,2,Volume,154708.92,1
+2025-01-01,2025-01,Air treatment,3,Mix de produtos,1804.98,1
+2025-01-01,2025-01,Air treatment,4,Preço e canal,-885805.23,1
+2025-01-01,2025-01,Air treatment,5,Câmbio,-891.16,1
+2025-01-01,2025-01,Air treatment,6,Commodities,338.64,1
+2025-01-01,2025-01,Air treatment,7,Inflação de insumos,-858.39,1
+2025-01-01,2025-01,Air treatment,8,"Manufatura, frete e garantia",9478.17,1
+2025-01-01,2025-01,Air treatment,9,DCM realizada,1653966.0,1
+2025-01-01,2025-01,Peças de reposição,1,DCM orçada,2916029.16,1
+2025-01-01,2025-01,Peças de reposição,2,Volume,174362.56,1
+2025-01-01,2025-01,Peças de reposição,3,Mix de produtos,45012.76,1
+2025-01-01,2025-01,Peças de reposição,4,Preço e canal,-160766.52,1
+2025-01-01,2025-01,Peças de reposição,5,Câmbio,-81.12,1
+2025-01-01,2025-01,Peças de reposição,6,Commodities,8.06,1
+2025-01-01,2025-01,Peças de reposição,7,Inflação de insumos,-86.58,1
+2025-01-01,2025-01,Peças de reposição,8,"Manufatura, frete e garantia",-561.33,1
+2025-01-01,2025-01,Peças de reposição,9,DCM realizada,2973917.0,1
+2025-02-01,2025-02,Refrigeração,1,DCM orçada,97601036.91,1
+2025-02-01,2025-02,Refrigeração,2,Volume,1823836.13,1
+2025-02-01,2025-02,Refrigeração,3,Mix de produtos,96898.84,1
+2025-02-01,2025-02,Refrigeração,4,Preço e canal,-5618668.01,1
+2025-02-01,2025-02,Refrigeração,5,Câmbio,-670134.03,1
+2025-02-01,2025-02,Refrigeração,6,Commodities,-87632.57,1
+2025-02-01,2025-02,Refrigeração,7,Inflação de insumos,-184074.5,1
+2025-02-01,2025-02,Refrigeração,8,"Manufatura, frete e garantia",-336642.77,1
+2025-02-01,2025-02,Refrigeração,9,DCM realizada,92624620.0,1
+2025-02-01,2025-02,Lavanderia,1,DCM orçada,22363631.59,1
+2025-02-01,2025-02,Lavanderia,2,Volume,467846.75,1
+2025-02-01,2025-02,Lavanderia,3,Mix de produtos,-145221.24,1
+2025-02-01,2025-02,Lavanderia,4,Preço e canal,-2267760.34,1
+2025-02-01,2025-02,Lavanderia,5,Câmbio,-363284.22,1
+2025-02-01,2025-02,Lavanderia,6,Commodities,-71776.64,1
+2025-02-01,2025-02,Lavanderia,7,Inflação de insumos,-108650.0,1
+2025-02-01,2025-02,Lavanderia,8,"Manufatura, frete e garantia",-49938.89,1
+2025-02-01,2025-02,Lavanderia,9,DCM realizada,19824847.0,1
+2025-02-01,2025-02,Cocção,1,DCM orçada,7098388.13,1
+2025-02-01,2025-02,Cocção,2,Volume,91428.26,1
+2025-02-01,2025-02,Cocção,3,Mix de produtos,61363.02,1
+2025-02-01,2025-02,Cocção,4,Preço e canal,-1043354.97,1
+2025-02-01,2025-02,Cocção,5,Câmbio,-158503.36,1
+2025-02-01,2025-02,Cocção,6,Commodities,-109507.71,1
+2025-02-01,2025-02,Cocção,7,Inflação de insumos,-58932.3,1
+2025-02-01,2025-02,Cocção,8,"Manufatura, frete e garantia",-33402.07,1
+2025-02-01,2025-02,Cocção,9,DCM realizada,5847479.0,1
+2025-02-01,2025-02,Micro-ondas,1,DCM orçada,1827397.41,1
+2025-02-01,2025-02,Micro-ondas,2,Volume,61852.96,1
+2025-02-01,2025-02,Micro-ondas,3,Mix de produtos,45519.28,1
+2025-02-01,2025-02,Micro-ondas,4,Preço e canal,-426943.58,1
+2025-02-01,2025-02,Micro-ondas,5,Câmbio,-104273.23,1
+2025-02-01,2025-02,Micro-ondas,6,Commodities,-11758.77,1
+2025-02-01,2025-02,Micro-ondas,7,Inflação de insumos,-26795.49,1
+2025-02-01,2025-02,Micro-ondas,8,"Manufatura, frete e garantia",-17932.59,1
+2025-02-01,2025-02,Micro-ondas,9,DCM realizada,1347066.0,1
+2025-02-01,2025-02,Lava-louças,1,DCM orçada,2049988.29,1
+2025-02-01,2025-02,Lava-louças,2,Volume,-35400.95,1
+2025-02-01,2025-02,Lava-louças,3,Mix de produtos,18250.22,1
+2025-02-01,2025-02,Lava-louças,4,Preço e canal,-327746.68,1
+2025-02-01,2025-02,Lava-louças,5,Câmbio,-68242.55,1
+2025-02-01,2025-02,Lava-louças,6,Commodities,-13639.83,1
+2025-02-01,2025-02,Lava-louças,7,Inflação de insumos,-26945.26,1
+2025-02-01,2025-02,Lava-louças,8,"Manufatura, frete e garantia",-9247.24,1
+2025-02-01,2025-02,Lava-louças,9,DCM realizada,1587016.0,1
+2025-02-01,2025-02,Air treatment,1,DCM orçada,1786478.77,1
+2025-02-01,2025-02,Air treatment,2,Volume,8785.57,1
+2025-02-01,2025-02,Air treatment,3,Mix de produtos,-89833.26,1
+2025-02-01,2025-02,Air treatment,4,Preço e canal,-557503.44,1
+2025-02-01,2025-02,Air treatment,5,Câmbio,-109449.52,1
+2025-02-01,2025-02,Air treatment,6,Commodities,39544.15,1
+2025-02-01,2025-02,Air treatment,7,Inflação de insumos,4581.01,1
+2025-02-01,2025-02,Air treatment,8,"Manufatura, frete e garantia",-11925.28,1
+2025-02-01,2025-02,Air treatment,9,DCM realizada,1070678.0,1
+2025-02-01,2025-02,Peças de reposição,1,DCM orçada,2686675.38,1
+2025-02-01,2025-02,Peças de reposição,2,Volume,293064.01,1
+2025-02-01,2025-02,Peças de reposição,3,Mix de produtos,-71796.75,1
+2025-02-01,2025-02,Peças de reposição,4,Preço e canal,-134832.37,1
+2025-02-01,2025-02,Peças de reposição,5,Câmbio,-13635.99,1
+2025-02-01,2025-02,Peças de reposição,6,Commodities,932.9,1
+2025-02-01,2025-02,Peças de reposição,7,Inflação de insumos,-3375.32,1
+2025-02-01,2025-02,Peças de reposição,8,"Manufatura, frete e garantia",2426.15,1
+2025-02-01,2025-02,Peças de reposição,9,DCM realizada,2759458.0,1
+2025-03-01,2025-03,Refrigeração,1,DCM orçada,94430144.33,1
+2025-03-01,2025-03,Refrigeração,2,Volume,5776259.47,1
+2025-03-01,2025-03,Refrigeração,3,Mix de produtos,436182.34,1
+2025-03-01,2025-03,Refrigeração,4,Preço e canal,-3059818.01,1
+2025-03-01,2025-03,Refrigeração,5,Câmbio,-2252252.2,1
+2025-03-01,2025-03,Refrigeração,6,Commodities,-499989.75,1
+2025-03-01,2025-03,Refrigeração,7,Inflação de insumos,-62171.29,1
+2025-03-01,2025-03,Refrigeração,8,"Manufatura, frete e garantia",-478321.89,1
+2025-03-01,2025-03,Refrigeração,9,DCM realizada,94290033.0,1
+2025-03-01,2025-03,Lavanderia,1,DCM orçada,22882960.46,1
+2025-03-01,2025-03,Lavanderia,2,Volume,1303098.05,1
+2025-03-01,2025-03,Lavanderia,3,Mix de produtos,46540.05,1
+2025-03-01,2025-03,Lavanderia,4,Preço e canal,-992463.34,1
+2025-03-01,2025-03,Lavanderia,5,Câmbio,-1272436.19,1
+2025-03-01,2025-03,Lavanderia,6,Commodities,-336498.63,1
+2025-03-01,2025-03,Lavanderia,7,Inflação de insumos,-28506.62,1
+2025-03-01,2025-03,Lavanderia,8,"Manufatura, frete e garantia",-135982.77,1
+2025-03-01,2025-03,Lavanderia,9,DCM realizada,21466711.0,1
+2025-03-01,2025-03,Cocção,1,DCM orçada,7610157.92,1
+2025-03-01,2025-03,Cocção,2,Volume,490031.62,1
+2025-03-01,2025-03,Cocção,3,Mix de produtos,134060.43,1
+2025-03-01,2025-03,Cocção,4,Preço e canal,-333366.9,1
+2025-03-01,2025-03,Cocção,5,Câmbio,-572087.84,1
+2025-03-01,2025-03,Cocção,6,Commodities,-302106.58,1
+2025-03-01,2025-03,Cocção,7,Inflação de insumos,-17796.39,1
+2025-03-01,2025-03,Cocção,8,"Manufatura, frete e garantia",-74476.26,1
+2025-03-01,2025-03,Cocção,9,DCM realizada,6934416.0,1
+2025-03-01,2025-03,Micro-ondas,1,DCM orçada,2073741.22,1
+2025-03-01,2025-03,Micro-ondas,2,Volume,205940.14,1
+2025-03-01,2025-03,Micro-ondas,3,Mix de produtos,71034.38,1
+2025-03-01,2025-03,Micro-ondas,4,Preço e canal,-258955.77,1
+2025-03-01,2025-03,Micro-ondas,5,Câmbio,-415866.63,1
+2025-03-01,2025-03,Micro-ondas,6,Commodities,-58228.13,1
+2025-03-01,2025-03,Micro-ondas,7,Inflação de insumos,2936.43,1
+2025-03-01,2025-03,Micro-ondas,8,"Manufatura, frete e garantia",-36722.64,1
+2025-03-01,2025-03,Micro-ondas,9,DCM realizada,1583879.0,1
+2025-03-01,2025-03,Lava-louças,1,DCM orçada,2388249.16,1
+2025-03-01,2025-03,Lava-louças,2,Volume,150607.27,1
+2025-03-01,2025-03,Lava-louças,3,Mix de produtos,-4461.18,1
+2025-03-01,2025-03,Lava-louças,4,Preço e canal,-165366.87,1
+2025-03-01,2025-03,Lava-louças,5,Câmbio,-280087.87,1
+2025-03-01,2025-03,Lava-louças,6,Commodities,-65362.41,1
+2025-03-01,2025-03,Lava-louças,7,Inflação de insumos,150.55,1
+2025-03-01,2025-03,Lava-louças,8,"Manufatura, frete e garantia",-31072.65,1
+2025-03-01,2025-03,Lava-louças,9,DCM realizada,1992656.0,1
+2025-03-01,2025-03,Air treatment,1,DCM orçada,1382220.32,1
+2025-03-01,2025-03,Air treatment,2,Volume,58056.54,1
+2025-03-01,2025-03,Air treatment,3,Mix de produtos,27952.95,1
+2025-03-01,2025-03,Air treatment,4,Preço e canal,-242017.06,1
+2025-03-01,2025-03,Air treatment,5,Câmbio,-285010.04,1
+2025-03-01,2025-03,Air treatment,6,Commodities,23701.82,1
+2025-03-01,2025-03,Air treatment,7,Inflação de insumos,-4103.01,1
+2025-03-01,2025-03,Air treatment,8,"Manufatura, frete e garantia",-18109.52,1
+2025-03-01,2025-03,Air treatment,9,DCM realizada,942692.0,1
+2025-03-01,2025-03,Peças de reposição,1,DCM orçada,2713479.36,1
+2025-03-01,2025-03,Peças de reposição,2,Volume,217146.29,1
+2025-03-01,2025-03,Peças de reposição,3,Mix de produtos,-31512.37,1
+2025-03-01,2025-03,Peças de reposição,4,Preço e canal,-79826.96,1
+2025-03-01,2025-03,Peças de reposição,5,Câmbio,-44899.58,1
+2025-03-01,2025-03,Peças de reposição,6,Commodities,-4777.45,1
+2025-03-01,2025-03,Peças de reposição,7,Inflação de insumos,-1370.75,1
+2025-03-01,2025-03,Peças de reposição,8,"Manufatura, frete e garantia",286.45,1
+2025-03-01,2025-03,Peças de reposição,9,DCM realizada,2768525.0,1
+2025-04-01,2025-04,Refrigeração,1,DCM orçada,99009378.96,1
+2025-04-01,2025-04,Refrigeração,2,Volume,-2223375.37,1
+2025-04-01,2025-04,Refrigeração,3,Mix de produtos,-609209.88,1
+2025-04-01,2025-04,Refrigeração,4,Preço e canal,-3387584.45,1
+2025-04-01,2025-04,Refrigeração,5,Câmbio,2373427.06,1
+2025-04-01,2025-04,Refrigeração,6,Commodities,-1823562.24,1
+2025-04-01,2025-04,Refrigeração,7,Inflação de insumos,69542.49,1
+2025-04-01,2025-04,Refrigeração,8,"Manufatura, frete e garantia",136496.43,1
+2025-04-01,2025-04,Refrigeração,9,DCM realizada,93545113.0,1
+2025-04-01,2025-04,Lavanderia,1,DCM orçada,24572745.08,1
+2025-04-01,2025-04,Lavanderia,2,Volume,31227.85,1
+2025-04-01,2025-04,Lavanderia,3,Mix de produtos,215085.95,1
+2025-04-01,2025-04,Lavanderia,4,Preço e canal,-1306145.02,1
+2025-04-01,2025-04,Lavanderia,5,Câmbio,1462904.06,1
+2025-04-01,2025-04,Lavanderia,6,Commodities,-1276420.31,1
+2025-04-01,2025-04,Lavanderia,7,Inflação de insumos,37491.41,1
+2025-04-01,2025-04,Lavanderia,8,"Manufatura, frete e garantia",-143738.03,1
+2025-04-01,2025-04,Lavanderia,9,DCM realizada,23593151.0,1
+2025-04-01,2025-04,Cocção,1,DCM orçada,8131154.47,1
+2025-04-01,2025-04,Cocção,2,Volume,-124000.79,1
+2025-04-01,2025-04,Cocção,3,Mix de produtos,-101049.42,1
+2025-04-01,2025-04,Cocção,4,Preço e canal,-365737.43,1
+2025-04-01,2025-04,Cocção,5,Câmbio,638796.6,1
+2025-04-01,2025-04,Cocção,6,Commodities,-814717.62,1
+2025-04-01,2025-04,Cocção,7,Inflação de insumos,-941.79,1
+2025-04-01,2025-04,Cocção,8,"Manufatura, frete e garantia",-71359.02,1
+2025-04-01,2025-04,Cocção,9,DCM realizada,7292145.0,1
+2025-04-01,2025-04,Micro-ondas,1,DCM orçada,2380912.26,1
+2025-04-01,2025-04,Micro-ondas,2,Volume,65902.97,1
+2025-04-01,2025-04,Micro-ondas,3,Mix de produtos,-15446.61,1
+2025-04-01,2025-04,Micro-ondas,4,Preço e canal,-560639.81,1
+2025-04-01,2025-04,Micro-ondas,5,Câmbio,519697.51,1
+2025-04-01,2025-04,Micro-ondas,6,Commodities,-245036.82,1
+2025-04-01,2025-04,Micro-ondas,7,Inflação de insumos,36255.91,1
+2025-04-01,2025-04,Micro-ondas,8,"Manufatura, frete e garantia",11062.58,1
+2025-04-01,2025-04,Micro-ondas,9,DCM realizada,2192708.0,1
+2025-04-01,2025-04,Lava-louças,1,DCM orçada,2848427.96,1
+2025-04-01,2025-04,Lava-louças,2,Volume,-126421.74,1
+2025-04-01,2025-04,Lava-louças,3,Mix de produtos,45542.54,1
+2025-04-01,2025-04,Lava-louças,4,Preço e canal,-353723.84,1
+2025-04-01,2025-04,Lava-louças,5,Câmbio,356555.19,1
+2025-04-01,2025-04,Lava-louças,6,Commodities,-249457.78,1
+2025-04-01,2025-04,Lava-louças,7,Inflação de insumos,10796.82,1
+2025-04-01,2025-04,Lava-louças,8,"Manufatura, frete e garantia",1067.84,1
+2025-04-01,2025-04,Lava-louças,9,DCM realizada,2532787.0,1
+2025-04-01,2025-04,Air treatment,1,DCM orçada,984934.79,1
+2025-04-01,2025-04,Air treatment,2,Volume,-87504.45,1
+2025-04-01,2025-04,Air treatment,3,Mix de produtos,-9686.44,1
+2025-04-01,2025-04,Air treatment,4,Preço e canal,-212926.38,1
+2025-04-01,2025-04,Air treatment,5,Câmbio,210199.92,1
+2025-04-01,2025-04,Air treatment,6,Commodities,-90913.51,1
+2025-04-01,2025-04,Air treatment,7,Inflação de insumos,-11037.92,1
+2025-04-01,2025-04,Air treatment,8,"Manufatura, frete e garantia",454.99,1
+2025-04-01,2025-04,Air treatment,9,DCM realizada,783521.0,1
+2025-04-01,2025-04,Peças de reposição,1,DCM orçada,2920145.34,1
+2025-04-01,2025-04,Peças de reposição,2,Volume,-34226.89,1
+2025-04-01,2025-04,Peças de reposição,3,Mix de produtos,57401.26,1
+2025-04-01,2025-04,Peças de reposição,4,Preço e canal,-51579.54,1
+2025-04-01,2025-04,Peças de reposição,5,Câmbio,49399.25,1
+2025-04-01,2025-04,Peças de reposição,6,Commodities,-30368.65,1
+2025-04-01,2025-04,Peças de reposição,7,Inflação de insumos,-354.88,1
+2025-04-01,2025-04,Peças de reposição,8,"Manufatura, frete e garantia",-4644.89,1
+2025-04-01,2025-04,Peças de reposição,9,DCM realizada,2905771.0,1
+2025-05-01,2025-05,Refrigeração,1,DCM orçada,103508779.07,1
+2025-05-01,2025-05,Refrigeração,2,Volume,1637540.5,1
+2025-05-01,2025-05,Refrigeração,3,Mix de produtos,-1539683.58,1
+2025-05-01,2025-05,Refrigeração,4,Preço e canal,-3963471.43,1
+2025-05-01,2025-05,Refrigeração,5,Câmbio,5042448.01,1
+2025-05-01,2025-05,Refrigeração,6,Commodities,-2754586.81,1
+2025-05-01,2025-05,Refrigeração,7,Inflação de insumos,-397018.52,1
+2025-05-01,2025-05,Refrigeração,8,"Manufatura, frete e garantia",-61009.24,1
+2025-05-01,2025-05,Refrigeração,9,DCM realizada,101472998.0,1
+2025-05-01,2025-05,Lavanderia,1,DCM orçada,27084060.66,1
+2025-05-01,2025-05,Lavanderia,2,Volume,-325218.81,1
+2025-05-01,2025-05,Lavanderia,3,Mix de produtos,-78855.36,1
+2025-05-01,2025-05,Lavanderia,4,Preço e canal,-1723840.9,1
+2025-05-01,2025-05,Lavanderia,5,Câmbio,3063193.98,1
+2025-05-01,2025-05,Lavanderia,6,Commodities,-1927496.25,1
+2025-05-01,2025-05,Lavanderia,7,Inflação de insumos,-240013.84,1
+2025-05-01,2025-05,Lavanderia,8,"Manufatura, frete e garantia",-38678.48,1
+2025-05-01,2025-05,Lavanderia,9,DCM realizada,25813151.0,1
+2025-05-01,2025-05,Cocção,1,DCM orçada,9136482.84,1
+2025-05-01,2025-05,Cocção,2,Volume,142011.21,1
+2025-05-01,2025-05,Cocção,3,Mix de produtos,-31922.61,1
+2025-05-01,2025-05,Cocção,4,Preço e canal,-547472.93,1
+2025-05-01,2025-05,Cocção,5,Câmbio,1419592.62,1
+2025-05-01,2025-05,Cocção,6,Commodities,-1233432.02,1
+2025-05-01,2025-05,Cocção,7,Inflação de insumos,-230247.4,1
+2025-05-01,2025-05,Cocção,8,"Manufatura, frete e garantia",-72672.7,1
+2025-05-01,2025-05,Cocção,9,DCM realizada,8582339.0,1
+2025-05-01,2025-05,Micro-ondas,1,DCM orçada,2727795.2,1
+2025-05-01,2025-05,Micro-ondas,2,Volume,24880.72,1
+2025-05-01,2025-05,Micro-ondas,3,Mix de produtos,-62477.81,1
+2025-05-01,2025-05,Micro-ondas,4,Preço e canal,-621274.65,1
+2025-05-01,2025-05,Micro-ondas,5,Câmbio,964218.27,1
+2025-05-01,2025-05,Micro-ondas,6,Commodities,-346583.03,1
+2025-05-01,2025-05,Micro-ondas,7,Inflação de insumos,-43850.88,1
+2025-05-01,2025-05,Micro-ondas,8,"Manufatura, frete e garantia",6656.18,1
+2025-05-01,2025-05,Micro-ondas,9,DCM realizada,2649364.0,1
+2025-05-01,2025-05,Lava-louças,1,DCM orçada,3175427.58,1
+2025-05-01,2025-05,Lava-louças,2,Volume,-134463.68,1
+2025-05-01,2025-05,Lava-louças,3,Mix de produtos,102985.74,1
+2025-05-01,2025-05,Lava-louças,4,Preço e canal,-354010.44,1
+2025-05-01,2025-05,Lava-louças,5,Câmbio,668425.92,1
+2025-05-01,2025-05,Lava-louças,6,Commodities,-327960.99,1
+2025-05-01,2025-05,Lava-louças,7,Inflação de insumos,-41619.29,1
+2025-05-01,2025-05,Lava-louças,8,"Manufatura, frete e garantia",-18134.84,1
+2025-05-01,2025-05,Lava-louças,9,DCM realizada,3070650.0,1
+2025-05-01,2025-05,Air treatment,1,DCM orçada,848778.45,1
+2025-05-01,2025-05,Air treatment,2,Volume,-52938.96,1
+2025-05-01,2025-05,Air treatment,3,Mix de produtos,15148.93,1
+2025-05-01,2025-05,Air treatment,4,Preço e canal,-279558.13,1
+2025-05-01,2025-05,Air treatment,5,Câmbio,393669.34,1
+2025-05-01,2025-05,Air treatment,6,Commodities,-188576.43,1
+2025-05-01,2025-05,Air treatment,7,Inflação de insumos,-15257.01,1
+2025-05-01,2025-05,Air treatment,8,"Manufatura, frete e garantia",6992.83,1
+2025-05-01,2025-05,Air treatment,9,DCM realizada,728259.0,1
+2025-05-01,2025-05,Peças de reposição,1,DCM orçada,3043404.77,1
+2025-05-01,2025-05,Peças de reposição,2,Volume,224761.51,1
+2025-05-01,2025-05,Peças de reposição,3,Mix de produtos,-80817.39,1
+2025-05-01,2025-05,Peças de reposição,4,Preço e canal,-146447.12,1
+2025-05-01,2025-05,Peças de reposição,5,Câmbio,108083.66,1
+2025-05-01,2025-05,Peças de reposição,6,Commodities,-52048.89,1
+2025-05-01,2025-05,Peças de reposição,7,Inflação de insumos,-7205.17,1
+2025-05-01,2025-05,Peças de reposição,8,"Manufatura, frete e garantia",-13909.37,1
+2025-05-01,2025-05,Peças de reposição,9,DCM realizada,3075822.0,1
+2025-06-01,2025-06,Refrigeração,1,DCM orçada,102672733.91,1
+2025-06-01,2025-06,Refrigeração,2,Volume,-1330302.63,1
+2025-06-01,2025-06,Refrigeração,3,Mix de produtos,717145.78,1
+2025-06-01,2025-06,Refrigeração,4,Preço e canal,-4389642.11,1
+2025-06-01,2025-06,Refrigeração,5,Câmbio,4610981.0,1
+2025-06-01,2025-06,Refrigeração,6,Commodities,-406818.32,1
+2025-06-01,2025-06,Refrigeração,7,Inflação de insumos,-397956.74,1
+2025-06-01,2025-06,Refrigeração,8,"Manufatura, frete e garantia",-241748.91,1
+2025-06-01,2025-06,Refrigeração,9,DCM realizada,101234392.0,1
+2025-06-01,2025-06,Lavanderia,1,DCM orçada,28133989.5,1
+2025-06-01,2025-06,Lavanderia,2,Volume,416618.02,1
+2025-06-01,2025-06,Lavanderia,3,Mix de produtos,-249768.08,1
+2025-06-01,2025-06,Lavanderia,4,Preço e canal,-2555182.82,1
+2025-06-01,2025-06,Lavanderia,5,Câmbio,3049694.97,1
+2025-06-01,2025-06,Lavanderia,6,Commodities,-336816.63,1
+2025-06-01,2025-06,Lavanderia,7,Inflação de insumos,-225236.67,1
+2025-06-01,2025-06,Lavanderia,8,"Manufatura, frete e garantia",-32205.29,1
+2025-06-01,2025-06,Lavanderia,9,DCM realizada,28201093.0,1
+2025-06-01,2025-06,Cocção,1,DCM orçada,8956548.25,1
+2025-06-01,2025-06,Cocção,2,Volume,-135823.65,1
+2025-06-01,2025-06,Cocção,3,Mix de produtos,-44556.37,1
+2025-06-01,2025-06,Cocção,4,Preço e canal,-911602.93,1
+2025-06-01,2025-06,Cocção,5,Câmbio,1250047.16,1
+2025-06-01,2025-06,Cocção,6,Commodities,-130271.2,1
+2025-06-01,2025-06,Cocção,7,Inflação de insumos,-246190.11,1
+2025-06-01,2025-06,Cocção,8,"Manufatura, frete e garantia",-34405.16,1
+2025-06-01,2025-06,Cocção,9,DCM realizada,8703746.0,1
+2025-06-01,2025-06,Micro-ondas,1,DCM orçada,2237208.17,1
+2025-06-01,2025-06,Micro-ondas,2,Volume,91939.89,1
+2025-06-01,2025-06,Micro-ondas,3,Mix de produtos,-12370.43,1
+2025-06-01,2025-06,Micro-ondas,4,Preço e canal,-724889.31,1
+2025-06-01,2025-06,Micro-ondas,5,Câmbio,809569.3,1
+2025-06-01,2025-06,Micro-ondas,6,Commodities,-78308.34,1
+2025-06-01,2025-06,Micro-ondas,7,Inflação de insumos,-45759.09,1
+2025-06-01,2025-06,Micro-ondas,8,"Manufatura, frete e garantia",36948.82,1
+2025-06-01,2025-06,Micro-ondas,9,DCM realizada,2314339.0,1
+2025-06-01,2025-06,Lava-louças,1,DCM orçada,2443037.5,1
+2025-06-01,2025-06,Lava-louças,2,Volume,4824.28,1
+2025-06-01,2025-06,Lava-louças,3,Mix de produtos,-38999.38,1
+2025-06-01,2025-06,Lava-louças,4,Preço e canal,-489821.93,1
+2025-06-01,2025-06,Lava-louças,5,Câmbio,515975.37,1
+2025-06-01,2025-06,Lava-louças,6,Commodities,-57498.36,1
+2025-06-01,2025-06,Lava-louças,7,Inflação de insumos,-37429.93,1
+2025-06-01,2025-06,Lava-louças,8,"Manufatura, frete e garantia",6452.44,1
+2025-06-01,2025-06,Lava-louças,9,DCM realizada,2346540.0,1
+2025-06-01,2025-06,Air treatment,1,DCM orçada,827318.07,1
+2025-06-01,2025-06,Air treatment,2,Volume,-118342.99,1
+2025-06-01,2025-06,Air treatment,3,Mix de produtos,41401.11,1
+2025-06-01,2025-06,Air treatment,4,Preço e canal,-272962.89,1
+2025-06-01,2025-06,Air treatment,5,Câmbio,350509.69,1
+2025-06-01,2025-06,Air treatment,6,Commodities,-24127.34,1
+2025-06-01,2025-06,Air treatment,7,Inflação de insumos,-9932.74,1
+2025-06-01,2025-06,Air treatment,8,"Manufatura, frete e garantia",6905.09,1
+2025-06-01,2025-06,Air treatment,9,DCM realizada,800768.0,1
+2025-06-01,2025-06,Peças de reposição,1,DCM orçada,2933979.85,1
+2025-06-01,2025-06,Peças de reposição,2,Volume,-82784.75,1
+2025-06-01,2025-06,Peças de reposição,3,Mix de produtos,-11176.8,1
+2025-06-01,2025-06,Peças de reposição,4,Preço e canal,-122286.63,1
+2025-06-01,2025-06,Peças de reposição,5,Câmbio,90537.51,1
+2025-06-01,2025-06,Peças de reposição,6,Commodities,-8165.99,1
+2025-06-01,2025-06,Peças de reposição,7,Inflação de insumos,-6807.41,1
+2025-06-01,2025-06,Peças de reposição,8,"Manufatura, frete e garantia",2376.21,1
+2025-06-01,2025-06,Peças de reposição,9,DCM realizada,2795672.0,1
+2025-07-01,2025-07,Refrigeração,1,DCM orçada,113461543.45,1
+2025-07-01,2025-07,Refrigeração,2,Volume,-6398939.96,1
+2025-07-01,2025-07,Refrigeração,3,Mix de produtos,418558.72,1
+2025-07-01,2025-07,Refrigeração,4,Preço e canal,-8958663.59,1
+2025-07-01,2025-07,Refrigeração,5,Câmbio,6280638.43,1
+2025-07-01,2025-07,Refrigeração,6,Commodities,2387512.41,1
+2025-07-01,2025-07,Refrigeração,7,Inflação de insumos,-482523.15,1
+2025-07-01,2025-07,Refrigeração,8,"Manufatura, frete e garantia",672009.68,1
+2025-07-01,2025-07,Refrigeração,9,DCM realizada,107380136.0,1
+2025-07-01,2025-07,Lavanderia,1,DCM orçada,30188773.55,1
+2025-07-01,2025-07,Lavanderia,2,Volume,-824690.1,1
+2025-07-01,2025-07,Lavanderia,3,Mix de produtos,-58135.95,1
+2025-07-01,2025-07,Lavanderia,4,Preço e canal,-5152421.61,1
+2025-07-01,2025-07,Lavanderia,5,Câmbio,4014520.91,1
+2025-07-01,2025-07,Lavanderia,6,Commodities,1533869.49,1
+2025-07-01,2025-07,Lavanderia,7,Inflação de insumos,-314643.51,1
+2025-07-01,2025-07,Lavanderia,8,"Manufatura, frete e garantia",379552.23,1
+2025-07-01,2025-07,Lavanderia,9,DCM realizada,29766825.0,1
+2025-07-01,2025-07,Cocção,1,DCM orçada,9381832.79,1
+2025-07-01,2025-07,Cocção,2,Volume,-832559.55,1
+2025-07-01,2025-07,Cocção,3,Mix de produtos,101449.78,1
+2025-07-01,2025-07,Cocção,4,Preço e canal,-1746787.48,1
+2025-07-01,2025-07,Cocção,5,Câmbio,1587688.14,1
+2025-07-01,2025-07,Cocção,6,Commodities,642607.07,1
+2025-07-01,2025-07,Cocção,7,Inflação de insumos,-277940.2,1
+2025-07-01,2025-07,Cocção,8,"Manufatura, frete e garantia",28299.44,1
+2025-07-01,2025-07,Cocção,9,DCM realizada,8884590.0,1
+2025-07-01,2025-07,Micro-ondas,1,DCM orçada,2344634.24,1
+2025-07-01,2025-07,Micro-ondas,2,Volume,-42378.39,1
+2025-07-01,2025-07,Micro-ondas,3,Mix de produtos,-40051.45,1
+2025-07-01,2025-07,Micro-ondas,4,Preço e canal,-1127391.67,1
+2025-07-01,2025-07,Micro-ondas,5,Câmbio,1059964.89,1
+2025-07-01,2025-07,Micro-ondas,6,Commodities,165628.0,1
+2025-07-01,2025-07,Micro-ondas,7,Inflação de insumos,-43929.36,1
+2025-07-01,2025-07,Micro-ondas,8,"Manufatura, frete e garantia",97247.73,1
+2025-07-01,2025-07,Micro-ondas,9,DCM realizada,2413724.0,1
+2025-07-01,2025-07,Lava-louças,1,DCM orçada,2517158.95,1
+2025-07-01,2025-07,Lava-louças,2,Volume,144066.4,1
+2025-07-01,2025-07,Lava-louças,3,Mix de produtos,41474.21,1
+2025-07-01,2025-07,Lava-louças,4,Preço e canal,-996082.39,1
+2025-07-01,2025-07,Lava-louças,5,Câmbio,762100.14,1
+2025-07-01,2025-07,Lava-louças,6,Commodities,220373.35,1
+2025-07-01,2025-07,Lava-louças,7,Inflação de insumos,-46423.42,1
+2025-07-01,2025-07,Lava-louças,8,"Manufatura, frete e garantia",77390.75,1
+2025-07-01,2025-07,Lava-louças,9,DCM realizada,2720058.0,1
+2025-07-01,2025-07,Air treatment,1,DCM orçada,1080797.16,1
+2025-07-01,2025-07,Air treatment,2,Volume,-209468.48,1
+2025-07-01,2025-07,Air treatment,3,Mix de produtos,22518.67,1
+2025-07-01,2025-07,Air treatment,4,Preço e canal,-588616.37,1
+2025-07-01,2025-07,Air treatment,5,Câmbio,569630.05,1
+2025-07-01,2025-07,Air treatment,6,Commodities,131090.58,1
+2025-07-01,2025-07,Air treatment,7,Inflação de insumos,-11037.71,1
+2025-07-01,2025-07,Air treatment,8,"Manufatura, frete e garantia",22665.09,1
+2025-07-01,2025-07,Air treatment,9,DCM realizada,1017579.0,1
+2025-07-01,2025-07,Peças de reposição,1,DCM orçada,3202326.08,1
+2025-07-01,2025-07,Peças de reposição,2,Volume,-80829.75,1
+2025-07-01,2025-07,Peças de reposição,3,Mix de produtos,-24365.07,1
+2025-07-01,2025-07,Peças de reposição,4,Preço e canal,-170891.11,1
+2025-07-01,2025-07,Peças de reposição,5,Câmbio,127961.92,1
+2025-07-01,2025-07,Peças de reposição,6,Commodities,43431.38,1
+2025-07-01,2025-07,Peças de reposição,7,Inflação de insumos,-6949.15,1
+2025-07-01,2025-07,Peças de reposição,8,"Manufatura, frete e garantia",9907.7,1
+2025-07-01,2025-07,Peças de reposição,9,DCM realizada,3100592.0,1
+2025-08-01,2025-08,Refrigeração,1,DCM orçada,109137588.48,1
+2025-08-01,2025-08,Refrigeração,2,Volume,-3894858.53,1
+2025-08-01,2025-08,Refrigeração,3,Mix de produtos,-225338.87,1
+2025-08-01,2025-08,Refrigeração,4,Preço e canal,-12209254.83,1
+2025-08-01,2025-08,Refrigeração,5,Câmbio,8138948.47,1
+2025-08-01,2025-08,Refrigeração,6,Commodities,2923557.02,1
+2025-08-01,2025-08,Refrigeração,7,Inflação de insumos,-328975.27,1
+2025-08-01,2025-08,Refrigeração,8,"Manufatura, frete e garantia",599819.54,1
+2025-08-01,2025-08,Refrigeração,9,DCM realizada,104141486.0,1
+2025-08-01,2025-08,Lavanderia,1,DCM orçada,26241224.81,1
+2025-08-01,2025-08,Lavanderia,2,Volume,-1325894.96,1
+2025-08-01,2025-08,Lavanderia,3,Mix de produtos,-173282.66,1
+2025-08-01,2025-08,Lavanderia,4,Preço e canal,-5794667.74,1
+2025-08-01,2025-08,Lavanderia,5,Câmbio,4472012.87,1
+2025-08-01,2025-08,Lavanderia,6,Commodities,1640237.61,1
+2025-08-01,2025-08,Lavanderia,7,Inflação de insumos,-205358.48,1
+2025-08-01,2025-08,Lavanderia,8,"Manufatura, frete e garantia",463644.54,1
+2025-08-01,2025-08,Lavanderia,9,DCM realizada,25317916.0,1
+2025-08-01,2025-08,Cocção,1,DCM orçada,8637218.4,1
+2025-08-01,2025-08,Cocção,2,Volume,-355618.74,1
+2025-08-01,2025-08,Cocção,3,Mix de produtos,-15557.95,1
+2025-08-01,2025-08,Cocção,4,Preço e canal,-2439160.7,1
+2025-08-01,2025-08,Cocção,5,Câmbio,2003965.05,1
+2025-08-01,2025-08,Cocção,6,Commodities,902207.81,1
+2025-08-01,2025-08,Cocção,7,Inflação de insumos,-209048.53,1
+2025-08-01,2025-08,Cocção,8,"Manufatura, frete e garantia",19002.66,1
+2025-08-01,2025-08,Cocção,9,DCM realizada,8543008.0,1
+2025-08-01,2025-08,Micro-ondas,1,DCM orçada,2246662.75,1
+2025-08-01,2025-08,Micro-ondas,2,Volume,-182768.66,1
+2025-08-01,2025-08,Micro-ondas,3,Mix de produtos,-9630.04,1
+2025-08-01,2025-08,Micro-ondas,4,Preço e canal,-1329308.01,1
+2025-08-01,2025-08,Micro-ondas,5,Câmbio,1230473.04,1
+2025-08-01,2025-08,Micro-ondas,6,Commodities,192463.42,1
+2025-08-01,2025-08,Micro-ondas,7,Inflação de insumos,-20841.32,1
+2025-08-01,2025-08,Micro-ondas,8,"Manufatura, frete e garantia",68621.82,1
+2025-08-01,2025-08,Micro-ondas,9,DCM realizada,2195673.0,1
+2025-08-01,2025-08,Lava-louças,1,DCM orçada,2394884.34,1
+2025-08-01,2025-08,Lava-louças,2,Volume,-227233.97,1
+2025-08-01,2025-08,Lava-louças,3,Mix de produtos,71844.72,1
+2025-08-01,2025-08,Lava-louças,4,Preço e canal,-935552.6,1
+2025-08-01,2025-08,Lava-louças,5,Câmbio,818024.21,1
+2025-08-01,2025-08,Lava-louças,6,Commodities,246090.51,1
+2025-08-01,2025-08,Lava-louças,7,Inflação de insumos,-23160.69,1
+2025-08-01,2025-08,Lava-louças,8,"Manufatura, frete e garantia",52089.48,1
+2025-08-01,2025-08,Lava-louças,9,DCM realizada,2396986.0,1
+2025-08-01,2025-08,Air treatment,1,DCM orçada,1490052.6,1
+2025-08-01,2025-08,Air treatment,2,Volume,-326002.56,1
+2025-08-01,2025-08,Air treatment,3,Mix de produtos,4466.75,1
+2025-08-01,2025-08,Air treatment,4,Preço e canal,-993200.25,1
+2025-08-01,2025-08,Air treatment,5,Câmbio,998346.27,1
+2025-08-01,2025-08,Air treatment,6,Commodities,71456.02,1
+2025-08-01,2025-08,Air treatment,7,Inflação de insumos,-4974.48,1
+2025-08-01,2025-08,Air treatment,8,"Manufatura, frete e garantia",39818.65,1
+2025-08-01,2025-08,Air treatment,9,DCM realizada,1279963.0,1
+2025-08-01,2025-08,Peças de reposição,1,DCM orçada,2974468.42,1
+2025-08-01,2025-08,Peças de reposição,2,Volume,-203108.29,1
+2025-08-01,2025-08,Peças de reposição,3,Mix de produtos,-16369.11,1
+2025-08-01,2025-08,Peças de reposição,4,Preço e canal,-208505.52,1
+2025-08-01,2025-08,Peças de reposição,5,Câmbio,150250.98,1
+2025-08-01,2025-08,Peças de reposição,6,Commodities,42127.89,1
+2025-08-01,2025-08,Peças de reposição,7,Inflação de insumos,-5817.18,1
+2025-08-01,2025-08,Peças de reposição,8,"Manufatura, frete e garantia",3394.8,1
+2025-08-01,2025-08,Peças de reposição,9,DCM realizada,2736442.0,1
+2025-09-01,2025-09,Refrigeração,1,DCM orçada,118151475.49,1
+2025-09-01,2025-09,Refrigeração,2,Volume,-384196.39,1
+2025-09-01,2025-09,Refrigeração,3,Mix de produtos,-1556520.89,1
+2025-09-01,2025-09,Refrigeração,4,Preço e canal,-17341499.16,1
+2025-09-01,2025-09,Refrigeração,5,Câmbio,11937698.54,1
+2025-09-01,2025-09,Refrigeração,6,Commodities,4279671.05,1
+2025-09-01,2025-09,Refrigeração,7,Inflação de insumos,-404455.91,1
+2025-09-01,2025-09,Refrigeração,8,"Manufatura, frete e garantia",727759.28,1
+2025-09-01,2025-09,Refrigeração,9,DCM realizada,115409932.0,1
+2025-09-01,2025-09,Lavanderia,1,DCM orçada,26426004.26,1
+2025-09-01,2025-09,Lavanderia,2,Volume,-791353.85,1
+2025-09-01,2025-09,Lavanderia,3,Mix de produtos,11287.44,1
+2025-09-01,2025-09,Lavanderia,4,Preço e canal,-8394893.81,1
+2025-09-01,2025-09,Lavanderia,5,Câmbio,6246910.17,1
+2025-09-01,2025-09,Lavanderia,6,Commodities,2235857.57,1
+2025-09-01,2025-09,Lavanderia,7,Inflação de insumos,-216907.7,1
+2025-09-01,2025-09,Lavanderia,8,"Manufatura, frete e garantia",494600.91,1
+2025-09-01,2025-09,Lavanderia,9,DCM realizada,26011505.0,1
+2025-09-01,2025-09,Cocção,1,DCM orçada,8720043.6,1
+2025-09-01,2025-09,Cocção,2,Volume,-137803.49,1
+2025-09-01,2025-09,Cocção,3,Mix de produtos,70594.0,1
+2025-09-01,2025-09,Cocção,4,Preço e canal,-3575839.17,1
+2025-09-01,2025-09,Cocção,5,Câmbio,2839859.76,1
+2025-09-01,2025-09,Cocção,6,Commodities,1075040.16,1
+2025-09-01,2025-09,Cocção,7,Inflação de insumos,-217765.16,1
+2025-09-01,2025-09,Cocção,8,"Manufatura, frete e garantia",185928.29,1
+2025-09-01,2025-09,Cocção,9,DCM realizada,8960058.0,1
+2025-09-01,2025-09,Micro-ondas,1,DCM orçada,2242342.38,1
+2025-09-01,2025-09,Micro-ondas,2,Volume,-120274.75,1
+2025-09-01,2025-09,Micro-ondas,3,Mix de produtos,-46554.92,1
+2025-09-01,2025-09,Micro-ondas,4,Preço e canal,-1786615.15,1
+2025-09-01,2025-09,Micro-ondas,5,Câmbio,1753894.01,1
+2025-09-01,2025-09,Micro-ondas,6,Commodities,279381.54,1
+2025-09-01,2025-09,Micro-ondas,7,Inflação de insumos,-37675.58,1
+2025-09-01,2025-09,Micro-ondas,8,"Manufatura, frete e garantia",90007.47,1
+2025-09-01,2025-09,Micro-ondas,9,DCM realizada,2374505.0,1
+2025-09-01,2025-09,Lava-louças,1,DCM orçada,2453910.08,1
+2025-09-01,2025-09,Lava-louças,2,Volume,120862.78,1
+2025-09-01,2025-09,Lava-louças,3,Mix de produtos,18780.24,1
+2025-09-01,2025-09,Lava-louças,4,Preço e canal,-1625971.12,1
+2025-09-01,2025-09,Lava-louças,5,Câmbio,1321242.97,1
+2025-09-01,2025-09,Lava-louças,6,Commodities,411919.52,1
+2025-09-01,2025-09,Lava-louças,7,Inflação de insumos,-36257.16,1
+2025-09-01,2025-09,Lava-louças,8,"Manufatura, frete e garantia",89563.68,1
+2025-09-01,2025-09,Lava-louças,9,DCM realizada,2754051.0,1
+2025-09-01,2025-09,Air treatment,1,DCM orçada,2173222.14,1
+2025-09-01,2025-09,Air treatment,2,Volume,-310959.23,1
+2025-09-01,2025-09,Air treatment,3,Mix de produtos,-19283.35,1
+2025-09-01,2025-09,Air treatment,4,Preço e canal,-1872892.57,1
+2025-09-01,2025-09,Air treatment,5,Câmbio,2036375.09,1
+2025-09-01,2025-09,Air treatment,6,Commodities,48166.27,1
+2025-09-01,2025-09,Air treatment,7,Inflação de insumos,-38826.22,1
+2025-09-01,2025-09,Air treatment,8,"Manufatura, frete e garantia",87020.87,1
+2025-09-01,2025-09,Air treatment,9,DCM realizada,2102823.0,1
+2025-09-01,2025-09,Peças de reposição,1,DCM orçada,3034833.46,1
+2025-09-01,2025-09,Peças de reposição,2,Volume,-160061.73,1
+2025-09-01,2025-09,Peças de reposição,3,Mix de produtos,4416.69,1
+2025-09-01,2025-09,Peças de reposição,4,Preço e canal,-266170.19,1
+2025-09-01,2025-09,Peças de reposição,5,Câmbio,207811.35,1
+2025-09-01,2025-09,Peças de reposição,6,Commodities,59278.11,1
+2025-09-01,2025-09,Peças de reposição,7,Inflação de insumos,-4968.36,1
+2025-09-01,2025-09,Peças de reposição,8,"Manufatura, frete e garantia",-2988.32,1
+2025-09-01,2025-09,Peças de reposição,9,DCM realizada,2872151.0,1
+2025-10-01,2025-10,Refrigeração,1,DCM orçada,139760931.21,1
+2025-10-01,2025-10,Refrigeração,2,Volume,-12351666.45,1
+2025-10-01,2025-10,Refrigeração,3,Mix de produtos,79274.97,1
+2025-10-01,2025-10,Refrigeração,4,Preço e canal,-22793217.55,1
+2025-10-01,2025-10,Refrigeração,5,Câmbio,13565947.63,1
+2025-10-01,2025-10,Refrigeração,6,Commodities,5602658.48,1
+2025-10-01,2025-10,Refrigeração,7,Inflação de insumos,18140.93,1
+2025-10-01,2025-10,Refrigeração,8,"Manufatura, frete e garantia",1169294.79,1
+2025-10-01,2025-10,Refrigeração,9,DCM realizada,125051364.0,1
+2025-10-01,2025-10,Lavanderia,1,DCM orçada,30220767.05,1
+2025-10-01,2025-10,Lavanderia,2,Volume,-1737612.65,1
+2025-10-01,2025-10,Lavanderia,3,Mix de produtos,-105045.95,1
+2025-10-01,2025-10,Lavanderia,4,Preço e canal,-10761768.35,1
+2025-10-01,2025-10,Lavanderia,5,Câmbio,7351031.2,1
+2025-10-01,2025-10,Lavanderia,6,Commodities,3006320.13,1
+2025-10-01,2025-10,Lavanderia,7,Inflação de insumos,12291.06,1
+2025-10-01,2025-10,Lavanderia,8,"Manufatura, frete e garantia",572836.51,1
+2025-10-01,2025-10,Lavanderia,9,DCM realizada,28558819.0,1
+2025-10-01,2025-10,Cocção,1,DCM orçada,9580822.33,1
+2025-10-01,2025-10,Cocção,2,Volume,-893896.93,1
+2025-10-01,2025-10,Cocção,3,Mix de produtos,69632.92,1
+2025-10-01,2025-10,Cocção,4,Preço e canal,-4366336.41,1
+2025-10-01,2025-10,Cocção,5,Câmbio,3150682.23,1
+2025-10-01,2025-10,Cocção,6,Commodities,1225367.49,1
+2025-10-01,2025-10,Cocção,7,Inflação de insumos,-43926.09,1
+2025-10-01,2025-10,Cocção,8,"Manufatura, frete e garantia",334599.46,1
+2025-10-01,2025-10,Cocção,9,DCM realizada,9056945.0,1
+2025-10-01,2025-10,Micro-ondas,1,DCM orçada,2432973.29,1
+2025-10-01,2025-10,Micro-ondas,2,Volume,-232653.53,1
+2025-10-01,2025-10,Micro-ondas,3,Mix de produtos,-11368.72,1
+2025-10-01,2025-10,Micro-ondas,4,Preço e canal,-2436154.21,1
+2025-10-01,2025-10,Micro-ondas,5,Câmbio,2125641.14,1
+2025-10-01,2025-10,Micro-ondas,6,Commodities,398746.35,1
+2025-10-01,2025-10,Micro-ondas,7,Inflação de insumos,32477.39,1
+2025-10-01,2025-10,Micro-ondas,8,"Manufatura, frete e garantia",133756.3,1
+2025-10-01,2025-10,Micro-ondas,9,DCM realizada,2443418.0,1
+2025-10-01,2025-10,Lava-louças,1,DCM orçada,2782851.23,1
+2025-10-01,2025-10,Lava-louças,2,Volume,-48210.66,1
+2025-10-01,2025-10,Lava-louças,3,Mix de produtos,2739.16,1
+2025-10-01,2025-10,Lava-louças,4,Preço e canal,-2164030.38,1
+2025-10-01,2025-10,Lava-louças,5,Câmbio,1575285.57,1
+2025-10-01,2025-10,Lava-louças,6,Commodities,569548.59,1
+2025-10-01,2025-10,Lava-louças,7,Inflação de insumos,13794.16,1
+2025-10-01,2025-10,Lava-louças,8,"Manufatura, frete e garantia",121299.33,1
+2025-10-01,2025-10,Lava-louças,9,DCM realizada,2853277.0,1
+2025-10-01,2025-10,Air treatment,1,DCM orçada,2749511.2,1
+2025-10-01,2025-10,Air treatment,2,Volume,-516855.13,1
+2025-10-01,2025-10,Air treatment,3,Mix de produtos,29087.76,1
+2025-10-01,2025-10,Air treatment,4,Preço e canal,-2786132.85,1
+2025-10-01,2025-10,Air treatment,5,Câmbio,2674797.7,1
+2025-10-01,2025-10,Air treatment,6,Commodities,106420.4,1
+2025-10-01,2025-10,Air treatment,7,Inflação de insumos,51198.7,1
+2025-10-01,2025-10,Air treatment,8,"Manufatura, frete e garantia",166501.21,1
+2025-10-01,2025-10,Air treatment,9,DCM realizada,2474529.0,1
+2025-10-01,2025-10,Peças de reposição,1,DCM orçada,3087982.37,1
+2025-10-01,2025-10,Peças de reposição,2,Volume,-134795.71,1
+2025-10-01,2025-10,Peças de reposição,3,Mix de produtos,31436.49,1
+2025-10-01,2025-10,Peças de reposição,4,Preço e canal,-362416.01,1
+2025-10-01,2025-10,Peças de reposição,5,Câmbio,215912.37,1
+2025-10-01,2025-10,Peças de reposição,6,Commodities,73674.1,1
+2025-10-01,2025-10,Peças de reposição,7,Inflação de insumos,-608.67,1
+2025-10-01,2025-10,Peças de reposição,8,"Manufatura, frete e garantia",20459.06,1
+2025-10-01,2025-10,Peças de reposição,9,DCM realizada,2931644.0,1
+2025-11-01,2025-11,Refrigeração,1,DCM orçada,136472661.85,1
+2025-11-01,2025-11,Refrigeração,2,Volume,-5692483.48,1
+2025-11-01,2025-11,Refrigeração,3,Mix de produtos,-1036439.77,1
+2025-11-01,2025-11,Refrigeração,4,Preço e canal,-29748796.99,1
+2025-11-01,2025-11,Refrigeração,5,Câmbio,17710594.7,1
+2025-11-01,2025-11,Refrigeração,6,Commodities,6034870.78,1
+2025-11-01,2025-11,Refrigeração,7,Inflação de insumos,44586.76,1
+2025-11-01,2025-11,Refrigeração,8,"Manufatura, frete e garantia",2307660.16,1
+2025-11-01,2025-11,Refrigeração,9,DCM realizada,126092654.0,1
+2025-11-01,2025-11,Lavanderia,1,DCM orçada,28771059.86,1
+2025-11-01,2025-11,Lavanderia,2,Volume,-265555.56,1
+2025-11-01,2025-11,Lavanderia,3,Mix de produtos,-11129.1,1
+2025-11-01,2025-11,Lavanderia,4,Preço e canal,-14220143.89,1
+2025-11-01,2025-11,Lavanderia,5,Câmbio,9524968.84,1
+2025-11-01,2025-11,Lavanderia,6,Commodities,3218094.44,1
+2025-11-01,2025-11,Lavanderia,7,Inflação de insumos,29466.63,1
+2025-11-01,2025-11,Lavanderia,8,"Manufatura, frete e garantia",999243.77,1
+2025-11-01,2025-11,Lavanderia,9,DCM realizada,28046005.0,1
+2025-11-01,2025-11,Cocção,1,DCM orçada,9171138.82,1
+2025-11-01,2025-11,Cocção,2,Volume,-593727.78,1
+2025-11-01,2025-11,Cocção,3,Mix de produtos,96925.53,1
+2025-11-01,2025-11,Cocção,4,Preço e canal,-5627915.94,1
+2025-11-01,2025-11,Cocção,5,Câmbio,3911961.55,1
+2025-11-01,2025-11,Cocção,6,Commodities,1312303.6,1
+2025-11-01,2025-11,Cocção,7,Inflação de insumos,-225.35,1
+2025-11-01,2025-11,Cocção,8,"Manufatura, frete e garantia",400485.56,1
+2025-11-01,2025-11,Cocção,9,DCM realizada,8670946.0,1
+2025-11-01,2025-11,Micro-ondas,1,DCM orçada,2148128.18,1
+2025-11-01,2025-11,Micro-ondas,2,Volume,-70637.31,1
+2025-11-01,2025-11,Micro-ondas,3,Mix de produtos,-15428.33,1
+2025-11-01,2025-11,Micro-ondas,4,Preço e canal,-3195471.99,1
+2025-11-01,2025-11,Micro-ondas,5,Câmbio,2787040.48,1
+2025-11-01,2025-11,Micro-ondas,6,Commodities,429899.71,1
+2025-11-01,2025-11,Micro-ondas,7,Inflação de insumos,12355.08,1
+2025-11-01,2025-11,Micro-ondas,8,"Manufatura, frete e garantia",218268.18,1
+2025-11-01,2025-11,Micro-ondas,9,DCM realizada,2314154.0,1
+2025-11-01,2025-11,Lava-louças,1,DCM orçada,2548948.22,1
+2025-11-01,2025-11,Lava-louças,2,Volume,100468.57,1
+2025-11-01,2025-11,Lava-louças,3,Mix de produtos,-4078.9,1
+2025-11-01,2025-11,Lava-louças,4,Preço e canal,-2765956.9,1
+2025-11-01,2025-11,Lava-louças,5,Câmbio,2036545.64,1
+2025-11-01,2025-11,Lava-louças,6,Commodities,615228.97,1
+2025-11-01,2025-11,Lava-louças,7,Inflação de insumos,7381.83,1
+2025-11-01,2025-11,Lava-louças,8,"Manufatura, frete e garantia",189138.56,1
+2025-11-01,2025-11,Lava-louças,9,DCM realizada,2727676.0,1
+2025-11-01,2025-11,Air treatment,1,DCM orçada,2787126.81,1
+2025-11-01,2025-11,Air treatment,2,Volume,-653495.8,1
+2025-11-01,2025-11,Air treatment,3,Mix de produtos,71786.66,1
+2025-11-01,2025-11,Air treatment,4,Preço e canal,-3220821.14,1
+2025-11-01,2025-11,Air treatment,5,Câmbio,3310650.18,1
+2025-11-01,2025-11,Air treatment,6,Commodities,10921.67,1
+2025-11-01,2025-11,Air treatment,7,Inflação de insumos,6654.97,1
+2025-11-01,2025-11,Air treatment,8,"Manufatura, frete e garantia",219868.65,1
+2025-11-01,2025-11,Air treatment,9,DCM realizada,2532692.0,1
+2025-11-01,2025-11,Peças de reposição,1,DCM orçada,2695898.96,1
+2025-11-01,2025-11,Peças de reposição,2,Volume,12018.23,1
+2025-11-01,2025-11,Peças de reposição,3,Mix de produtos,114347.01,1
+2025-11-01,2025-11,Peças de reposição,4,Preço e canal,-399578.49,1
+2025-11-01,2025-11,Peças de reposição,5,Câmbio,239320.27,1
+2025-11-01,2025-11,Peças de reposição,6,Commodities,65271.7,1
+2025-11-01,2025-11,Peças de reposição,7,Inflação de insumos,152.13,1
+2025-11-01,2025-11,Peças de reposição,8,"Manufatura, frete e garantia",19709.19,1
+2025-11-01,2025-11,Peças de reposição,9,DCM realizada,2747139.0,1
+2025-12-01,2025-12,Refrigeração,1,DCM orçada,115413475.18,1
+2025-12-01,2025-12,Refrigeração,2,Volume,-3142014.14,1
+2025-12-01,2025-12,Refrigeração,3,Mix de produtos,-3502341.24,1
+2025-12-01,2025-12,Refrigeração,4,Preço e canal,-24052909.62,1
+2025-12-01,2025-12,Refrigeração,5,Câmbio,14184847.99,1
+2025-12-01,2025-12,Refrigeração,6,Commodities,4220763.81,1
+2025-12-01,2025-12,Refrigeração,7,Inflação de insumos,70763.83,1
+2025-12-01,2025-12,Refrigeração,8,"Manufatura, frete e garantia",1675821.19,1
+2025-12-01,2025-12,Refrigeração,9,DCM realizada,104868407.0,1
+2025-12-01,2025-12,Lavanderia,1,DCM orçada,26106503.25,1
+2025-12-01,2025-12,Lavanderia,2,Volume,-1534366.41,1
+2025-12-01,2025-12,Lavanderia,3,Mix de produtos,-294559.44,1
+2025-12-01,2025-12,Lavanderia,4,Preço e canal,-10677465.65,1
+2025-12-01,2025-12,Lavanderia,5,Câmbio,7347572.95,1
+2025-12-01,2025-12,Lavanderia,6,Commodities,2074465.38,1
+2025-12-01,2025-12,Lavanderia,7,Inflação de insumos,40598.8,1
+2025-12-01,2025-12,Lavanderia,8,"Manufatura, frete e garantia",706371.12,1
+2025-12-01,2025-12,Lavanderia,9,DCM realizada,23769120.0,1
+2025-12-01,2025-12,Cocção,1,DCM orçada,8393519.96,1
+2025-12-01,2025-12,Cocção,2,Volume,-680700.94,1
+2025-12-01,2025-12,Cocção,3,Mix de produtos,98834.74,1
+2025-12-01,2025-12,Cocção,4,Preço e canal,-4148964.7,1
+2025-12-01,2025-12,Cocção,5,Câmbio,3016122.15,1
+2025-12-01,2025-12,Cocção,6,Commodities,791903.88,1
+2025-12-01,2025-12,Cocção,7,Inflação de insumos,37785.58,1
+2025-12-01,2025-12,Cocção,8,"Manufatura, frete e garantia",292587.34,1
+2025-12-01,2025-12,Cocção,9,DCM realizada,7801088.0,1
+2025-12-01,2025-12,Micro-ondas,1,DCM orçada,2333702.51,1
+2025-12-01,2025-12,Micro-ondas,2,Volume,-68832.55,1
+2025-12-01,2025-12,Micro-ondas,3,Mix de produtos,29907.8,1
+2025-12-01,2025-12,Micro-ondas,4,Preço e canal,-2573604.87,1
+2025-12-01,2025-12,Micro-ondas,5,Câmbio,2142830.04,1
+2025-12-01,2025-12,Micro-ondas,6,Commodities,253627.97,1
+2025-12-01,2025-12,Micro-ondas,7,Inflação de insumos,16058.02,1
+2025-12-01,2025-12,Micro-ondas,8,"Manufatura, frete e garantia",172543.07,1
+2025-12-01,2025-12,Micro-ondas,9,DCM realizada,2306232.0,1
+2025-12-01,2025-12,Lava-louças,1,DCM orçada,2523044.63,1
+2025-12-01,2025-12,Lava-louças,2,Volume,125855.85,1
+2025-12-01,2025-12,Lava-louças,3,Mix de produtos,-41129.9,1
+2025-12-01,2025-12,Lava-louças,4,Preço e canal,-2149810.63,1
+2025-12-01,2025-12,Lava-louças,5,Câmbio,1542179.03,1
+2025-12-01,2025-12,Lava-louças,6,Commodities,417352.75,1
+2025-12-01,2025-12,Lava-louças,7,Inflação de insumos,6880.35,1
+2025-12-01,2025-12,Lava-louças,8,"Manufatura, frete e garantia",143124.91,1
+2025-12-01,2025-12,Lava-louças,9,DCM realizada,2567497.0,1
+2025-12-01,2025-12,Air treatment,1,DCM orçada,2983155.48,1
+2025-12-01,2025-12,Air treatment,2,Volume,-665741.98,1
+2025-12-01,2025-12,Air treatment,3,Mix de produtos,-42335.5,1
+2025-12-01,2025-12,Air treatment,4,Preço e canal,-2646313.74,1
+2025-12-01,2025-12,Air treatment,5,Câmbio,2700601.14,1
+2025-12-01,2025-12,Air treatment,6,Commodities,-319082.3,1
+2025-12-01,2025-12,Air treatment,7,Inflação de insumos,42147.86,1
+2025-12-01,2025-12,Air treatment,8,"Manufatura, frete e garantia",166503.04,1
+2025-12-01,2025-12,Air treatment,9,DCM realizada,2218934.0,1
+2025-12-01,2025-12,Peças de reposição,1,DCM orçada,2734594.69,1
+2025-12-01,2025-12,Peças de reposição,2,Volume,-19081.07,1
+2025-12-01,2025-12,Peças de reposição,3,Mix de produtos,-57203.95,1
+2025-12-01,2025-12,Peças de reposição,4,Preço e canal,-405254.01,1
+2025-12-01,2025-12,Peças de reposição,5,Câmbio,236533.41,1
+2025-12-01,2025-12,Peças de reposição,6,Commodities,51509.74,1
+2025-12-01,2025-12,Peças de reposição,7,Inflação de insumos,980.83,1
+2025-12-01,2025-12,Peças de reposição,8,"Manufatura, frete e garantia",20745.35,1
+2025-12-01,2025-12,Peças de reposição,9,DCM realizada,2562825.0,1
+2026-01-01,2026-01,Refrigeração,1,DCM orçada,109178488.63,1
+2026-01-01,2026-01,Refrigeração,2,Volume,-295730.63,1
+2026-01-01,2026-01,Refrigeração,3,Mix de produtos,-2570609.11,1
+2026-01-01,2026-01,Refrigeração,4,Preço e canal,-4394214.16,1
+2026-01-01,2026-01,Refrigeração,5,Câmbio,11432.87,1
+2026-01-01,2026-01,Refrigeração,6,Commodities,110.3,1
+2026-01-01,2026-01,Refrigeração,7,Inflação de insumos,24039.07,1
+2026-01-01,2026-01,Refrigeração,8,"Manufatura, frete e garantia",163317.02,1
+2026-01-01,2026-01,Refrigeração,9,DCM realizada,102116834.0,1
+2026-01-01,2026-01,Lavanderia,1,DCM orçada,25168337.53,1
+2026-01-01,2026-01,Lavanderia,2,Volume,-75957.68,1
+2026-01-01,2026-01,Lavanderia,3,Mix de produtos,-75376.89,1
+2026-01-01,2026-01,Lavanderia,4,Preço e canal,-1647950.3,1
+2026-01-01,2026-01,Lavanderia,5,Câmbio,6258.52,1
+2026-01-01,2026-01,Lavanderia,6,Commodities,-614.34,1
+2026-01-01,2026-01,Lavanderia,7,Inflação de insumos,-51.42,1
+2026-01-01,2026-01,Lavanderia,8,"Manufatura, frete e garantia",220564.6,1
+2026-01-01,2026-01,Lavanderia,9,DCM realizada,23595210.0,1
+2026-01-01,2026-01,Cocção,1,DCM orçada,7695505.35,1
+2026-01-01,2026-01,Cocção,2,Volume,-453912.25,1
+2026-01-01,2026-01,Cocção,3,Mix de produtos,108013.72,1
+2026-01-01,2026-01,Cocção,4,Preço e canal,-964620.44,1
+2026-01-01,2026-01,Cocção,5,Câmbio,2433.92,1
+2026-01-01,2026-01,Cocção,6,Commodities,-850.24,1
+2026-01-01,2026-01,Cocção,7,Inflação de insumos,2737.13,1
+2026-01-01,2026-01,Cocção,8,"Manufatura, frete e garantia",2790.82,1
+2026-01-01,2026-01,Cocção,9,DCM realizada,6392098.0,1
+2026-01-01,2026-01,Micro-ondas,1,DCM orçada,2010550.12,1
+2026-01-01,2026-01,Micro-ondas,2,Volume,-130190.98,1
+2026-01-01,2026-01,Micro-ondas,3,Mix de produtos,-20029.87,1
+2026-01-01,2026-01,Micro-ondas,4,Preço e canal,-284653.14,1
+2026-01-01,2026-01,Micro-ondas,5,Câmbio,1569.89,1
+2026-01-01,2026-01,Micro-ondas,6,Commodities,-230.07,1
+2026-01-01,2026-01,Micro-ondas,7,Inflação de insumos,1388.68,1
+2026-01-01,2026-01,Micro-ondas,8,"Manufatura, frete e garantia",-5631.63,1
+2026-01-01,2026-01,Micro-ondas,9,DCM realizada,1572773.0,1
+2026-01-01,2026-01,Lava-louças,1,DCM orçada,2277484.54,1
+2026-01-01,2026-01,Lava-louças,2,Volume,-32735.87,1
+2026-01-01,2026-01,Lava-louças,3,Mix de produtos,-34737.29,1
+2026-01-01,2026-01,Lava-louças,4,Preço e canal,-240527.66,1
+2026-01-01,2026-01,Lava-louças,5,Câmbio,1144.13,1
+2026-01-01,2026-01,Lava-louças,6,Commodities,-13.71,1
+2026-01-01,2026-01,Lava-louças,7,Inflação de insumos,2042.9,1
+2026-01-01,2026-01,Lava-louças,8,"Manufatura, frete e garantia",959.97,1
+2026-01-01,2026-01,Lava-louças,9,DCM realizada,1973617.0,1
+2026-01-01,2026-01,Air treatment,1,DCM orçada,2065257.16,1
+2026-01-01,2026-01,Air treatment,2,Volume,-464997.02,1
+2026-01-01,2026-01,Air treatment,3,Mix de produtos,12076.73,1
+2026-01-01,2026-01,Air treatment,4,Preço e canal,-455779.67,1
+2026-01-01,2026-01,Air treatment,5,Câmbio,1602.47,1
+2026-01-01,2026-01,Air treatment,6,Commodities,-901.14,1
+2026-01-01,2026-01,Air treatment,7,Inflação de insumos,-1365.86,1
+2026-01-01,2026-01,Air treatment,8,"Manufatura, frete e garantia",-2638.67,1
+2026-01-01,2026-01,Air treatment,9,DCM realizada,1153254.0,1
+2026-01-01,2026-01,Peças de reposição,1,DCM orçada,3198414.94,1
+2026-01-01,2026-01,Peças de reposição,2,Volume,-299540.66,1
+2026-01-01,2026-01,Peças de reposição,3,Mix de produtos,132090.57,1
+2026-01-01,2026-01,Peças de reposição,4,Preço e canal,-63200.61,1
+2026-01-01,2026-01,Peças de reposição,5,Câmbio,221.02,1
+2026-01-01,2026-01,Peças de reposição,6,Commodities,-12.26,1
+2026-01-01,2026-01,Peças de reposição,7,Inflação de insumos,-300.35,1
+2026-01-01,2026-01,Peças de reposição,8,"Manufatura, frete e garantia",4802.35,1
+2026-01-01,2026-01,Peças de reposição,9,DCM realizada,2972475.0,1
+2026-02-01,2026-02,Refrigeração,1,DCM orçada,98523790.79,1
+2026-02-01,2026-02,Refrigeração,2,Volume,-7942472.21,1
+2026-02-01,2026-02,Refrigeração,3,Mix de produtos,-727146.39,1
+2026-02-01,2026-02,Refrigeração,4,Preço e canal,-9013003.42,1
+2026-02-01,2026-02,Refrigeração,5,Câmbio,934110.23,1
+2026-02-01,2026-02,Refrigeração,6,Commodities,117550.03,1
+2026-02-01,2026-02,Refrigeração,7,Inflação de insumos,33355.0,1
+2026-02-01,2026-02,Refrigeração,8,"Manufatura, frete e garantia",49120.98,1
+2026-02-01,2026-02,Refrigeração,9,DCM realizada,81975305.0,1
+2026-02-01,2026-02,Lavanderia,1,DCM orçada,22753213.3,1
+2026-02-01,2026-02,Lavanderia,2,Volume,-1525112.62,1
+2026-02-01,2026-02,Lavanderia,3,Mix de produtos,-12627.78,1
+2026-02-01,2026-02,Lavanderia,4,Preço e canal,-3785190.29,1
+2026-02-01,2026-02,Lavanderia,5,Câmbio,521740.03,1
+2026-02-01,2026-02,Lavanderia,6,Commodities,-37343.36,1
+2026-02-01,2026-02,Lavanderia,7,Inflação de insumos,10220.82,1
+2026-02-01,2026-02,Lavanderia,8,"Manufatura, frete e garantia",66224.9,1
+2026-02-01,2026-02,Lavanderia,9,DCM realizada,17991125.0,1
+2026-02-01,2026-02,Cocção,1,DCM orçada,7242122.9,1
+2026-02-01,2026-02,Cocção,2,Volume,-820700.99,1
+2026-02-01,2026-02,Cocção,3,Mix de produtos,293742.75,1
+2026-02-01,2026-02,Cocção,4,Preço e canal,-1806753.68,1
+2026-02-01,2026-02,Cocção,5,Câmbio,220983.49,1
+2026-02-01,2026-02,Cocção,6,Commodities,-128650.35,1
+2026-02-01,2026-02,Cocção,7,Inflação de insumos,7287.83,1
+2026-02-01,2026-02,Cocção,8,"Manufatura, frete e garantia",38823.05,1
+2026-02-01,2026-02,Cocção,9,DCM realizada,5046855.0,1
+2026-02-01,2026-02,Micro-ondas,1,DCM orçada,1894843.38,1
+2026-02-01,2026-02,Micro-ondas,2,Volume,-186750.13,1
+2026-02-01,2026-02,Micro-ondas,3,Mix de produtos,-31059.64,1
+2026-02-01,2026-02,Micro-ondas,4,Preço e canal,-643763.29,1
+2026-02-01,2026-02,Micro-ondas,5,Câmbio,138766.95,1
+2026-02-01,2026-02,Micro-ondas,6,Commodities,-28850.14,1
+2026-02-01,2026-02,Micro-ondas,7,Inflação de insumos,1933.03,1
+2026-02-01,2026-02,Micro-ondas,8,"Manufatura, frete e garantia",-2360.17,1
+2026-02-01,2026-02,Micro-ondas,9,DCM realizada,1142760.0,1
+2026-02-01,2026-02,Lava-louças,1,DCM orçada,2144939.35,1
+2026-02-01,2026-02,Lava-louças,2,Volume,-174428.8,1
+2026-02-01,2026-02,Lava-louças,3,Mix de produtos,49481.05,1
+2026-02-01,2026-02,Lava-louças,4,Preço e canal,-539154.01,1
+2026-02-01,2026-02,Lava-louças,5,Câmbio,102586.26,1
+2026-02-01,2026-02,Lava-louças,6,Commodities,7096.47,1
+2026-02-01,2026-02,Lava-louças,7,Inflação de insumos,6690.78,1
+2026-02-01,2026-02,Lava-louças,8,"Manufatura, frete e garantia",-1976.1,1
+2026-02-01,2026-02,Lava-louças,9,DCM realizada,1595235.0,1
+2026-02-01,2026-02,Air treatment,1,DCM orçada,1518583.5,1
+2026-02-01,2026-02,Air treatment,2,Volume,-331658.89,1
+2026-02-01,2026-02,Air treatment,3,Mix de produtos,65182.26,1
+2026-02-01,2026-02,Air treatment,4,Preço e canal,-672032.43,1
+2026-02-01,2026-02,Air treatment,5,Câmbio,119420.06,1
+2026-02-01,2026-02,Air treatment,6,Commodities,-110932.88,1
+2026-02-01,2026-02,Air treatment,7,Inflação de insumos,4176.81,1
+2026-02-01,2026-02,Air treatment,8,"Manufatura, frete e garantia",-9759.44,1
+2026-02-01,2026-02,Air treatment,9,DCM realizada,582979.0,1
+2026-02-01,2026-02,Peças de reposição,1,DCM orçada,2846902.77,1
+2026-02-01,2026-02,Peças de reposição,2,Volume,-17373.47,1
+2026-02-01,2026-02,Peças de reposição,3,Mix de produtos,-131025.44,1
+2026-02-01,2026-02,Peças de reposição,4,Preço e canal,-201901.71,1
+2026-02-01,2026-02,Peças de reposição,5,Câmbio,19523.89,1
+2026-02-01,2026-02,Peças de reposição,6,Commodities,298.65,1
+2026-02-01,2026-02,Peças de reposição,7,Inflação de insumos,689.19,1
+2026-02-01,2026-02,Peças de reposição,8,"Manufatura, frete e garantia",2259.12,1
+2026-02-01,2026-02,Peças de reposição,9,DCM realizada,2519373.0,1
+2026-03-01,2026-03,Refrigeração,1,DCM orçada,113037847.34,1
+2026-03-01,2026-03,Refrigeração,2,Volume,-3997626.89,1
+2026-03-01,2026-03,Refrigeração,3,Mix de produtos,960540.16,1
+2026-03-01,2026-03,Refrigeração,4,Preço e canal,-12498552.89,1
+2026-03-01,2026-03,Refrigeração,5,Câmbio,1337598.21,1
+2026-03-01,2026-03,Refrigeração,6,Commodities,-480422.39,1
+2026-03-01,2026-03,Refrigeração,7,Inflação de insumos,48216.77,1
+2026-03-01,2026-03,Refrigeração,8,"Manufatura, frete e garantia",-337437.31,1
+2026-03-01,2026-03,Refrigeração,9,DCM realizada,98070163.0,1
+2026-03-01,2026-03,Lavanderia,1,DCM orçada,27215451.4,1
+2026-03-01,2026-03,Lavanderia,2,Volume,-1802060.41,1
+2026-03-01,2026-03,Lavanderia,3,Mix de produtos,193299.47,1
+2026-03-01,2026-03,Lavanderia,4,Preço e canal,-4929790.46,1
+2026-03-01,2026-03,Lavanderia,5,Câmbio,741052.5,1
+2026-03-01,2026-03,Lavanderia,6,Commodities,-604098.09,1
+2026-03-01,2026-03,Lavanderia,7,Inflação de insumos,19311.97,1
+2026-03-01,2026-03,Lavanderia,8,"Manufatura, frete e garantia",67459.62,1
+2026-03-01,2026-03,Lavanderia,9,DCM realizada,20900626.0,1
+2026-03-01,2026-03,Cocção,1,DCM orçada,8957430.85,1
+2026-03-01,2026-03,Cocção,2,Volume,-176495.39,1
+2026-03-01,2026-03,Cocção,3,Mix de produtos,-26547.32,1
+2026-03-01,2026-03,Cocção,4,Preço e canal,-2204449.9,1
+2026-03-01,2026-03,Cocção,5,Câmbio,339018.28,1
+2026-03-01,2026-03,Cocção,6,Commodities,-608462.26,1
+2026-03-01,2026-03,Cocção,7,Inflação de insumos,9823.9,1
+2026-03-01,2026-03,Cocção,8,"Manufatura, frete e garantia",-27053.15,1
+2026-03-01,2026-03,Cocção,9,DCM realizada,6263265.0,1
+2026-03-01,2026-03,Micro-ondas,1,DCM orçada,2435654.8,1
+2026-03-01,2026-03,Micro-ondas,2,Volume,-79682.69,1
+2026-03-01,2026-03,Micro-ondas,3,Mix de produtos,5958.59,1
+2026-03-01,2026-03,Micro-ondas,4,Preço e canal,-1110898.4,1
+2026-03-01,2026-03,Micro-ondas,5,Câmbio,236403.95,1
+2026-03-01,2026-03,Micro-ondas,6,Commodities,-183802.42,1
+2026-03-01,2026-03,Micro-ondas,7,Inflação de insumos,18571.76,1
+2026-03-01,2026-03,Micro-ondas,8,"Manufatura, frete e garantia",17214.4,1
+2026-03-01,2026-03,Micro-ondas,9,DCM realizada,1339420.0,1
+2026-03-01,2026-03,Lava-louças,1,DCM orçada,2845051.13,1
+2026-03-01,2026-03,Lava-louças,2,Volume,-84137.16,1
+2026-03-01,2026-03,Lava-louças,3,Mix de produtos,-68289.56,1
+2026-03-01,2026-03,Lava-louças,4,Preço e canal,-959778.83,1
+2026-03-01,2026-03,Lava-louças,5,Câmbio,166686.81,1
+2026-03-01,2026-03,Lava-louças,6,Commodities,-47938.31,1
+2026-03-01,2026-03,Lava-louças,7,Inflação de insumos,13495.78,1
+2026-03-01,2026-03,Lava-louças,8,"Manufatura, frete e garantia",-6336.86,1
+2026-03-01,2026-03,Lava-louças,9,DCM realizada,1858753.0,1
+2026-03-01,2026-03,Air treatment,1,DCM orçada,1320602.42,1
+2026-03-01,2026-03,Air treatment,2,Volume,-138464.4,1
+2026-03-01,2026-03,Air treatment,3,Mix de produtos,-16154.73,1
+2026-03-01,2026-03,Air treatment,4,Preço e canal,-585761.71,1
+2026-03-01,2026-03,Air treatment,5,Câmbio,133107.24,1
+2026-03-01,2026-03,Air treatment,6,Commodities,-398554.24,1
+2026-03-01,2026-03,Air treatment,7,Inflação de insumos,4727.79,1
+2026-03-01,2026-03,Air treatment,8,"Manufatura, frete e garantia",5185.64,1
+2026-03-01,2026-03,Air treatment,9,DCM realizada,324688.0,1
+2026-03-01,2026-03,Peças de reposição,1,DCM orçada,3371106.72,1
+2026-03-01,2026-03,Peças de reposição,2,Volume,-310865.11,1
+2026-03-01,2026-03,Peças de reposição,3,Mix de produtos,150683.2,1
+2026-03-01,2026-03,Peças de reposição,4,Preço e canal,-277807.37,1
+2026-03-01,2026-03,Peças de reposição,5,Câmbio,27277.22,1
+2026-03-01,2026-03,Peças de reposição,6,Commodities,-18845.37,1
+2026-03-01,2026-03,Peças de reposição,7,Inflação de insumos,353.94,1
+2026-03-01,2026-03,Peças de reposição,8,"Manufatura, frete e garantia",-1305.23,1
+2026-03-01,2026-03,Peças de reposição,9,DCM realizada,2940598.0,1
+2026-04-01,2026-04,Refrigeração,1,DCM orçada,99778826.26,1
+2026-04-01,2026-04,Refrigeração,2,Volume,-545371.8,1
+2026-04-01,2026-04,Refrigeração,3,Mix de produtos,-1130241.96,1
+2026-04-01,2026-04,Refrigeração,4,Preço e canal,-13106072.24,1
+2026-04-01,2026-04,Refrigeração,5,Câmbio,5189341.62,1
+2026-04-01,2026-04,Refrigeração,6,Commodities,-1750214.09,1
+2026-04-01,2026-04,Refrigeração,7,Inflação de insumos,100980.6,1
+2026-04-01,2026-04,Refrigeração,8,"Manufatura, frete e garantia",-113413.39,1
+2026-04-01,2026-04,Refrigeração,9,DCM realizada,88423835.0,1
+2026-04-01,2026-04,Lavanderia,1,DCM orçada,24848878.88,1
+2026-04-01,2026-04,Lavanderia,2,Volume,-648191.98,1
+2026-04-01,2026-04,Lavanderia,3,Mix de produtos,158895.41,1
+2026-04-01,2026-04,Lavanderia,4,Preço e canal,-5917887.95,1
+2026-04-01,2026-04,Lavanderia,5,Câmbio,3097277.72,1
+2026-04-01,2026-04,Lavanderia,6,Commodities,-1349650.95,1
+2026-04-01,2026-04,Lavanderia,7,Inflação de insumos,90832.2,1
+2026-04-01,2026-04,Lavanderia,8,"Manufatura, frete e garantia",19264.67,1
+2026-04-01,2026-04,Lavanderia,9,DCM realizada,20299418.0,1
+2026-04-01,2026-04,Cocção,1,DCM orçada,8215897.01,1
+2026-04-01,2026-04,Cocção,2,Volume,-95329.07,1
+2026-04-01,2026-04,Cocção,3,Mix de produtos,68171.66,1
+2026-04-01,2026-04,Cocção,4,Preço e canal,-2834861.18,1
+2026-04-01,2026-04,Cocção,5,Câmbio,1415345.38,1
+2026-04-01,2026-04,Cocção,6,Commodities,-656371.9,1
+2026-04-01,2026-04,Cocção,7,Inflação de insumos,58303.05,1
+2026-04-01,2026-04,Cocção,8,"Manufatura, frete e garantia",-40967.94,1
+2026-04-01,2026-04,Cocção,9,DCM realizada,6130187.0,1
+2026-04-01,2026-04,Micro-ondas,1,DCM orçada,2435709.1,1
+2026-04-01,2026-04,Micro-ondas,2,Volume,132979.01,1
+2026-04-01,2026-04,Micro-ondas,3,Mix de produtos,-100702.82,1
+2026-04-01,2026-04,Micro-ondas,4,Preço e canal,-1666493.66,1
+2026-04-01,2026-04,Micro-ondas,5,Câmbio,1137757.11,1
+2026-04-01,2026-04,Micro-ondas,6,Commodities,-359704.19,1
+2026-04-01,2026-04,Micro-ondas,7,Inflação de insumos,41522.29,1
+2026-04-01,2026-04,Micro-ondas,8,"Manufatura, frete e garantia",43618.15,1
+2026-04-01,2026-04,Micro-ondas,9,DCM realizada,1664685.0,1
+2026-04-01,2026-04,Lava-louças,1,DCM orçada,2949779.43,1
+2026-04-01,2026-04,Lava-louças,2,Volume,-93173.43,1
+2026-04-01,2026-04,Lava-louças,3,Mix de produtos,66055.67,1
+2026-04-01,2026-04,Lava-louças,4,Preço e canal,-1353761.73,1
+2026-04-01,2026-04,Lava-louças,5,Câmbio,800692.95,1
+2026-04-01,2026-04,Lava-louças,6,Commodities,-203761.65,1
+2026-04-01,2026-04,Lava-louças,7,Inflação de insumos,21005.06,1
+2026-04-01,2026-04,Lava-louças,8,"Manufatura, frete e garantia",19886.69,1
+2026-04-01,2026-04,Lava-louças,9,DCM realizada,2206723.0,1
+2026-04-01,2026-04,Air treatment,1,DCM orçada,808027.93,1
+2026-04-01,2026-04,Air treatment,2,Volume,-199574.53,1
+2026-04-01,2026-04,Air treatment,3,Mix de produtos,-8079.83,1
+2026-04-01,2026-04,Air treatment,4,Preço e canal,-306457.02,1
+2026-04-01,2026-04,Air treatment,5,Câmbio,312425.13,1
+2026-04-01,2026-04,Air treatment,6,Commodities,-332752.04,1
+2026-04-01,2026-04,Air treatment,7,Inflação de insumos,10288.64,1
+2026-04-01,2026-04,Air treatment,8,"Manufatura, frete e garantia",-11693.29,1
+2026-04-01,2026-04,Air treatment,9,DCM realizada,272185.0,1
+2026-04-01,2026-04,Peças de reposição,1,DCM orçada,3074273.01,1
+2026-04-01,2026-04,Peças de reposição,2,Volume,-34083.44,1
+2026-04-01,2026-04,Peças de reposição,3,Mix de produtos,25569.05,1
+2026-04-01,2026-04,Peças de reposição,4,Preço e canal,-331010.76,1
+2026-04-01,2026-04,Peças de reposição,5,Câmbio,110991.42,1
+2026-04-01,2026-04,Peças de reposição,6,Commodities,-53291.56,1
+2026-04-01,2026-04,Peças de reposição,7,Inflação de insumos,958.46,1
+2026-04-01,2026-04,Peças de reposição,8,"Manufatura, frete e garantia",9994.83,1
+2026-04-01,2026-04,Peças de reposição,9,DCM realizada,2803401.0,1
+2026-05-01,2026-05,Refrigeração,1,DCM orçada,100889380.75,1
+2026-05-01,2026-05,Refrigeração,2,Volume,-564706.77,1
+2026-05-01,2026-05,Refrigeração,3,Mix de produtos,-406568.41,1
+2026-05-01,2026-05,Refrigeração,4,Preço e canal,-11403682.92,1
+2026-05-01,2026-05,Refrigeração,5,Câmbio,6323213.82,1
+2026-05-01,2026-05,Refrigeração,6,Commodities,-5037519.4,1
+2026-05-01,2026-05,Refrigeração,7,Inflação de insumos,-483878.19,1
+2026-05-01,2026-05,Refrigeração,8,"Manufatura, frete e garantia",-1029015.87,1
+2026-05-01,2026-05,Refrigeração,9,DCM realizada,88287223.0,1
+2026-05-01,2026-05,Lavanderia,1,DCM orçada,26549646.92,1
+2026-05-01,2026-05,Lavanderia,2,Volume,-1175677.08,1
+2026-05-01,2026-05,Lavanderia,3,Mix de produtos,-127411.36,1
+2026-05-01,2026-05,Lavanderia,4,Preço e canal,-4417012.09,1
+2026-05-01,2026-05,Lavanderia,5,Câmbio,3785425.82,1
+2026-05-01,2026-05,Lavanderia,6,Commodities,-3245223.88,1
+2026-05-01,2026-05,Lavanderia,7,Inflação de insumos,-279007.69,1
+2026-05-01,2026-05,Lavanderia,8,"Manufatura, frete e garantia",-473749.63,1
+2026-05-01,2026-05,Lavanderia,9,DCM realizada,20616991.0,1
+2026-05-01,2026-05,Cocção,1,DCM orçada,8980606.19,1
+2026-05-01,2026-05,Cocção,2,Volume,-272426.23,1
+2026-05-01,2026-05,Cocção,3,Mix de produtos,28492.1,1
+2026-05-01,2026-05,Cocção,4,Preço e canal,-2336845.8,1
+2026-05-01,2026-05,Cocção,5,Câmbio,1733397.78,1
+2026-05-01,2026-05,Cocção,6,Commodities,-1301843.4,1
+2026-05-01,2026-05,Cocção,7,Inflação de insumos,-209373.08,1
+2026-05-01,2026-05,Cocção,8,"Manufatura, frete e garantia",-239619.57,1
+2026-05-01,2026-05,Cocção,9,DCM realizada,6382388.0,1
+2026-05-01,2026-05,Micro-ondas,1,DCM orçada,2700420.67,1
+2026-05-01,2026-05,Micro-ondas,2,Volume,67280.86,1
+2026-05-01,2026-05,Micro-ondas,3,Mix de produtos,-155041.77,1
+2026-05-01,2026-05,Micro-ondas,4,Preço e canal,-1445339.47,1
+2026-05-01,2026-05,Micro-ondas,5,Câmbio,1223898.63,1
+2026-05-01,2026-05,Micro-ondas,6,Commodities,-589763.38,1
+2026-05-01,2026-05,Micro-ondas,7,Inflação de insumos,-34495.34,1
+2026-05-01,2026-05,Micro-ondas,8,"Manufatura, frete e garantia",-63083.19,1
+2026-05-01,2026-05,Micro-ondas,9,DCM realizada,1703877.0,1
+2026-05-01,2026-05,Lava-louças,1,DCM orçada,3177749.49,1
+2026-05-01,2026-05,Lava-louças,2,Volume,62057.56,1
+2026-05-01,2026-05,Lava-louças,3,Mix de produtos,21283.76,1
+2026-05-01,2026-05,Lava-louças,4,Preço e canal,-1202949.36,1
+2026-05-01,2026-05,Lava-louças,5,Câmbio,911113.17,1
+2026-05-01,2026-05,Lava-louças,6,Commodities,-572971.93,1
+2026-05-01,2026-05,Lava-louças,7,Inflação de insumos,-6718.47,1
+2026-05-01,2026-05,Lava-louças,8,"Manufatura, frete e garantia",-42445.23,1
+2026-05-01,2026-05,Lava-louças,9,DCM realizada,2347119.0,1
+2026-05-01,2026-05,Air treatment,1,DCM orçada,685415.09,1
+2026-05-01,2026-05,Air treatment,2,Volume,-186980.49,1
+2026-05-01,2026-05,Air treatment,3,Mix de produtos,-6629.65,1
+2026-05-01,2026-05,Air treatment,4,Preço e canal,-245672.65,1
+2026-05-01,2026-05,Air treatment,5,Câmbio,317861.34,1
+2026-05-01,2026-05,Air treatment,6,Commodities,-350441.39,1
+2026-05-01,2026-05,Air treatment,7,Inflação de insumos,-8428.89,1
+2026-05-01,2026-05,Air treatment,8,"Manufatura, frete e garantia",-31123.36,1
+2026-05-01,2026-05,Air treatment,9,DCM realizada,174000.0,1
+2026-05-01,2026-05,Peças de reposição,1,DCM orçada,3098366.76,1
+2026-05-01,2026-05,Peças de reposição,2,Volume,1214.63,1
+2026-05-01,2026-05,Peças de reposição,3,Mix de produtos,-11295.63,1
+2026-05-01,2026-05,Peças de reposição,4,Preço e canal,-296336.5,1
+2026-05-01,2026-05,Peças de reposição,5,Câmbio,137412.54,1
+2026-05-01,2026-05,Peças de reposição,6,Commodities,-120515.1,1
+2026-05-01,2026-05,Peças de reposição,7,Inflação de insumos,-10475.6,1
+2026-05-01,2026-05,Peças de reposição,8,"Manufatura, frete e garantia",-22251.1,1
+2026-05-01,2026-05,Peças de reposição,9,DCM realizada,2776120.0,1
+2026-06-01,2026-06,Refrigeração,1,DCM orçada,107005887.18,1
+2026-06-01,2026-06,Refrigeração,2,Volume,1067849.5,1
+2026-06-01,2026-06,Refrigeração,3,Mix de produtos,-323965.55,1
+2026-06-01,2026-06,Refrigeração,4,Preço e canal,-6408458.81,1
+2026-06-01,2026-06,Refrigeração,5,Câmbio,8504381.41,1
+2026-06-01,2026-06,Refrigeração,6,Commodities,-12593851.67,1
+2026-06-01,2026-06,Refrigeração,7,Inflação de insumos,-496252.25,1
+2026-06-01,2026-06,Refrigeração,8,"Manufatura, frete e garantia",-2967856.81,1
+2026-06-01,2026-06,Refrigeração,9,DCM realizada,93787733.0,1
+2026-06-01,2026-06,Lavanderia,1,DCM orçada,29336368.63,1
+2026-06-01,2026-06,Lavanderia,2,Volume,124971.36,1
+2026-06-01,2026-06,Lavanderia,3,Mix de produtos,-138550.4,1
+2026-06-01,2026-06,Lavanderia,4,Preço e canal,-1760982.14,1
+2026-06-01,2026-06,Lavanderia,5,Câmbio,5547945.74,1
+2026-06-01,2026-06,Lavanderia,6,Commodities,-8408018.7,1
+2026-06-01,2026-06,Lavanderia,7,Inflação de insumos,-323256.67,1
+2026-06-01,2026-06,Lavanderia,8,"Manufatura, frete e garantia",-1432590.82,1
+2026-06-01,2026-06,Lavanderia,9,DCM realizada,22945887.0,1
+2026-06-01,2026-06,Cocção,1,DCM orçada,9299670.44,1
+2026-06-01,2026-06,Cocção,2,Volume,-487888.14,1
+2026-06-01,2026-06,Cocção,3,Mix de produtos,244884.06,1
+2026-06-01,2026-06,Cocção,4,Preço e canal,-1254978.91,1
+2026-06-01,2026-06,Cocção,5,Câmbio,2250099.96,1
+2026-06-01,2026-06,Cocção,6,Commodities,-2799486.74,1
+2026-06-01,2026-06,Cocção,7,Inflação de insumos,-294697.79,1
+2026-06-01,2026-06,Cocção,8,"Manufatura, frete e garantia",-664451.87,1
+2026-06-01,2026-06,Cocção,9,DCM realizada,6293151.0,1
+2026-06-01,2026-06,Micro-ondas,1,DCM orçada,2332627.62,1
+2026-06-01,2026-06,Micro-ondas,2,Volume,-46656.28,1
+2026-06-01,2026-06,Micro-ondas,3,Mix de produtos,60692.84,1
+2026-06-01,2026-06,Micro-ondas,4,Preço e canal,-1083659.91,1
+2026-06-01,2026-06,Micro-ondas,5,Câmbio,1394299.3,1
+2026-06-01,2026-06,Micro-ondas,6,Commodities,-1094632.42,1
+2026-06-01,2026-06,Micro-ondas,7,Inflação de insumos,-31038.0,1
+2026-06-01,2026-06,Micro-ondas,8,"Manufatura, frete e garantia",-153565.15,1
+2026-06-01,2026-06,Micro-ondas,9,DCM realizada,1378068.0,1
+2026-06-01,2026-06,Lava-louças,1,DCM orçada,2580550.55,1
+2026-06-01,2026-06,Lava-louças,2,Volume,-103988.98,1
+2026-06-01,2026-06,Lava-louças,3,Mix de produtos,66216.84,1
+2026-06-01,2026-06,Lava-louças,4,Preço e canal,-490501.43,1
+2026-06-01,2026-06,Lava-louças,5,Câmbio,942964.36,1
+2026-06-01,2026-06,Lava-louças,6,Commodities,-1128709.29,1
+2026-06-01,2026-06,Lava-louças,7,Inflação de insumos,-39955.46,1
+2026-06-01,2026-06,Lava-louças,8,"Manufatura, frete e garantia",-155599.59,1
+2026-06-01,2026-06,Lava-louças,9,DCM realizada,1670977.0,1
+2026-06-01,2026-06,Air treatment,1,DCM orçada,701345.4,1
+2026-06-01,2026-06,Air treatment,2,Volume,-113443.72,1
+2026-06-01,2026-06,Air treatment,3,Mix de produtos,6416.17,1
+2026-06-01,2026-06,Air treatment,4,Preço e canal,-184915.07,1
+2026-06-01,2026-06,Air treatment,5,Câmbio,500050.17,1
+2026-06-01,2026-06,Air treatment,6,Commodities,-678556.68,1
+2026-06-01,2026-06,Air treatment,7,Inflação de insumos,-15337.43,1
+2026-06-01,2026-06,Air treatment,8,"Manufatura, frete e garantia",-54449.84,1
+2026-06-01,2026-06,Air treatment,9,DCM realizada,161109.0,1
+2026-06-01,2026-06,Peças de reposição,1,DCM orçada,3191542.31,1
+2026-06-01,2026-06,Peças de reposição,2,Volume,482902.53,1
+2026-06-01,2026-06,Peças de reposição,3,Mix de produtos,-66453.84,1
+2026-06-01,2026-06,Peças de reposição,4,Preço e canal,-252022.08,1
+2026-06-01,2026-06,Peças de reposição,5,Câmbio,203884.42,1
+2026-06-01,2026-06,Peças de reposição,6,Commodities,-306648.97,1
+2026-06-01,2026-06,Peças de reposição,7,Inflação de insumos,-9514.77,1
+2026-06-01,2026-06,Peças de reposição,8,"Manufatura, frete e garantia",-28286.61,1
+2026-06-01,2026-06,Peças de reposição,9,DCM realizada,3215403.0,1
+2026-07-01,2026-07,Refrigeração,1,DCM orçada,111405835.69,1
+2026-07-01,2026-07,Refrigeração,2,Volume,-1773277.32,1
+2026-07-01,2026-07,Refrigeração,3,Mix de produtos,921420.46,1
+2026-07-01,2026-07,Refrigeração,4,Preço e canal,-932583.01,1
+2026-07-01,2026-07,Refrigeração,5,Câmbio,13135725.46,1
+2026-07-01,2026-07,Refrigeração,6,Commodities,-22047967.84,1
+2026-07-01,2026-07,Refrigeração,7,Inflação de insumos,-1243268.33,1
+2026-07-01,2026-07,Refrigeração,8,"Manufatura, frete e garantia",-3031461.12,1
+2026-07-01,2026-07,Refrigeração,9,DCM realizada,96434424.0,1
+2026-07-01,2026-07,Lavanderia,1,DCM orçada,29735098.01,1
+2026-07-01,2026-07,Lavanderia,2,Volume,-78408.47,1
+2026-07-01,2026-07,Lavanderia,3,Mix de produtos,261996.71,1
+2026-07-01,2026-07,Lavanderia,4,Preço e canal,1738157.67,1
+2026-07-01,2026-07,Lavanderia,5,Câmbio,8359974.09,1
+2026-07-01,2026-07,Lavanderia,6,Commodities,-13941798.61,1
+2026-07-01,2026-07,Lavanderia,7,Inflação de insumos,-762814.03,1
+2026-07-01,2026-07,Lavanderia,8,"Manufatura, frete e garantia",-1674672.38,1
+2026-07-01,2026-07,Lavanderia,9,DCM realizada,23637533.0,1
+2026-07-01,2026-07,Cocção,1,DCM orçada,9226554.86,1
+2026-07-01,2026-07,Cocção,2,Volume,138073.85,1
+2026-07-01,2026-07,Cocção,3,Mix de produtos,-66511.81,1
+2026-07-01,2026-07,Cocção,4,Preço e canal,-867875.87,1
+2026-07-01,2026-07,Cocção,5,Câmbio,3476909.9,1
+2026-07-01,2026-07,Cocção,6,Commodities,-4043251.51,1
+2026-07-01,2026-07,Cocção,7,Inflação de insumos,-514396.06,1
+2026-07-01,2026-07,Cocção,8,"Manufatura, frete e garantia",-746634.38,1
+2026-07-01,2026-07,Cocção,9,DCM realizada,6602869.0,1
+2026-07-01,2026-07,Micro-ondas,1,DCM orçada,2323084.73,1
+2026-07-01,2026-07,Micro-ondas,2,Volume,30236.86,1
+2026-07-01,2026-07,Micro-ondas,3,Mix de produtos,-66765.8,1
+2026-07-01,2026-07,Micro-ondas,4,Preço e canal,-933685.79,1
+2026-07-01,2026-07,Micro-ondas,5,Câmbio,2138863.26,1
+2026-07-01,2026-07,Micro-ondas,6,Commodities,-1832282.75,1
+2026-07-01,2026-07,Micro-ondas,7,Inflação de insumos,-106582.82,1
+2026-07-01,2026-07,Micro-ondas,8,"Manufatura, frete e garantia",-175299.7,1
+2026-07-01,2026-07,Micro-ondas,9,DCM realizada,1377568.0,1
+2026-07-01,2026-07,Lava-louças,1,DCM orçada,2524581.7,1
+2026-07-01,2026-07,Lava-louças,2,Volume,80203.67,1
+2026-07-01,2026-07,Lava-louças,3,Mix de produtos,-11277.95,1
+2026-07-01,2026-07,Lava-louças,4,Preço e canal,-222729.77,1
+2026-07-01,2026-07,Lava-louças,5,Câmbio,1489645.52,1
+2026-07-01,2026-07,Lava-louças,6,Commodities,-2054375.14,1
+2026-07-01,2026-07,Lava-louças,7,Inflação de insumos,-162652.11,1
+2026-07-01,2026-07,Lava-louças,8,"Manufatura, frete e garantia",-177268.93,1
+2026-07-01,2026-07,Lava-louças,9,DCM realizada,1466127.0,1
+2026-07-01,2026-07,Air treatment,1,DCM orçada,868606.73,1
+2026-07-01,2026-07,Air treatment,2,Volume,-249453.2,1
+2026-07-01,2026-07,Air treatment,3,Mix de produtos,5942.45,1
+2026-07-01,2026-07,Air treatment,4,Preço e canal,-100571.13,1
+2026-07-01,2026-07,Air treatment,5,Câmbio,833497.41,1
+2026-07-01,2026-07,Air treatment,6,Commodities,-1060337.25,1
+2026-07-01,2026-07,Air treatment,7,Inflação de insumos,-34634.85,1
+2026-07-01,2026-07,Air treatment,8,"Manufatura, frete e garantia",-76849.17,1
+2026-07-01,2026-07,Air treatment,9,DCM realizada,186201.0,1
+2026-07-01,2026-07,Peças de reposição,1,DCM orçada,3283996.67,1
+2026-07-01,2026-07,Peças de reposição,2,Volume,403976.33,1
+2026-07-01,2026-07,Peças de reposição,3,Mix de produtos,-68192.22,1
+2026-07-01,2026-07,Peças de reposição,4,Preço e canal,-96559.67,1
+2026-07-01,2026-07,Peças de reposição,5,Câmbio,307378.05,1
+2026-07-01,2026-07,Peças de reposição,6,Commodities,-521257.67,1
+2026-07-01,2026-07,Peças de reposição,7,Inflação de insumos,-28967.33,1
+2026-07-01,2026-07,Peças de reposição,8,"Manufatura, frete e garantia",-53623.17,1
+2026-07-01,2026-07,Peças de reposição,9,DCM realizada,3226751.0,1
+2026-08-01,2026-08,Refrigeração,1,DCM orçada,106511299.77,1
+2026-08-01,2026-08,Refrigeração,2,Volume,-9559669.03,1
+2026-08-01,2026-08,Refrigeração,3,Mix de produtos,-310839.16,1
+2026-08-01,2026-08,Refrigeração,4,Preço e canal,5766219.44,1
+2026-08-01,2026-08,Refrigeração,5,Câmbio,9670800.93,1
+2026-08-01,2026-08,Refrigeração,6,Commodities,-21811005.23,1
+2026-08-01,2026-08,Refrigeração,7,Inflação de insumos,-740326.39,1
+2026-08-01,2026-08,Refrigeração,8,"Manufatura, frete e garantia",-2898275.33,1
+2026-08-01,2026-08,Refrigeração,9,DCM realizada,86628205.0,1
+2026-08-01,2026-08,Lavanderia,1,DCM orçada,25742128.2,1
+2026-08-01,2026-08,Lavanderia,2,Volume,-2192386.72,1
+2026-08-01,2026-08,Lavanderia,3,Mix de produtos,71223.5,1
+2026-08-01,2026-08,Lavanderia,4,Preço e canal,4299360.45,1
+2026-08-01,2026-08,Lavanderia,5,Câmbio,5511342.33,1
+2026-08-01,2026-08,Lavanderia,6,Commodities,-12189510.54,1
+2026-08-01,2026-08,Lavanderia,7,Inflação de insumos,-420267.41,1
+2026-08-01,2026-08,Lavanderia,8,"Manufatura, frete e garantia",-1522711.81,1
+2026-08-01,2026-08,Lavanderia,9,DCM realizada,19299178.0,1
+2026-08-01,2026-08,Cocção,1,DCM orçada,8470072.24,1
+2026-08-01,2026-08,Cocção,2,Volume,-610705.28,1
+2026-08-01,2026-08,Cocção,3,Mix de produtos,30796.4,1
+2026-08-01,2026-08,Cocção,4,Preço e canal,-158010.37,1
+2026-08-01,2026-08,Cocção,5,Câmbio,2406840.42,1
+2026-08-01,2026-08,Cocção,6,Commodities,-3286319.22,1
+2026-08-01,2026-08,Cocção,7,Inflação de insumos,-421936.05,1
+2026-08-01,2026-08,Cocção,8,"Manufatura, frete e garantia",-639756.15,1
+2026-08-01,2026-08,Cocção,9,DCM realizada,5790982.0,1
+2026-08-01,2026-08,Micro-ondas,1,DCM orçada,2222026.64,1
+2026-08-01,2026-08,Micro-ondas,2,Volume,-179336.19,1
+2026-08-01,2026-08,Micro-ondas,3,Mix de produtos,-6984.57,1
+2026-08-01,2026-08,Micro-ondas,4,Preço e canal,-429046.37,1
+2026-08-01,2026-08,Micro-ondas,5,Câmbio,1518061.37,1
+2026-08-01,2026-08,Micro-ondas,6,Commodities,-1728869.17,1
+2026-08-01,2026-08,Micro-ondas,7,Inflação de insumos,-76476.06,1
+2026-08-01,2026-08,Micro-ondas,8,"Manufatura, frete e garantia",-157687.65,1
+2026-08-01,2026-08,Micro-ondas,9,DCM realizada,1161688.0,1
+2026-08-01,2026-08,Lava-louças,1,DCM orçada,2397508.74,1
+2026-08-01,2026-08,Lava-louças,2,Volume,-139462.79,1
+2026-08-01,2026-08,Lava-louças,3,Mix de produtos,-4101.21,1
+2026-08-01,2026-08,Lava-louças,4,Preço e canal,380044.25,1
+2026-08-01,2026-08,Lava-louças,5,Câmbio,1062056.96,1
+2026-08-01,2026-08,Lava-louças,6,Commodities,-1979594.03,1
+2026-08-01,2026-08,Lava-louças,7,Inflação de insumos,-67301.3,1
+2026-08-01,2026-08,Lava-louças,8,"Manufatura, frete e garantia",-175822.62,1
+2026-08-01,2026-08,Lava-louças,9,DCM realizada,1473328.0,1
+2026-08-01,2026-08,Air treatment,1,DCM orçada,1192313.33,1
+2026-08-01,2026-08,Air treatment,2,Volume,-313308.6,1
+2026-08-01,2026-08,Air treatment,3,Mix de produtos,13791.29,1
+2026-08-01,2026-08,Air treatment,4,Preço e canal,54204.68,1
+2026-08-01,2026-08,Air treatment,5,Câmbio,979500.18,1
+2026-08-01,2026-08,Air treatment,6,Commodities,-1577539.38,1
+2026-08-01,2026-08,Air treatment,7,Inflação de insumos,-37596.19,1
+2026-08-01,2026-08,Air treatment,8,"Manufatura, frete e garantia",-98463.32,1
+2026-08-01,2026-08,Air treatment,9,DCM realizada,212902.0,1
+2026-08-01,2026-08,Peças de reposição,1,DCM orçada,3036552.31,1
+2026-08-01,2026-08,Peças de reposição,2,Volume,233534.89,1
+2026-08-01,2026-08,Peças de reposição,3,Mix de produtos,-39037.78,1
+2026-08-01,2026-08,Peças de reposição,4,Preço e canal,89318.79,1
+2026-08-01,2026-08,Peças de reposição,5,Câmbio,229652.29,1
+2026-08-01,2026-08,Peças de reposição,6,Commodities,-527346.41,1
+2026-08-01,2026-08,Peças de reposição,7,Inflação de insumos,-13500.34,1
+2026-08-01,2026-08,Peças de reposição,8,"Manufatura, frete e garantia",-18934.75,1
+2026-08-01,2026-08,Peças de reposição,9,DCM realizada,2990239.0,1
+2026-09-01,2026-09,Refrigeração,1,DCM orçada,112830790.38,1
+2026-09-01,2026-09,Refrigeração,2,Volume,-9823049.23,1
+2026-09-01,2026-09,Refrigeração,3,Mix de produtos,-1090890.52,1
+2026-09-01,2026-09,Refrigeração,4,Preço e canal,4212182.88,1
+2026-09-01,2026-09,Refrigeração,5,Câmbio,8543011.74,1
+2026-09-01,2026-09,Refrigeração,6,Commodities,-17152413.93,1
+2026-09-01,2026-09,Refrigeração,7,Inflação de insumos,-565118.06,1
+2026-09-01,2026-09,Refrigeração,8,"Manufatura, frete e garantia",-2023811.27,1
+2026-09-01,2026-09,Refrigeração,9,DCM realizada,94930702.0,1
+2026-09-01,2026-09,Lavanderia,1,DCM orçada,25388564.62,1
+2026-09-01,2026-09,Lavanderia,2,Volume,-1936036.56,1
+2026-09-01,2026-09,Lavanderia,3,Mix de produtos,-226964.67,1
+2026-09-01,2026-09,Lavanderia,4,Preço e canal,2761727.75,1
+2026-09-01,2026-09,Lavanderia,5,Câmbio,4616193.16,1
+2026-09-01,2026-09,Lavanderia,6,Commodities,-9150002.51,1
+2026-09-01,2026-09,Lavanderia,7,Inflação de insumos,-292616.33,1
+2026-09-01,2026-09,Lavanderia,8,"Manufatura, frete e garantia",-1144743.46,1
+2026-09-01,2026-09,Lavanderia,9,DCM realizada,20016122.0,1
+2026-09-01,2026-09,Cocção,1,DCM orçada,8385040.9,1
+2026-09-01,2026-09,Cocção,2,Volume,-641908.69,1
+2026-09-01,2026-09,Cocção,3,Mix de produtos,46767.32,1
+2026-09-01,2026-09,Cocção,4,Preço e canal,-634423.91,1
+2026-09-01,2026-09,Cocção,5,Câmbio,2036271.54,1
+2026-09-01,2026-09,Cocção,6,Commodities,-2430874.95,1
+2026-09-01,2026-09,Cocção,7,Inflação de insumos,-340755.01,1
+2026-09-01,2026-09,Cocção,8,"Manufatura, frete e garantia",-552688.2,1
+2026-09-01,2026-09,Cocção,9,DCM realizada,5867429.0,1
+2026-09-01,2026-09,Micro-ondas,1,DCM orçada,2179455.02,1
+2026-09-01,2026-09,Micro-ondas,2,Volume,-64719.09,1
+2026-09-01,2026-09,Micro-ondas,3,Mix de produtos,-80743.03,1
+2026-09-01,2026-09,Micro-ondas,4,Preço e canal,-557634.59,1
+2026-09-01,2026-09,Micro-ondas,5,Câmbio,1370274.7,1
+2026-09-01,2026-09,Micro-ondas,6,Commodities,-1430490.52,1
+2026-09-01,2026-09,Micro-ondas,7,Inflação de insumos,-52418.77,1
+2026-09-01,2026-09,Micro-ondas,8,"Manufatura, frete e garantia",-125622.72,1
+2026-09-01,2026-09,Micro-ondas,9,DCM realizada,1238101.0,1
+2026-09-01,2026-09,Lava-louças,1,DCM orçada,2412537.31,1
+2026-09-01,2026-09,Lava-louças,2,Volume,-115985.78,1
+2026-09-01,2026-09,Lava-louças,3,Mix de produtos,-50908.73,1
+2026-09-01,2026-09,Lava-louças,4,Preço e canal,198921.12,1
+2026-09-01,2026-09,Lava-louças,5,Câmbio,930271.13,1
+2026-09-01,2026-09,Lava-louças,6,Commodities,-1551298.96,1
+2026-09-01,2026-09,Lava-louças,7,Inflação de insumos,-48550.23,1
+2026-09-01,2026-09,Lava-louças,8,"Manufatura, frete e garantia",-130177.87,1
+2026-09-01,2026-09,Lava-louças,9,DCM realizada,1644808.0,1
+2026-09-01,2026-09,Air treatment,1,DCM orçada,1707561.82,1
+2026-09-01,2026-09,Air treatment,2,Volume,-584177.91,1
+2026-09-01,2026-09,Air treatment,3,Mix de produtos,32862.59,1
+2026-09-01,2026-09,Air treatment,4,Preço e canal,-16619.1,1
+2026-09-01,2026-09,Air treatment,5,Câmbio,1029063.82,1
+2026-09-01,2026-09,Air treatment,6,Commodities,-1575291.78,1
+2026-09-01,2026-09,Air treatment,7,Inflação de insumos,3236.55,1
+2026-09-01,2026-09,Air treatment,8,"Manufatura, frete e garantia",-88351.99,1
+2026-09-01,2026-09,Air treatment,9,DCM realizada,508284.0,1
+2026-09-01,2026-09,Peças de reposição,1,DCM orçada,3023431.96,1
+2026-09-01,2026-09,Peças de reposição,2,Volume,73623.19,1
+2026-09-01,2026-09,Peças de reposição,3,Mix de produtos,2455.21,1
+2026-09-01,2026-09,Peças de reposição,4,Preço e canal,71247.38,1
+2026-09-01,2026-09,Peças de reposição,5,Câmbio,182538.12,1
+2026-09-01,2026-09,Peças de reposição,6,Commodities,-378528.98,1
+2026-09-01,2026-09,Peças de reposição,7,Inflação de insumos,-9450.03,1
+2026-09-01,2026-09,Peças de reposição,8,"Manufatura, frete e garantia",-18795.84,1
+2026-09-01,2026-09,Peças de reposição,9,DCM realizada,2946521.0,1
+2026-10-01,2026-10,Refrigeração,1,DCM orçada,126905107.01,1
+2026-10-01,2026-10,Refrigeração,2,Volume,-13230890.63,1
+2026-10-01,2026-10,Refrigeração,3,Mix de produtos,-500446.65,1
+2026-10-01,2026-10,Refrigeração,4,Preço e canal,8965705.42,1
+2026-10-01,2026-10,Refrigeração,5,Câmbio,10314077.15,1
+2026-10-01,2026-10,Refrigeração,6,Commodities,-16983784.38,1
+2026-10-01,2026-10,Refrigeração,7,Inflação de insumos,-397168.56,1
+2026-10-01,2026-10,Refrigeração,8,"Manufatura, frete e garantia",-2837431.35,1
+2026-10-01,2026-10,Refrigeração,9,DCM realizada,112235168.0,1
+2026-10-01,2026-10,Lavanderia,1,DCM orçada,27650295.14,1
+2026-10-01,2026-10,Lavanderia,2,Volume,-2839110.03,1
+2026-10-01,2026-10,Lavanderia,3,Mix de produtos,-68583.75,1
+2026-10-01,2026-10,Lavanderia,4,Preço e canal,4134666.39,1
+2026-10-01,2026-10,Lavanderia,5,Câmbio,5486931.38,1
+2026-10-01,2026-10,Lavanderia,6,Commodities,-9020649.44,1
+2026-10-01,2026-10,Lavanderia,7,Inflação de insumos,-245998.83,1
+2026-10-01,2026-10,Lavanderia,8,"Manufatura, frete e garantia",-1380135.87,1
+2026-10-01,2026-10,Lavanderia,9,DCM realizada,23717415.0,1
+2026-10-01,2026-10,Cocção,1,DCM orçada,8793322.49,1
+2026-10-01,2026-10,Cocção,2,Volume,-1037215.69,1
+2026-10-01,2026-10,Cocção,3,Mix de produtos,212923.11,1
+2026-10-01,2026-10,Cocção,4,Preço e canal,222634.64,1
+2026-10-01,2026-10,Cocção,5,Câmbio,2368236.07,1
+2026-10-01,2026-10,Cocção,6,Commodities,-2366195.17,1
+2026-10-01,2026-10,Cocção,7,Inflação de insumos,-337318.8,1
+2026-10-01,2026-10,Cocção,8,"Manufatura, frete e garantia",-589543.65,1
+2026-10-01,2026-10,Cocção,9,DCM realizada,7266843.0,1
+2026-10-01,2026-10,Micro-ondas,1,DCM orçada,2265573.75,1
+2026-10-01,2026-10,Micro-ondas,2,Volume,-6940.79,1
+2026-10-01,2026-10,Micro-ondas,3,Mix de produtos,-117832.81,1
+2026-10-01,2026-10,Micro-ondas,4,Preço e canal,-352031.5,1
+2026-10-01,2026-10,Micro-ondas,5,Câmbio,1748086.06,1
+2026-10-01,2026-10,Micro-ondas,6,Commodities,-1559665.63,1
+2026-10-01,2026-10,Micro-ondas,7,Inflação de insumos,-64900.75,1
+2026-10-01,2026-10,Micro-ondas,8,"Manufatura, frete e garantia",-149333.33,1
+2026-10-01,2026-10,Micro-ondas,9,DCM realizada,1762955.0,1
+2026-10-01,2026-10,Lava-louças,1,DCM orçada,2614070.26,1
+2026-10-01,2026-10,Lava-louças,2,Volume,-191179.65,1
+2026-10-01,2026-10,Lava-louças,3,Mix de produtos,19665.23,1
+2026-10-01,2026-10,Lava-louças,4,Preço e canal,489325.2,1
+2026-10-01,2026-10,Lava-louças,5,Câmbio,1183497.76,1
+2026-10-01,2026-10,Lava-louças,6,Commodities,-1626813.82,1
+2026-10-01,2026-10,Lava-louças,7,Inflação de insumos,-31765.57,1
+2026-10-01,2026-10,Lava-louças,8,"Manufatura, frete e garantia",-180246.41,1
+2026-10-01,2026-10,Lava-louças,9,DCM realizada,2276553.0,1
+2026-10-01,2026-10,Air treatment,1,DCM orçada,2066279.43,1
+2026-10-01,2026-10,Air treatment,2,Volume,-473568.14,1
+2026-10-01,2026-10,Air treatment,3,Mix de produtos,-62561.9,1
+2026-10-01,2026-10,Air treatment,4,Preço e canal,272635.41,1
+2026-10-01,2026-10,Air treatment,5,Câmbio,1566173.32,1
+2026-10-01,2026-10,Air treatment,6,Commodities,-2165580.94,1
+2026-10-01,2026-10,Air treatment,7,Inflação de insumos,-73152.03,1
+2026-10-01,2026-10,Air treatment,8,"Manufatura, frete e garantia",-139500.15,1
+2026-10-01,2026-10,Air treatment,9,DCM realizada,990725.0,1
+2026-10-01,2026-10,Peças de reposição,1,DCM orçada,2927481.33,1
+2026-10-01,2026-10,Peças de reposição,2,Volume,52837.37,1
+2026-10-01,2026-10,Peças de reposição,3,Mix de produtos,-334.59,1
+2026-10-01,2026-10,Peças de reposição,4,Preço e canal,170772.27,1
+2026-10-01,2026-10,Peças de reposição,5,Câmbio,183909.41,1
+2026-10-01,2026-10,Peças de reposição,6,Commodities,-317776.93,1
+2026-10-01,2026-10,Peças de reposição,7,Inflação de insumos,-6059.3,1
+2026-10-01,2026-10,Peças de reposição,8,"Manufatura, frete e garantia",-21821.55,1
+2026-10-01,2026-10,Peças de reposição,9,DCM realizada,2989008.0,1
+2026-11-01,2026-11,Refrigeração,1,DCM orçada,131770842.55,1
+2026-11-01,2026-11,Refrigeração,2,Volume,-11338764.2,1
+2026-11-01,2026-11,Refrigeração,3,Mix de produtos,-1671095.03,1
+2026-11-01,2026-11,Refrigeração,4,Preço e canal,13594756.4,1
+2026-11-01,2026-11,Refrigeração,5,Câmbio,10664442.73,1
+2026-11-01,2026-11,Refrigeração,6,Commodities,-17750841.2,1
+2026-11-01,2026-11,Refrigeração,7,Inflação de insumos,-582502.16,1
+2026-11-01,2026-11,Refrigeração,8,"Manufatura, frete e garantia",-3447103.1,1
+2026-11-01,2026-11,Refrigeração,9,DCM realizada,121239736.0,1
+2026-11-01,2026-11,Lavanderia,1,DCM orçada,27933944.85,1
+2026-11-01,2026-11,Lavanderia,2,Volume,-1836215.92,1
+2026-11-01,2026-11,Lavanderia,3,Mix de produtos,-76025.06,1
+2026-11-01,2026-11,Lavanderia,4,Preço e canal,6282244.27,1
+2026-11-01,2026-11,Lavanderia,5,Câmbio,5722977.09,1
+2026-11-01,2026-11,Lavanderia,6,Commodities,-9703228.43,1
+2026-11-01,2026-11,Lavanderia,7,Inflação de insumos,-302929.39,1
+2026-11-01,2026-11,Lavanderia,8,"Manufatura, frete e garantia",-1721653.42,1
+2026-11-01,2026-11,Lavanderia,9,DCM realizada,26299114.0,1
+2026-11-01,2026-11,Cocção,1,DCM orçada,8938228.45,1
+2026-11-01,2026-11,Cocção,2,Volume,-487787.3,1
+2026-11-01,2026-11,Cocção,3,Mix de produtos,-15666.14,1
+2026-11-01,2026-11,Cocção,4,Preço e canal,896613.89,1
+2026-11-01,2026-11,Cocção,5,Câmbio,2445584.32,1
+2026-11-01,2026-11,Cocção,6,Commodities,-2788083.38,1
+2026-11-01,2026-11,Cocção,7,Inflação de insumos,-245440.8,1
+2026-11-01,2026-11,Cocção,8,"Manufatura, frete e garantia",-593915.05,1
+2026-11-01,2026-11,Cocção,9,DCM realizada,8149534.0,1
+2026-11-01,2026-11,Micro-ondas,1,DCM orçada,2092050.58,1
+2026-11-01,2026-11,Micro-ondas,2,Volume,-52301.15,1
+2026-11-01,2026-11,Micro-ondas,3,Mix de produtos,-48822.82,1
+2026-11-01,2026-11,Micro-ondas,4,Preço e canal,-142509.18,1
+2026-11-01,2026-11,Micro-ondas,5,Câmbio,1739160.42,1
+2026-11-01,2026-11,Micro-ondas,6,Commodities,-1640720.54,1
+2026-11-01,2026-11,Micro-ondas,7,Inflação de insumos,-52398.24,1
+2026-11-01,2026-11,Micro-ondas,8,"Manufatura, frete e garantia",-221341.06,1
+2026-11-01,2026-11,Micro-ondas,9,DCM realizada,1673118.0,1
+2026-11-01,2026-11,Lava-louças,1,DCM orçada,2514083.98,1
+2026-11-01,2026-11,Lava-louças,2,Volume,-133912.05,1
+2026-11-01,2026-11,Lava-louças,3,Mix de produtos,6750.06,1
+2026-11-01,2026-11,Lava-louças,4,Preço e canal,648390.67,1
+2026-11-01,2026-11,Lava-louças,5,Câmbio,1204556.25,1
+2026-11-01,2026-11,Lava-louças,6,Commodities,-1672886.22,1
+2026-11-01,2026-11,Lava-louças,7,Inflação de insumos,-52268.06,1
+2026-11-01,2026-11,Lava-louças,8,"Manufatura, frete e garantia",-214501.62,1
+2026-11-01,2026-11,Lava-louças,9,DCM realizada,2300213.0,1
+2026-11-01,2026-11,Air treatment,1,DCM orçada,2209795.86,1
+2026-11-01,2026-11,Air treatment,2,Volume,-610835.51,1
+2026-11-01,2026-11,Air treatment,3,Mix de produtos,68422.2,1
+2026-11-01,2026-11,Air treatment,4,Preço e canal,833865.56,1
+2026-11-01,2026-11,Air treatment,5,Câmbio,1649007.3,1
+2026-11-01,2026-11,Air treatment,6,Commodities,-2608903.42,1
+2026-11-01,2026-11,Air treatment,7,Inflação de insumos,-39805.3,1
+2026-11-01,2026-11,Air treatment,8,"Manufatura, frete e garantia",-233226.69,1
+2026-11-01,2026-11,Air treatment,9,DCM realizada,1268320.0,1
+2026-11-01,2026-11,Peças de reposição,1,DCM orçada,2717889.45,1
+2026-11-01,2026-11,Peças de reposição,2,Volume,147824.62,1
+2026-11-01,2026-11,Peças de reposição,3,Mix de produtos,-75092.54,1
+2026-11-01,2026-11,Peças de reposição,4,Preço e canal,223438.45,1
+2026-11-01,2026-11,Peças de reposição,5,Câmbio,155676.41,1
+2026-11-01,2026-11,Peças de reposição,6,Commodities,-274572.46,1
+2026-11-01,2026-11,Peças de reposição,7,Inflação de insumos,-7251.32,1
+2026-11-01,2026-11,Peças de reposição,8,"Manufatura, frete e garantia",-24669.62,1
+2026-11-01,2026-11,Peças de reposição,9,DCM realizada,2863243.0,1
+2026-12-01,2026-12,Refrigeração,1,DCM orçada,111097738.48,1
+2026-12-01,2026-12,Refrigeração,2,Volume,-7866112.65,1
+2026-12-01,2026-12,Refrigeração,3,Mix de produtos,1087692.91,1
+2026-12-01,2026-12,Refrigeração,4,Preço e canal,13993240.96,1
+2026-12-01,2026-12,Refrigeração,5,Câmbio,8872432.62,1
+2026-12-01,2026-12,Refrigeração,6,Commodities,-14863343.01,1
+2026-12-01,2026-12,Refrigeração,7,Inflação de insumos,-585069.88,1
+2026-12-01,2026-12,Refrigeração,8,"Manufatura, frete e garantia",-4005156.44,1
+2026-12-01,2026-12,Refrigeração,9,DCM realizada,107731423.0,1
+2026-12-01,2026-12,Lavanderia,1,DCM orçada,25235769.18,1
+2026-12-01,2026-12,Lavanderia,2,Volume,-1331293.49,1
+2026-12-01,2026-12,Lavanderia,3,Mix de produtos,142549.02,1
+2026-12-01,2026-12,Lavanderia,4,Preço e canal,6174235.57,1
+2026-12-01,2026-12,Lavanderia,5,Câmbio,4782966.27,1
+2026-12-01,2026-12,Lavanderia,6,Commodities,-7926293.68,1
+2026-12-01,2026-12,Lavanderia,7,Inflação de insumos,-329159.77,1
+2026-12-01,2026-12,Lavanderia,8,"Manufatura, frete e garantia",-1543457.1,1
+2026-12-01,2026-12,Lavanderia,9,DCM realizada,25205316.0,1
+2026-12-01,2026-12,Cocção,1,DCM orçada,8088089.25,1
+2026-12-01,2026-12,Cocção,2,Volume,242048.23,1
+2026-12-01,2026-12,Cocção,3,Mix de produtos,-117537.12,1
+2026-12-01,2026-12,Cocção,4,Preço e canal,897810.06,1
+2026-12-01,2026-12,Cocção,5,Câmbio,2069202.82,1
+2026-12-01,2026-12,Cocção,6,Commodities,-1774341.41,1
+2026-12-01,2026-12,Cocção,7,Inflação de insumos,-297475.96,1
+2026-12-01,2026-12,Cocção,8,"Manufatura, frete e garantia",-551538.87,1
+2026-12-01,2026-12,Cocção,9,DCM realizada,8556257.0,1
+2026-12-01,2026-12,Micro-ondas,1,DCM orçada,2274199.53,1
+2026-12-01,2026-12,Micro-ondas,2,Volume,-80672.96,1
+2026-12-01,2026-12,Micro-ondas,3,Mix de produtos,-47905.23,1
+2026-12-01,2026-12,Micro-ondas,4,Preço e canal,107336.64,1
+2026-12-01,2026-12,Micro-ondas,5,Câmbio,1325398.21,1
+2026-12-01,2026-12,Micro-ondas,6,Commodities,-1206951.26,1
+2026-12-01,2026-12,Micro-ondas,7,Inflação de insumos,-60668.25,1
+2026-12-01,2026-12,Micro-ondas,8,"Manufatura, frete e garantia",-186116.67,1
+2026-12-01,2026-12,Micro-ondas,9,DCM realizada,2124620.0,1
+2026-12-01,2026-12,Lava-louças,1,DCM orçada,2488673.99,1
+2026-12-01,2026-12,Lava-louças,2,Volume,92843.26,1
+2026-12-01,2026-12,Lava-louças,3,Mix de produtos,27340.02,1
+2026-12-01,2026-12,Lava-louças,4,Preço e canal,755859.77,1
+2026-12-01,2026-12,Lava-louças,5,Câmbio,1003427.79,1
+2026-12-01,2026-12,Lava-louças,6,Commodities,-1402613.83,1
+2026-12-01,2026-12,Lava-louças,7,Inflação de insumos,-51302.39,1
+2026-12-01,2026-12,Lava-louças,8,"Manufatura, frete e garantia",-190563.63,1
+2026-12-01,2026-12,Lava-louças,9,DCM realizada,2723665.0,1
+2026-12-01,2026-12,Air treatment,1,DCM orçada,2340297.71,1
+2026-12-01,2026-12,Air treatment,2,Volume,-506847.31,1
+2026-12-01,2026-12,Air treatment,3,Mix de produtos,-949.95,1
+2026-12-01,2026-12,Air treatment,4,Preço e canal,782062.83,1
+2026-12-01,2026-12,Air treatment,5,Câmbio,1448749.74,1
+2026-12-01,2026-12,Air treatment,6,Commodities,-2097032.04,1
+2026-12-01,2026-12,Air treatment,7,Inflação de insumos,-54067.07,1
+2026-12-01,2026-12,Air treatment,8,"Manufatura, frete e garantia",-208220.91,1
+2026-12-01,2026-12,Air treatment,9,DCM realizada,1703993.0,1
+2026-12-01,2026-12,Peças de reposição,1,DCM orçada,2763316.77,1
+2026-12-01,2026-12,Peças de reposição,2,Volume,140291.25,1
+2026-12-01,2026-12,Peças de reposição,3,Mix de produtos,-130440.14,1
+2026-12-01,2026-12,Peças de reposição,4,Preço e canal,309389.32,1
+2026-12-01,2026-12,Peças de reposição,5,Câmbio,165310.42,1
+2026-12-01,2026-12,Peças de reposição,6,Commodities,-297221.16,1
+2026-12-01,2026-12,Peças de reposição,7,Inflação de insumos,-7870.3,1
+2026-12-01,2026-12,Peças de reposição,8,"Manufatura, frete e garantia",-30048.15,1
+2026-12-01,2026-12,Peças de reposição,9,DCM realizada,2912728.0,1
+2027-01-01,2027-01,Refrigeração,1,DCM orçada,934430.89,0
+2027-01-01,2027-01,Refrigeração,2,Volume,-236437.0,0
+2027-01-01,2027-01,Refrigeração,3,Mix de produtos,52922.8,0
+2027-01-01,2027-01,Refrigeração,4,Preço e canal,217785.73,0
+2027-01-01,2027-01,Refrigeração,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Refrigeração,6,Commodities,-0.0,0
+2027-01-01,2027-01,Refrigeração,7,Inflação de insumos,34236.16,0
+2027-01-01,2027-01,Refrigeração,8,"Manufatura, frete e garantia",-84287.58,0
+2027-01-01,2027-01,Refrigeração,9,DCM realizada,918651.0,0
+2027-01-01,2027-01,Lavanderia,1,DCM orçada,218612.53,0
+2027-01-01,2027-01,Lavanderia,2,Volume,-62692.37,0
+2027-01-01,2027-01,Lavanderia,3,Mix de produtos,16658.16,0
+2027-01-01,2027-01,Lavanderia,4,Preço e canal,94130.94,0
+2027-01-01,2027-01,Lavanderia,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Lavanderia,6,Commodities,-0.0,0
+2027-01-01,2027-01,Lavanderia,7,Inflação de insumos,18367.12,0
+2027-01-01,2027-01,Lavanderia,8,"Manufatura, frete e garantia",-29498.38,0
+2027-01-01,2027-01,Lavanderia,9,DCM realizada,255578.0,0
+2027-01-01,2027-01,Cocção,1,DCM orçada,67411.88,0
+2027-01-01,2027-01,Cocção,2,Volume,-17851.04,0
+2027-01-01,2027-01,Cocção,3,Mix de produtos,2613.93,0
+2027-01-01,2027-01,Cocção,4,Preço e canal,49421.37,0
+2027-01-01,2027-01,Cocção,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Cocção,6,Commodities,-0.0,0
+2027-01-01,2027-01,Cocção,7,Inflação de insumos,8874.84,0
+2027-01-01,2027-01,Cocção,8,"Manufatura, frete e garantia",-14191.99,0
+2027-01-01,2027-01,Cocção,9,DCM realizada,96279.0,0
+2027-01-01,2027-01,Micro-ondas,1,DCM orçada,17959.97,0
+2027-01-01,2027-01,Micro-ondas,2,Volume,-2458.77,0
+2027-01-01,2027-01,Micro-ondas,3,Mix de produtos,2290.16,0
+2027-01-01,2027-01,Micro-ondas,4,Preço e canal,8552.66,0
+2027-01-01,2027-01,Micro-ondas,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Micro-ondas,6,Commodities,-0.0,0
+2027-01-01,2027-01,Micro-ondas,7,Inflação de insumos,6980.65,0
+2027-01-01,2027-01,Micro-ondas,8,"Manufatura, frete e garantia",-3121.67,0
+2027-01-01,2027-01,Micro-ondas,9,DCM realizada,30203.0,0
+2027-01-01,2027-01,Lava-louças,1,DCM orçada,20945.29,0
+2027-01-01,2027-01,Lava-louças,2,Volume,-220.39,0
+2027-01-01,2027-01,Lava-louças,3,Mix de produtos,313.09,0
+2027-01-01,2027-01,Lava-louças,4,Preço e canal,14043.72,0
+2027-01-01,2027-01,Lava-louças,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Lava-louças,6,Commodities,-0.0,0
+2027-01-01,2027-01,Lava-louças,7,Inflação de insumos,4820.77,0
+2027-01-01,2027-01,Lava-louças,8,"Manufatura, frete e garantia",-3858.47,0
+2027-01-01,2027-01,Lava-louças,9,DCM realizada,36044.0,0
+2027-01-01,2027-01,Air treatment,1,DCM orçada,15830.3,0
+2027-01-01,2027-01,Air treatment,2,Volume,-4141.5,0
+2027-01-01,2027-01,Air treatment,3,Mix de produtos,-1945.94,0
+2027-01-01,2027-01,Air treatment,4,Preço e canal,7245.47,0
+2027-01-01,2027-01,Air treatment,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Air treatment,6,Commodities,-0.0,0
+2027-01-01,2027-01,Air treatment,7,Inflação de insumos,4691.28,0
+2027-01-01,2027-01,Air treatment,8,"Manufatura, frete e garantia",-2579.61,0
+2027-01-01,2027-01,Air treatment,9,DCM realizada,19100.0,0
+2027-01-01,2027-01,Peças de reposição,1,DCM orçada,29806.65,0
+2027-01-01,2027-01,Peças de reposição,2,Volume,-15468.65,0
+2027-01-01,2027-01,Peças de reposição,3,Mix de produtos,574.14,0
+2027-01-01,2027-01,Peças de reposição,4,Preço e canal,8153.1,0
+2027-01-01,2027-01,Peças de reposição,5,Câmbio,-0.0,0
+2027-01-01,2027-01,Peças de reposição,6,Commodities,-0.0,0
+2027-01-01,2027-01,Peças de reposição,7,Inflação de insumos,468.88,0
+2027-01-01,2027-01,Peças de reposição,8,"Manufatura, frete e garantia",-513.12,0
+2027-01-01,2027-01,Peças de reposição,9,DCM realizada,23021.0,0

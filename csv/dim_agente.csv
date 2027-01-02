@@ -1,0 +1,15 @@
+agente_id,agente,nivel,reporta_a,valida,missao,cadencia
+A01,CFO Brasil,2,A11,A10,"Decide, prioriza e responde pelo resultado e pelo caixa. Só aprova número com dono e validação.",Semanal (30 min) e mensal (90 min)
+A02,Controladoria,4,A12,A10,"Fecha o mês, garante que P&L, balanço e caixa contam a mesma história e mantém o padrão das demonstrações publicadas.",Diária e fechamento no 3º dia útil
+A03,FP&A,4,A12,A02,"Compara o que aconteceu com o que foi planejado, explica a diferença e projeta o fechamento.","Diária, semanal e mensal"
+A04,Tesouraria e Crédito,3,A01,A02,"Protege o caixa: recebimento, limite de crédito, fornecedores, risco sacado, dívida e câmbio.",Diária e semanal
+A05,Finanças de Suprimentos,3,A01,A07,Liga dólar e commodities ao custo direto e avisa antes de o custo chegar no P&L.,Diária e semanal
+A06,Fiscal,5,A02,A02,Cuida da passagem da receita bruta para a líquida e da virada da reforma tributária em 2027.,Semanal e mensal
+A07,Custos Industriais e Logística,4,A05,A05,"Cuida de manufatura, frete, garantia e estoque nas fábricas de Joinville, Rio Claro e Manaus.",Diária e semanal
+A08,Finanças Comerciais,4,A13,A03,"Mostra onde a margem é ganha ou perdida: produto, marca, canal, cliente e estado.",Diária e semanal
+A09,Dados e BI,5,A03,A10,"Faz a base nascer todo dia às 9h47, sem buraco, sem duplicata e fácil de conectar.",Diária
+A10,Auditoria e Controles,2,Comitê Financeiro,A01,"Testa a base com independência. Reprova número sem lastro, mesmo que o resto da mesa goste dele.",Diária e mensal
+A11,CFO,1,Comitê Financeiro,Comitê Financeiro,"Lê de fora e decide. Em três minutos precisa entender o negócio, o ano e o que fazer agora.",Mensal e no fechamento do ano
+A12,VP de Controladoria e FP&A,3,A01,A10,"Responde por uma história só: P&L, orçamento, projeção, balanço e caixa batem entre si.",Mensal e no fechamento do ano
+A13,Executivo de Commercial Finance,3,A01,A12,"Mostra onde vale a pena crescer: produto, cliente, canal e estado, sempre com a margem ao lado da receita.",Semanal e mensal
+A14,Head de Marketing e Comunicação Interna,2,Presidência,A11,Garante que quem não é de finanças entenda a história e que a identidade visual respeite as marcas.,A cada peça nova

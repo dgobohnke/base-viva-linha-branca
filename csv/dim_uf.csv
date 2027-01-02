@@ -1,0 +1,28 @@
+uf,estado,regiao,parte_demanda_pct
+AC,Acre,Norte,0.22
+AL,Alagoas,Nordeste,1.01
+AM,Amazonas,Norte,1.24
+AP,Amapá,Norte,0.26
+BA,Bahia,Nordeste,4.59
+CE,Ceará,Nordeste,2.77
+DF,Distrito Federal,Centro-Oeste,2.18
+ES,Espírito Santo,Sudeste,2.11
+GO,Goiás,Centro-Oeste,3.41
+MA,Maranhão,Nordeste,1.75
+MG,Minas Gerais,Sudeste,10.3
+MS,Mato Grosso do Sul,Centro-Oeste,1.56
+MT,Mato Grosso,Centro-Oeste,2.24
+PA,Pará,Norte,2.51
+PB,Paraíba,Nordeste,1.37
+PE,Pernambuco,Nordeste,3.23
+PI,Piauí,Nordeste,1.03
+PR,Paraná,Sul,6.68
+RJ,Rio de Janeiro,Sudeste,8.42
+RN,Rio Grande do Norte,Nordeste,1.21
+RO,Rondônia,Norte,0.85
+RR,Roraima,Norte,0.25
+RS,Rio Grande do Sul,Sul,6.38
+SC,Santa Catarina,Sul,4.99
+SE,Sergipe,Nordeste,0.7
+SP,São Paulo,Sudeste,28.29
+TO,Tocantins,Norte,0.46

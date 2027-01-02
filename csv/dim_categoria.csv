@@ -1,0 +1,8 @@
+categoria,ordem,fabrica,dcm_minima,dcm_maxima,frete_m3,cobertura_alvo_dias
+Refrigeração,1,Joinville (SC),0.2,0.3,145.0,26
+Lavanderia,2,Rio Claro (SP),0.1,0.15,145.0,24
+Cocção,3,Rio Claro (SP),0.05,0.1,145.0,24
+Micro-ondas,4,Manaus (AM),0.0,0.1,276.0,38
+Lava-louças,5,Manaus (AM),0.0,0.1,276.0,42
+Air treatment,6,Manaus (AM),0.0,0.1,276.0,50
+Peças de reposição,7,Centro de peças (SP),0.3,0.45,450.0,60

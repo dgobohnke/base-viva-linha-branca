@@ -1,0 +1,5 @@
+data,tipo_fornecedor,compras_no_dia,pago_no_dia,saldo_a_pagar,prazo_dias
+2027-01-01,Materiais importados,0.0,0.0,347939054.67,100
+2027-01-01,Materiais nacionais,0.0,0.0,835952726.76,120
+2027-01-01,Risco sacado,0.0,0.0,2304968472.8,180
+2027-01-01,Serviços e logística,2251556.62,0.0,181057098.48,45

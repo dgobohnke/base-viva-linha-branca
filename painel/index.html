@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linha branca em três perguntas · valores fictícios</title>
+<meta name="description" content="O que é o negócio, como está a performance e como fechamos o ano numa fabricante simulada de linha branca no Brasil. Valores fictícios, estudo sem vínculo com as empresas citadas.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Linha branca em três perguntas">
+<meta property="og:description" content="Painel executivo de uma fabricante simulada no Brasil. Valores fictícios, estudo sem vínculo com as empresas citadas.">
+<meta name="theme-color" content="#17365d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231554ca'/%3E%3Cpath d='M6 12h20v11H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="kit/nucleo.css">
+<link rel="stylesheet" href="kit/fitas.css">
+<link rel="stylesheet" href="kit/matriz.css">
+<link rel="stylesheet" href="estilo.css?v=6">
+</head>
+<body>
+<div class="barra">
+  <div class="aviso"><div class="cx"><span><b>Valores fictícios</b> · Sem vínculo com as empresas citadas</span><span id="ate"></span></div></div>
+  <nav class="cx nav" aria-label="Capítulos">
+    <a href="#negocio"><i>1</i>O negócio</a>
+    <a href="#performance"><i>2</i>A performance</a>
+    <a href="#fechamento"><i>3</i>O fechamento</a>
+    <div class="per"><label for="per">Período</label><select class="sel" id="per"></select></div>
+  </nav>
+</div>
+
+<main class="cx">
+  <div class="abre">
+    <div class="cabeca">
+      <div><h1>Linha branca em três perguntas</h1>
+        <p class="sub">O que é o negócio, como está a performance e como fechamos o ano numa fabricante simulada no Brasil.</p></div>
+      <p class="insp" id="insp"></p>
+    </div>
+    <p id="carrega" class="erro">Carregando os números do dia…</p>
+    <p class="quando" id="r-placar"></p>
+    <div class="placar" id="placar"></div>
+  </div>
+
+  <section class="cap" id="negocio">
+    <header><h2><i>1</i>O que é o negócio</h2><p id="f-negocio"></p><p class="ref" id="r-negocio"></p><div class="per-dentro"></div></header>
+    <p class="leg-prat"><b>Quanto sobra de cada R$ 100 vendidos</b>, pagos materiais, fábrica, frete e garantia</p>
+    <div class="prat" id="prat" role="list" aria-label="Categorias: quanto sobra de cada R$ 100 vendidos"></div>
+
+    <div class="bloco" id="b-marcas">
+      <div class="tit"><h3>Com que marcas vendemos</h3><p id="f-marcas"></p></div>
+      <div class="marcas" id="marcas"></div>
+      <p class="cia" id="n-companhia"></p>
+    </div>
+
+    <div class="bloco">
+      <div class="tit"><h3 id="t-cem"></h3><p id="p-cem"></p></div>
+      <div class="cem" id="cem"></div>
+    </div>
+
+    <div class="bloco">
+      <div class="tit"><h3>Onde vendemos</h3><p id="f-mapa"></p>
+        <div class="ctl"><div class="seg" id="mapa-cor" role="group" aria-label="Cor do mapa"><button type="button" data-v="m" aria-pressed="true">Cor: margem bruta</button><button type="button" data-v="d" aria-pressed="false">Cor: DCM</button></div>
+        <label class="so-leitor" for="mapa-cat">Categoria</label><select class="sel" id="mapa-cat"></select></div>
+      </div>
+      <div class="mapa">
+        <div><div id="mapa"></div><div class="rampa" id="rampa"></div></div>
+        <div><div class="ficha" id="ficha" aria-live="polite"></div><div class="regioes" id="regioes"></div></div>
+      </div>
+    </div>
+
+    <div class="bloco">
+      <div class="tit"><h3>Para quem vendemos</h3><p id="f-clientes"></p></div>
+      <div class="clis" id="clis"></div>
+      <button type="button" class="mais" id="mais-clis"></button>
+    </div>
+  </section>
+
+  <section class="cap" id="performance">
+    <header><h2><i>2</i>Como está a performance</h2><p id="f-performance"></p><p class="ref" id="r-performance"></p><div class="per-dentro"></div></header>
+
+    <div class="duas">
+      <div class="bloco topo0"><div class="tit"><h3>Receita líquida por mês</h3><p id="p-rec"></p></div>
+        <div class="leg"><span><i style="background:var(--azul)"></i>Realizado</span><span><i class="ct"></i>Orçado</span></div><div class="gr" id="g-rec"></div></div>
+      <div class="bloco topo0"><div class="tit"><h3>DCM por mês, em % da receita</h3><p id="p-dcm"></p></div>
+        <div class="leg"><span><i class="ln" style="background:var(--azul)"></i>Realizado</span><span><i class="ln" style="background:var(--orc)"></i>Orçado</span><span><i style="background:#a8123a30"></i>▼ Abaixo do orçado</span><span><i style="background:#13693f30"></i>▲ Acima</span></div><div class="gr" id="g-dcm"></div></div>
+    </div>
+    <details class="nota" id="det-mes"><summary>Ver os números mês a mês</summary><div style="overflow:auto"><table class="t" id="tab-mes"></table></div></details>
+
+    <div class="duas d75">
+      <div class="bloco"><div class="tit"><h3 id="t-ponte"></h3><p>Da DCM orçada à realizada, em R$ milhões.</p></div><div class="ponte" id="ponte-dcm"></div></div>
+      <div class="bloco"><div class="tit"><h3 id="t-custo"></h3><p id="p-custo"></p></div><div class="cst" id="custo"></div></div>
+    </div>
+
+    <div class="bloco" id="b-matriz">
+      <div class="tit"><h3>Onde vendemos sem ganhar?</h3><p id="f-matriz"></p>
+        <div class="ctl"><div class="seg" id="mx-col" role="group" aria-label="Colunas da matriz"><button type="button" data-v="canal" aria-pressed="true">Por canal</button><button type="button" data-v="cliente" aria-pressed="false">Por cliente</button></div>
+        <div class="seg" id="mx-val" role="group" aria-label="Valor dos cartões"><button type="button" data-v="r" aria-pressed="true">Receita</button><button type="button" data-v="m" aria-pressed="false">Margem bruta</button></div></div>
+      </div>
+      <p class="fluxo">Arraste para o lado para ver todas as colunas.</p>
+      <div id="matriz"></div>
+      <p class="nota" id="n-matriz"></p>
+    </div>
+  </section>
+
+  <section class="cap" id="fechamento">
+    <header><h2><i>3</i>Como fechamos o ano</h2><p id="f-fech"></p><p class="ref" id="r-fech"></p></header>
+
+    <div class="duas d57">
+      <div class="bloco topo0"><div class="tit"><h3 id="t-quadro"></h3><p>R$ milhões. ▲ ajuda e ▼ piora o resultado. Diferenças calculadas antes de arredondar.</p></div><div style="overflow:auto"><table class="t" id="quadro"></table></div><p class="nota" id="n-quadro"></p></div>
+      <div class="bloco topo0"><div class="tit"><h3 id="t-ebit"></h3><p id="p-ebit"></p></div><div class="ponte" id="ponte-ebit"></div><div class="fora" id="fora"></div></div>
+    </div>
+
+    <div class="bloco">
+      <div class="tit"><h3>De onde veio e para onde foi o dinheiro</h3><p id="f-caixa"></p>
+        <div class="ctl"><div class="seg" id="fitas-per" role="group" aria-label="Trimestre"></div></div></div>
+      <p class="fluxo">Arraste para o lado para ver o caminho inteiro. Toque em uma fita para abrir o detalhe.</p>
+      <section id="fitas"></section>
+      <p class="nota">Dinheiro não tem carimbo: a ligação entre o canal e o uso é rateio, não rastreio. <span id="n-fitas"></span> Outras entradas: seguro de crédito, rendimento das aplicações e caixa que já estava guardado.</p>
+    </div>
+
+    <div class="duas d75">
+      <div class="bloco"><div class="tit"><h3 id="t-ec"></h3><p>Do EBIT à variação do caixa, em R$ milhões.</p></div><div class="ponte" id="ponte-caixa"></div><p class="nota" id="n-giro"></p></div>
+      <div class="bloco"><div class="tit"><h3 id="t-div"></h3><p id="p-div"></p></div><div class="div" id="div"></div><div class="tit cxa"><h3 id="t-saldo"></h3><p id="p-saldo"></p></div><div class="gr" id="g-saldo"></div></div>
+    </div>
+
+    <div class="bloco">
+      <div class="tit"><h3 id="t-dec"></h3><p>Cada valor sai de uma conta simples, à vista. Não são previsões.</p></div>
+      <div class="decs" id="decs"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="cx">
+    <div><h5>Sobre este painel</h5>
+      <p>Projeto de portfólio de Diego Carrasco Böhnke. A empresa é simulada e todos os valores dela são fictícios. Dólar, juros, inflação, commodities e preço ao produtor são reais (Banco Central, FRED e IBGE).</p>
+      <p>Não há vínculo com a Whirlpool, a Brastemp, a Consul nem com os clientes citados. Fotos, ícones e logos pertencem às empresas e só identificam marcas e clientes. As fotos vêm das lojas oficiais das marcas; os ícones são os dos sites dos clientes, entregues por um serviço do Google.</p></div>
+    <div><h5>Como ler</h5>
+      <p><b>Margem bruta:</b> receita líquida menos materiais e fábrica.</p>
+      <p><b>DCM:</b> margem de contribuição direta. É a margem bruta menos frete e garantia. Mostra o que cada venda deixa para pagar o resto da empresa.</p>
+      <p><b>EBIT:</b> resultado da operação, antes de juros e imposto de renda.</p></div>
+    <div><h5>De onde vem</h5>
+      <p id="rod-base"></p>
+      <p><a href="https://github.com/dgobohnke/base-viva-linha-branca">Base, regras e dicionário no GitHub</a></p>
+      <p>Mapa: malha dos estados do IBGE.</p></div>
+  </div>
+</footer>
+<div class="dica" role="status"></div>
+<script src="kit/nucleo.js"></script>
+<script src="kit/fitas.js"></script>
+<script src="kit/matriz.js"></script>
+<script src="painel.js?v=6"></script>
+</body>
+</html>

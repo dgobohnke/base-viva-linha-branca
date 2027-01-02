@@ -1,0 +1,18 @@
+rodada,data_base,dias_novos,linhas_de_venda,passado,avisos,assinatura,segundos
+2026-12-31 13:26,2026-12-30,1095,717698,primeira carga,nenhum,26940a0c9990d0eb,54.1
+2026-12-31 13:33,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,24.5
+2026-12-31 13:37,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,25.6
+2026-12-31 13:42,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,47.2
+2026-12-31 13:54,2026-12-30,0,717698,intacto,Fonte de mercado indisponível (ipca_mes): HTTPError. Mantido o último valor.,26940a0c9990d0eb,35.9
+2026-12-31 13:57,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,31.3
+2026-12-31 14:01,2026-12-30,0,717698,intacto,Fonte de mercado indisponível (ipca_mes): HTTPError. Mantido o último valor.,26940a0c9990d0eb,37.2
+2026-12-31 14:04,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,26.7
+2026-12-31 14:06,2026-12-30,0,717698,intacto,nenhum,26940a0c9990d0eb,31.6
+2027-01-01 12:30,2026-12-31,1,718356,intacto,nenhum,3c74f41b874b30c8,25.2
+2027-01-01 13:01,2026-12-31,0,797186,revisado,O passado mudou em relação à última rodada (premissa editada ou fonte revisada).,46527cc0e11d32fb,32.9
+2027-01-01 17:30,2026-12-31,0,797186,intacto,nenhum,46527cc0e11d32fb,46.8
+2027-01-01 17:52,2026-12-31,0,797186,intacto,nenhum,46527cc0e11d32fb,27.9
+2027-01-01 18:09,2026-12-31,0,797186,intacto,nenhum,46527cc0e11d32fb,38.2
+2027-01-01 18:28,2026-12-31,0,797186,intacto,nenhum,46527cc0e11d32fb,24.8
+2027-01-02 10:37,2027-01-01,1,797705,intacto,nenhum,c303c8327ee2bd43,42.8
+2027-01-02 10:49,2027-01-01,0,797705,intacto,nenhum,c303c8327ee2bd43,39.3

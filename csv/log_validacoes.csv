@@ -1,0 +1,433 @@
+rodada,data_base,regra_id,agente_id,regra,resultado,criterio,status
+2026-12-31 13:26,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:26,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:26,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:26,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:26,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:26,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:26,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:26,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:26,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:26,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:26,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:26,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:26,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:26,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:26,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:26,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:26,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:26,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:26,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:26,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:26,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:26,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:26,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:26,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:26,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 13:33,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:33,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:33,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:33,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:33,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:33,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:33,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:33,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:33,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:33,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:33,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:33,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:33,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:33,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:33,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:33,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:33,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:33,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:33,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:33,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:33,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:33,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:33,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:33,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:33,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 13:37,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:37,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:37,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:37,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:37,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:37,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:37,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:37,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:37,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:37,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:37,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:37,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:37,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:37,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:37,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:37,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:37,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:37,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:37,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:37,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:37,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:37,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:37,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:37,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:37,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 13:42,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:42,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:42,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:42,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:42,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:42,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:42,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:42,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:42,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:42,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:42,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:42,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:42,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:42,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:42,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:42,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:42,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:42,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:42,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:42,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:42,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:42,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:42,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:42,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:42,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 13:54,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:54,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:54,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:54,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:54,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:54,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:54,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:54,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:54,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:54,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:54,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:54,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:54,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:54,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:54,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:54,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:54,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:54,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:54,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:54,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:54,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:54,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:54,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:54,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:54,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 13:57,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 13:57,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 13:57,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 13:57,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 13:57,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 13:57,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 13:57,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 13:57,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 13:57,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 13:57,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 13:57,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 13:57,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 13:57,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 13:57,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 13:57,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:57,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 13:57,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 13:57,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 13:57,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 13:57,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 13:57,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 13:57,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 13:57,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 13:57,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 13:57,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 14:01,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 14:01,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 14:01,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 14:01,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 14:01,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 14:01,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 14:01,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 14:01,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 14:01,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 14:01,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 14:01,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 14:01,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 14:01,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 14:01,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 14:01,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:01,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 14:01,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 14:01,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 14:01,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 14:01,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:01,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 14:01,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 14:01,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 14:01,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 14:01,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 14:04,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 14:04,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 14:04,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 14:04,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 14:04,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 14:04,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 14:04,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 14:04,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 14:04,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 14:04,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 14:04,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 14:04,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 14:04,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 14:04,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 14:04,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:04,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 14:04,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 14:04,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 14:04,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 14:04,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:04,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 14:04,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 14:04,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 14:04,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 14:04,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2026-12-31 14:06,2026-12-30,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2026-12-31 14:06,2026-12-30,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2026-12-31 14:06,2026-12-30,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2026-12-31 14:06,2026-12-30,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2026-12-31 14:06,2026-12-30,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2026-12-31 14:06,2026-12-30,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2026-12-31 14:06,2026-12-30,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,82 bi","9,2 a 11,2",aprovado
+2026-12-31 14:06,2026-12-30,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2026-12-31 14:06,2026-12-30,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2026-12-31 14:06,2026-12-30,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2026-12-31 14:06,2026-12-30,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2026-12-31 14:06,2026-12-30,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2026-12-31 14:06,2026-12-30,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2026-12-31 14:06,2026-12-30,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2026-12-31 14:06,2026-12-30,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:06,2026-12-30,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2026-12-31 14:06,2026-12-30,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2026-12-31 14:06,2026-12-30,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2026-12-31 14:06,2026-12-30,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2026-12-31 14:06,2026-12-30,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2026-12-31 14:06,2026-12-30,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2026-12-31 14:06,2026-12-30,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2026-12-31 14:06,2026-12-30,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,01",R$ 1,aprovado
+2026-12-31 14:06,2026-12-30,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2026-12-31 14:06,2026-12-30,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 12:30,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 12:30,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 12:30,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 12:30,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,03",R$ 1,aprovado
+2027-01-01 12:30,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 12:30,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 90%: Casas Bahia em 13/12/2024,100%,aprovado
+2027-01-01 12:30,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,83 bi","9,2 a 11,2",aprovado
+2027-01-01 12:30,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 12:30,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 12:30,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 12:30,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,88 em Refrigeração","0,80",aprovado
+2027-01-01 12:30,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,1% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 12:30,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 12:30,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 12:30,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 12:30,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 12:30,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 12:30,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 12:30,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 12:30,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 12:30,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 12:30,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 12:30,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 12:30,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 12:30,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,2 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 13:01,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 13:01,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 13:01,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 13:01,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-01 13:01,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 13:01,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-01 13:01,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-01 13:01,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 13:01,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 13:01,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 13:01,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-01 13:01,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 13:01,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 13:01,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 13:01,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 13:01,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 13:01,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 13:01,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 13:01,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 13:01,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 13:01,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 13:01,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 13:01,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 13:01,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 13:01,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 13:01,2026-12-31,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-01 17:30,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 17:30,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 17:30,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 17:30,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-01 17:30,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 17:30,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-01 17:30,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-01 17:30,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 17:30,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 17:30,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 17:30,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-01 17:30,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 17:30,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 17:30,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 17:30,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 17:30,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 17:30,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 17:30,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 17:30,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 17:30,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 17:30,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 17:30,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 17:30,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 17:30,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 17:30,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 17:30,2026-12-31,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-01 17:52,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 17:52,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 17:52,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 17:52,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-01 17:52,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 17:52,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-01 17:52,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-01 17:52,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 17:52,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 17:52,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 17:52,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-01 17:52,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 17:52,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 17:52,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 17:52,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 17:52,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 17:52,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 17:52,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 17:52,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 17:52,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 17:52,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 17:52,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 17:52,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 17:52,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 17:52,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 17:52,2026-12-31,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-01 18:09,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 18:09,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 18:09,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 18:09,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-01 18:09,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 18:09,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-01 18:09,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-01 18:09,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 18:09,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 18:09,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 18:09,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-01 18:09,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 18:09,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 18:09,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 18:09,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 18:09,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 18:09,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 18:09,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 18:09,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 18:09,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 18:09,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 18:09,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 18:09,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 18:09,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 18:09,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 18:09,2026-12-31,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-01 18:28,2026-12-31,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-01 18:28,2026-12-31,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-01 18:28,2026-12-31,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-01 18:28,2026-12-31,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-01 18:28,2026-12-31,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-01 18:28,2026-12-31,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-01 18:28,2026-12-31,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-01 18:28,2026-12-31,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-01 18:28,2026-12-31,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-01 18:28,2026-12-31,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-01 18:28,2026-12-31,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-01 18:28,2026-12-31,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-01 18:28,2026-12-31,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-01 18:28,2026-12-31,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-01 18:28,2026-12-31,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-01 18:28,2026-12-31,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-01 18:28,2026-12-31,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-01 18:28,2026-12-31,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-01 18:28,2026-12-31,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-01 18:28,2026-12-31,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-01 18:28,2026-12-31,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-01 18:28,2026-12-31,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-01 18:28,2026-12-31,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-01 18:28,2026-12-31,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-01 18:28,2026-12-31,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-01 18:28,2026-12-31,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-02 10:37,2027-01-01,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-02 10:37,2027-01-01,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-02 10:37,2027-01-01,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-02 10:37,2027-01-01,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-02 10:37,2027-01-01,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-02 10:37,2027-01-01,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-02 10:37,2027-01-01,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-02 10:37,2027-01-01,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-02 10:37,2027-01-01,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-02 10:37,2027-01-01,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-02 10:37,2027-01-01,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-02 10:37,2027-01-01,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-02 10:37,2027-01-01,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-02 10:37,2027-01-01,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-02 10:37,2027-01-01,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-02 10:37,2027-01-01,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-02 10:37,2027-01-01,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-02 10:37,2027-01-01,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-02 10:37,2027-01-01,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-02 10:37,2027-01-01,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-02 10:37,2027-01-01,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-02 10:37,2027-01-01,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-02 10:37,2027-01-01,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-02 10:37,2027-01-01,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-02 10:37,2027-01-01,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-02 10:37,2027-01-01,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado
+2027-01-02 10:49,2027-01-01,V01,A02,Receita das vendas igual à receita do P&L,diferença de R$ 0,R$ 1,aprovado
+2027-01-02 10:49,2027-01-01,V02,A02,Balanço fecha todos os dias,"maior diferença de R$ 0,0000",R$ 1,aprovado
+2027-01-02 10:49,2027-01-01,V03,A02,Fluxo de caixa indireto explica a variação do caixa,"maior diferença de R$ 0,02",R$ 100,aprovado
+2027-01-02 10:49,2027-01-01,V04,A04,Caixa inicial mais movimento igual ao caixa final,"maior diferença de R$ 0,02",R$ 1,aprovado
+2027-01-02 10:49,2027-01-01,V05,A04,Carteira por cliente igual ao saldo do balanço,diferença de R$ 0,R$ 100,aprovado
+2027-01-02 10:49,2027-01-01,V06,A04,Nenhum cliente acima do limite de crédito em nenhum dia,maior uso de 89%: Ponto (ex Via Varejo) em 29/11/2024,100%,aprovado
+2027-01-02 10:49,2027-01-01,V07,A03,Receita líquida de 12 meses perto de R$ 10 bi,"R$ 9,80 bi","9,2 a 11,2",aprovado
+2027-01-02 10:49,2027-01-01,V08,A03,Ponte de DCM fecha do orçado ao realizado,maior diferença de R$ 0,R$ 2 mil,aprovado
+2027-01-02 10:49,2027-01-01,V09,A08,DCM mensal de cada categoria dentro da faixa,todas dentro,faixas das premissas,aprovado
+2027-01-02 10:49,2027-01-01,V10,A08,"DCM de 12 meses por produto dentro da faixa (tolerância de 1,2 p.p.)",todos dentro,faixas das premissas,aprovado
+2027-01-02 10:49,2027-01-01,V11,A05,Custo direto de cada categoria acompanha dólar e commodities com 60 a 90 dias de atraso,"menor correlação: 0,87 em Peças de reposição","0,80",aprovado
+2027-01-02 10:49,2027-01-01,V12,A07,"Custo total dividido em 70, 7, 5, 3 e 15","materiais 70,1% · manufatura 7,0% · logística 5,0% · garantia 3,0% · SG&A 14,8%",1 p.p. de cada alvo,aprovado
+2027-01-02 10:49,2027-01-01,V13,A07,Nenhum estoque negativo,0 casos,0,aprovado
+2027-01-02 10:49,2027-01-01,V14,A06,Tributo certo em cada regime (CBS e IBS só a partir de 2027),regimes separados,sem mistura,aprovado
+2027-01-02 10:49,2027-01-01,V15,A06,"Receita bruta menos incentivos e impostos igual à líquida, linha a linha",maior diferença de R$ 0,R$ 0,aprovado
+2027-01-02 10:49,2027-01-01,V16,A09,Sem venda duplicada,0 repetidas,0,aprovado
+2027-01-02 10:49,2027-01-01,V17,A09,Todos os dias carregados,0 dias sem dado,0,aprovado
+2027-01-02 10:49,2027-01-01,V18,A09,Sem campo vazio nas tabelas,0 vazios,0,aprovado
+2027-01-02 10:49,2027-01-01,V19,A09,"Toda venda tem produto, cliente e estado cadastrados",completo,completo,aprovado
+2027-01-02 10:49,2027-01-01,V20,A09,Resumo diário igual ao detalhe de vendas,diferença de R$ 0,R$ 0,aprovado
+2027-01-02 10:49,2027-01-01,V21,A02,"Cliente em recuperação judicial fica na carteira, com provisão",provisão presente em todos os dias,ao menos 30% do saldo,aprovado
+2027-01-02 10:49,2027-01-01,V22,A04,Carteira de cada cliente: saldo anterior mais notas menos recebimentos e baixas,"maior diferença de R$ 0,01",R$ 5,aprovado
+2027-01-02 10:49,2027-01-01,V23,A04,Fornecedores por dia iguais ao balanço,"diferença de R$ 0,00",R$ 1,aprovado
+2027-01-02 10:49,2027-01-01,V24,A09,Todo fato tem data de calendário e chaves que existem nos cadastros,completo,completo,aprovado
+2027-01-02 10:49,2027-01-01,V25,A08,Black Friday custa margem: DCM da venda direta cai na semana,"queda de 6,6 a 7,4 p.p.",ao menos 3 p.p.,aprovado
+2027-01-02 10:49,2027-01-01,V26,A07,"Volume mensal entre 600 mil e 900 mil peças, com reposição",de 611 mil (2026-02) a 897 mil (2024-11),600 mil a 900 mil,aprovado

@@ -1,0 +1,7 @@
+insumo,commodity,elasticidade_commodity,elasticidade_dolar,elasticidade_ipca,preco_ao_produtor,peso_preco_ao_produtor
+Aço,Minério de ferro (FRED),0.6,0.65,0.5,IPP Siderurgia (IBGE),0.5
+Resinas plásticas,Petróleo Brent (FRED),0.45,1.1,0.1,IPP Resinas e elastômeros (IBGE),0.5
+Cobre,Cobre (FRED),0.8,0.95,0.05,não usa,0.0
+Alumínio,Alumínio (FRED),0.8,0.95,0.05,não usa,0.0
+Eletrônica e compressores,Dólar e IPCA,0.0,0.85,0.05,não usa,0.0
+"Embalagem, vidro e outros",Dólar e IPCA,0.0,0.1,0.9,não usa,0.0

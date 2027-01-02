@@ -1,0 +1,2136 @@
+{
+ "empresa": "Whirlpool Brasil",
+ "aviso": "VALORES FICTÍCIOS, gerados por simulação para portfólio. Não são números oficiais de nenhuma empresa.",
+ "data_base": "2027-01-01",
+ "gerado_em": "2027-01-02T10:49-03:00",
+ "tabelas": [
+  {
+   "tabela": "dim_calendario",
+   "atualizacao": "Cadastro",
+   "descricao": "Um dia por linha: feriado, dia útil, semana, evento do varejo. Ligue as datas de todos os fatos aqui.",
+   "linhas": 1827,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "ano",
+     "tipo": "inteiro",
+     "descricao": "Ano"
+    },
+    {
+     "coluna": "trimestre",
+     "tipo": "texto",
+     "descricao": "Trimestre, como 2026T3"
+    },
+    {
+     "coluna": "mes",
+     "tipo": "inteiro",
+     "descricao": "Mês de 1 a 12"
+    },
+    {
+     "coluna": "nome_mes",
+     "tipo": "texto",
+     "descricao": "Nome do mês"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "semana_iso",
+     "tipo": "texto",
+     "descricao": "Semana ISO, como 2026-S52"
+    },
+    {
+     "coluna": "dia",
+     "tipo": "inteiro",
+     "descricao": "Dia do mês"
+    },
+    {
+     "coluna": "dia_semana",
+     "tipo": "inteiro",
+     "descricao": "0 é segunda e 6 é domingo"
+    },
+    {
+     "coluna": "nome_dia",
+     "tipo": "texto",
+     "descricao": "Nome do dia"
+    },
+    {
+     "coluna": "fim_de_semana",
+     "tipo": "inteiro",
+     "descricao": "1 se sábado ou domingo"
+    },
+    {
+     "coluna": "dia_util",
+     "tipo": "inteiro",
+     "descricao": "1 se dia útil no Brasil"
+    },
+    {
+     "coluna": "dia_util_do_mes",
+     "tipo": "inteiro",
+     "descricao": "Ordem do dia útil no mês"
+    },
+    {
+     "coluna": "dias_uteis_no_mes",
+     "tipo": "inteiro",
+     "descricao": "Total de dias úteis do mês"
+    },
+    {
+     "coluna": "dias_uteis_restantes",
+     "tipo": "inteiro",
+     "descricao": "Dias úteis que faltam no mês"
+    },
+    {
+     "coluna": "feriado",
+     "tipo": "texto",
+     "descricao": "Nome do feriado nacional"
+    },
+    {
+     "coluna": "evento_varejo",
+     "tipo": "texto",
+     "descricao": "Data comercial, como Black Friday"
+    },
+    {
+     "coluna": "realizado",
+     "tipo": "inteiro",
+     "descricao": "1 se o dia já tem dado real"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_produto",
+   "atualizacao": "Cadastro",
+   "descricao": "86 produtos de Brastemp e Consul com categoria, fábrica, cubagem, peso e preço de referência do site (dez/2026).",
+   "linhas": 100,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "produto_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do produto"
+    },
+    {
+     "coluna": "sku",
+     "tipo": "texto",
+     "descricao": "Modelo"
+    },
+    {
+     "coluna": "descricao",
+     "tipo": "texto",
+     "descricao": "Descrição"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "subcategoria",
+     "tipo": "texto",
+     "descricao": "Família do produto"
+    },
+    {
+     "coluna": "fabrica",
+     "tipo": "texto",
+     "descricao": "Fábrica de origem"
+    },
+    {
+     "coluna": "preco_consumidor_ref",
+     "tipo": "decimal",
+     "descricao": "Preço no site da marca em dez/2026, R$"
+    },
+    {
+     "coluna": "dcm_alvo",
+     "tipo": "decimal",
+     "descricao": "DCM de referência do produto"
+    },
+    {
+     "coluna": "cubagem_m3",
+     "tipo": "decimal",
+     "descricao": "Volume embalado, m3 (estimado)"
+    },
+    {
+     "coluna": "peso_kg",
+     "tipo": "decimal",
+     "descricao": "Peso, kg (estimado)"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_categoria",
+   "atualizacao": "Cadastro",
+   "descricao": "As 6 categorias com fábrica, faixa de DCM, frete por m3 e cobertura alvo. Um filtro só para todas as tabelas por categoria.",
+   "linhas": 7,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    },
+    {
+     "coluna": "fabrica",
+     "tipo": "texto",
+     "descricao": "Fábrica de origem"
+    },
+    {
+     "coluna": "dcm_minima",
+     "tipo": "decimal",
+     "descricao": "Piso da faixa de DCM"
+    },
+    {
+     "coluna": "dcm_maxima",
+     "tipo": "decimal",
+     "descricao": "Teto da faixa de DCM"
+    },
+    {
+     "coluna": "frete_m3",
+     "tipo": "decimal",
+     "descricao": "Frete de referência, R$ por m3"
+    },
+    {
+     "coluna": "cobertura_alvo_dias",
+     "tipo": "inteiro",
+     "descricao": "Cobertura de estoque desejada, dias"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_marca",
+   "atualizacao": "Cadastro",
+   "descricao": "Brastemp e Consul.",
+   "linhas": 2,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_insumo",
+   "atualizacao": "Cadastro",
+   "descricao": "Os 6 insumos, com a commodity que segue, a elasticidade ao dólar e o peso do preço ao produtor do IBGE.",
+   "linhas": 6,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "insumo",
+     "tipo": "texto",
+     "descricao": "Insumo"
+    },
+    {
+     "coluna": "commodity",
+     "tipo": "texto",
+     "descricao": "Commodity da fórmula de contrato"
+    },
+    {
+     "coluna": "elasticidade_commodity",
+     "tipo": "decimal",
+     "descricao": "Quanto o insumo sobe para cada 1% da commodity"
+    },
+    {
+     "coluna": "elasticidade_dolar",
+     "tipo": "decimal",
+     "descricao": "Quanto o insumo sobe para cada 1% do dólar"
+    },
+    {
+     "coluna": "elasticidade_ipca",
+     "tipo": "decimal",
+     "descricao": "Quanto o insumo sobe para cada 1% do IPCA"
+    },
+    {
+     "coluna": "preco_ao_produtor",
+     "tipo": "texto",
+     "descricao": "Série do IBGE usada junto com a fórmula"
+    },
+    {
+     "coluna": "peso_preco_ao_produtor",
+     "tipo": "decimal",
+     "descricao": "Peso da série do IBGE no índice"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_cliente",
+   "atualizacao": "Cadastro",
+   "descricao": "27 clientes com grupo econômico, canal, prazo e limite de partida (o limite de cada dia está no contas a receber).",
+   "linhas": 28,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "cliente_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do cliente"
+    },
+    {
+     "coluna": "cliente",
+     "tipo": "texto",
+     "descricao": "Nome do cliente"
+    },
+    {
+     "coluna": "grupo_economico",
+     "tipo": "texto",
+     "descricao": "Grupo a que pertence"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "prazo_dias",
+     "tipo": "inteiro",
+     "descricao": "Prazo médio de recebimento, dias"
+    },
+    {
+     "coluna": "incentivo_medio",
+     "tipo": "decimal",
+     "descricao": "Verba e desconto médios sobre a tabela"
+    },
+    {
+     "coluna": "limite_credito_mi",
+     "tipo": "inteiro",
+     "descricao": "Limite de crédito, R$ milhões"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_canal",
+   "atualizacao": "Cadastro",
+   "descricao": "Os 6 canais de venda.",
+   "linhas": 6,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "descricao",
+     "tipo": "texto",
+     "descricao": "Descrição"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_uf",
+   "atualizacao": "Cadastro",
+   "descricao": "27 estados com região e parte da demanda (renda e varejo do IBGE).",
+   "linhas": 27,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "uf",
+     "tipo": "texto",
+     "descricao": "Sigla do estado"
+    },
+    {
+     "coluna": "estado",
+     "tipo": "texto",
+     "descricao": "Nome do estado"
+    },
+    {
+     "coluna": "regiao",
+     "tipo": "texto",
+     "descricao": "Região"
+    },
+    {
+     "coluna": "parte_demanda_pct",
+     "tipo": "decimal",
+     "descricao": "Parte da demanda nacional, %"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_conta",
+   "atualizacao": "Cadastro",
+   "descricao": "Plano de contas do P&L com o código equivalente das demonstrações da CVM.",
+   "linhas": 32,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "conta_id",
+     "tipo": "inteiro",
+     "descricao": "Chave da conta"
+    },
+    {
+     "coluna": "conta",
+     "tipo": "texto",
+     "descricao": "Nome da conta"
+    },
+    {
+     "coluna": "grupo",
+     "tipo": "texto",
+     "descricao": "Grupo da conta"
+    },
+    {
+     "coluna": "tipo",
+     "tipo": "texto",
+     "descricao": "Tipo"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    },
+    {
+     "coluna": "codigo_cvm",
+     "tipo": "texto",
+     "descricao": "Código da conta na CVM"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_agente",
+   "atualizacao": "Cadastro",
+   "descricao": "Os 10 agentes de finanças, os 4 executivos que avaliam e a quem cada um reporta.",
+   "linhas": 14,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "agente_id",
+     "tipo": "texto",
+     "descricao": "Agente dono"
+    },
+    {
+     "coluna": "agente",
+     "tipo": "texto",
+     "descricao": "Nome do agente"
+    },
+    {
+     "coluna": "nivel",
+     "tipo": "inteiro",
+     "descricao": "Nível no organograma"
+    },
+    {
+     "coluna": "reporta_a",
+     "tipo": "texto",
+     "descricao": "Agente a quem reporta"
+    },
+    {
+     "coluna": "valida",
+     "tipo": "texto",
+     "descricao": "Agente que confere o trabalho"
+    },
+    {
+     "coluna": "missao",
+     "tipo": "texto",
+     "descricao": "Missão"
+    },
+    {
+     "coluna": "cadencia",
+     "tipo": "texto",
+     "descricao": "Frequência dos rituais"
+    }
+   ]
+  },
+  {
+   "tabela": "dim_evento",
+   "atualizacao": "Cadastro",
+   "descricao": "Fatos que mexem na história: recuperação judicial, enchente, reajuste de preço.",
+   "linhas": 16,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "evento_id",
+     "tipo": "texto",
+     "descricao": "Chave do evento"
+    },
+    {
+     "coluna": "inicio",
+     "tipo": "data",
+     "descricao": "Início"
+    },
+    {
+     "coluna": "fim",
+     "tipo": "data",
+     "descricao": "Fim"
+    },
+    {
+     "coluna": "escopo",
+     "tipo": "texto",
+     "descricao": "O que o evento afeta"
+    },
+    {
+     "coluna": "chave",
+     "tipo": "texto",
+     "descricao": "Cliente, categoria ou estado afetado"
+    },
+    {
+     "coluna": "multiplicador_receita",
+     "tipo": "decimal",
+     "descricao": "Fator sobre a venda"
+    },
+    {
+     "coluna": "ajuste_dcm_pp",
+     "tipo": "decimal",
+     "descricao": "Ajuste de DCM em pontos percentuais"
+    },
+    {
+     "coluna": "afeta_total",
+     "tipo": "inteiro",
+     "descricao": "1 se muda o total e 0 se só redistribui"
+    },
+    {
+     "coluna": "tipo",
+     "tipo": "texto",
+     "descricao": "Tipo"
+    },
+    {
+     "coluna": "descricao",
+     "tipo": "texto",
+     "descricao": "Descrição"
+    },
+    {
+     "coluna": "fonte",
+     "tipo": "texto",
+     "descricao": "De onde veio"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_vendas",
+   "atualizacao": "Diário",
+   "descricao": "O detalhe de tudo: dia, produto, cliente e estado, da receita bruta à DCM.",
+   "linhas": 797705,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "produto_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do produto"
+    },
+    {
+     "coluna": "cliente_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do cliente"
+    },
+    {
+     "coluna": "uf",
+     "tipo": "texto",
+     "descricao": "Sigla do estado"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_bruta",
+     "tipo": "inteiro",
+     "descricao": "Preço de tabela com impostos, R$"
+    },
+    {
+     "coluna": "incentivos",
+     "tipo": "inteiro",
+     "descricao": "Verbas, descontos e devoluções, R$"
+    },
+    {
+     "coluna": "impostos",
+     "tipo": "inteiro",
+     "descricao": "Impostos sobre vendas, R$"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_resumo_diario",
+   "atualizacao": "Diário",
+   "descricao": "Comece por aqui. Real e Orçado por dia, categoria, marca e canal.",
+   "linhas": 127074,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_resumo_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Versão leve: Real e Orçado por mês, categoria, marca e canal. O mês aberto compara os mesmos dias.",
+   "linhas": 4896,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_resumo_90_dias",
+   "atualizacao": "Diário",
+   "descricao": "Versão leve do resumo diário, para planilhas: últimos 90 dias.",
+   "linhas": 8700,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_uf_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Receita e margem por mês, estado, categoria e marca: pronta para mapa.",
+   "linhas": 11790,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "uf",
+     "tipo": "texto",
+     "descricao": "Sigla do estado"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_produto_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Receita, margem bruta e DCM por mês, produto e canal: responde rápido a pergunta de margem por produto.",
+   "linhas": 18155,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "produto_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do produto"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_orcamento_produto_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Orçamento por produto.",
+   "linhas": 4800,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "produto_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do produto"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_orcamento_cliente_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Orçamento por cliente.",
+   "linhas": 1344,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "cliente_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do cliente"
+    },
+    {
+     "coluna": "quantidade",
+     "tipo": "inteiro",
+     "descricao": "Unidades"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "custo_materiais",
+     "tipo": "inteiro",
+     "descricao": "Materiais diretos, R$"
+    },
+    {
+     "coluna": "custo_manufatura",
+     "tipo": "inteiro",
+     "descricao": "Manufatura, R$"
+    },
+    {
+     "coluna": "custo_logistica",
+     "tipo": "inteiro",
+     "descricao": "Frete e armazenagem, R$"
+    },
+    {
+     "coluna": "custo_garantia",
+     "tipo": "inteiro",
+     "descricao": "Garantia e assistência, R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_orcamento_uf_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Orçamento de receita por estado.",
+   "linhas": 1296,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "uf",
+     "tipo": "texto",
+     "descricao": "Sigla do estado"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_resultado_diario",
+   "atualizacao": "Diário",
+   "descricao": "P&L completo por dia, Real e Orçado, no formato conta e valor.",
+   "linhas": 81856,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "conta_id",
+     "tipo": "inteiro",
+     "descricao": "Chave da conta"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_resultado_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "P&L por mês, Real e Orçado.",
+   "linhas": 2720,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "conta_id",
+     "tipo": "inteiro",
+     "descricao": "Chave da conta"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    },
+    {
+     "coluna": "mes_fechado",
+     "tipo": "inteiro",
+     "descricao": "1 se o mês terminou"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_sga_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Despesas administrativas por pacote e área, Real e Orçado.",
+   "linhas": 3145,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "cenario",
+     "tipo": "texto",
+     "descricao": "Real ou Orçado"
+    },
+    {
+     "coluna": "pacote",
+     "tipo": "texto",
+     "descricao": "Pacote de despesa"
+    },
+    {
+     "coluna": "area",
+     "tipo": "texto",
+     "descricao": "Área responsável"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_impostos_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Impostos sobre vendas por tributo. Em 2027 entram CBS e IBS.",
+   "linhas": 111,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "tributo",
+     "tipo": "texto",
+     "descricao": "Tributo"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    },
+    {
+     "coluna": "parte_da_nota_faturada",
+     "tipo": "decimal",
+     "descricao": "Tributo sobre a nota faturada"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_caixa_diario",
+   "atualizacao": "Diário",
+   "descricao": "Entradas e saídas de caixa por linha (método direto).",
+   "linhas": 5904,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "linha_id",
+     "tipo": "inteiro",
+     "descricao": "Ordem da linha de caixa"
+    },
+    {
+     "coluna": "linha",
+     "tipo": "texto",
+     "descricao": "Linha do fluxo de caixa"
+    },
+    {
+     "coluna": "grupo",
+     "tipo": "texto",
+     "descricao": "Grupo da conta"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_saldo_caixa_diario",
+   "atualizacao": "Diário",
+   "descricao": "Caixa, dívida bruta e dívida líquida no fim de cada dia.",
+   "linhas": 1097,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "caixa_inicial",
+     "tipo": "decimal",
+     "descricao": "Caixa no começo do dia, R$"
+    },
+    {
+     "coluna": "caixa_final",
+     "tipo": "decimal",
+     "descricao": "Caixa no fim do dia, R$"
+    },
+    {
+     "coluna": "divida_bruta",
+     "tipo": "decimal",
+     "descricao": "Empréstimos, R$"
+    },
+    {
+     "coluna": "divida_liquida",
+     "tipo": "decimal",
+     "descricao": "Empréstimos menos caixa, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_fornecedores_diario",
+   "atualizacao": "Diário",
+   "descricao": "Contas a pagar por tipo: risco sacado, materiais nacionais, importados e serviços, com compras, pagamentos, saldo e prazo.",
+   "linhas": 4388,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "tipo_fornecedor",
+     "tipo": "texto",
+     "descricao": "Tipo de conta a pagar"
+    },
+    {
+     "coluna": "compras_no_dia",
+     "tipo": "decimal",
+     "descricao": "Compras do dia, com imposto da nota, R$"
+    },
+    {
+     "coluna": "pago_no_dia",
+     "tipo": "decimal",
+     "descricao": "Pago no dia, R$"
+    },
+    {
+     "coluna": "saldo_a_pagar",
+     "tipo": "decimal",
+     "descricao": "Saldo em aberto, R$"
+    },
+    {
+     "coluna": "prazo_dias",
+     "tipo": "inteiro",
+     "descricao": "Prazo médio de recebimento, dias"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_balanco_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Balanço no fim de cada mês. O mês aberto traz a posição do último dia.",
+   "linhas": 722,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "data_posicao",
+     "tipo": "data",
+     "descricao": "Data do saldo"
+    },
+    {
+     "coluna": "grupo",
+     "tipo": "texto",
+     "descricao": "Grupo da conta"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    },
+    {
+     "coluna": "conta",
+     "tipo": "texto",
+     "descricao": "Nome da conta"
+    },
+    {
+     "coluna": "saldo",
+     "tipo": "decimal",
+     "descricao": "Saldo, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_fluxo_caixa_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Fluxo de caixa pelo método indireto, na ordem das demonstrações publicadas.",
+   "linhas": 518,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "codigo_cvm",
+     "tipo": "texto",
+     "descricao": "Código da conta na CVM"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    },
+    {
+     "coluna": "linha",
+     "tipo": "texto",
+     "descricao": "Linha do fluxo de caixa"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_contas_receber_diario",
+   "atualizacao": "Diário",
+   "descricao": "Carteira por cliente: a vencer, vencido, em recuperação judicial, provisão, baixa, limite e uso do limite.",
+   "linhas": 30716,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "cliente_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do cliente"
+    },
+    {
+     "coluna": "saldo_a_receber",
+     "tipo": "decimal",
+     "descricao": "Saldo em aberto do cliente, R$ (a vencer, vencido e em recuperação judicial)"
+    },
+    {
+     "coluna": "a_vencer",
+     "tipo": "decimal",
+     "descricao": "Parte a vencer, R$"
+    },
+    {
+     "coluna": "vencido",
+     "tipo": "decimal",
+     "descricao": "Parte vencida, fora da recuperação judicial, R$"
+    },
+    {
+     "coluna": "em_recuperacao_judicial",
+     "tipo": "decimal",
+     "descricao": "Parte congelada no processo, R$"
+    },
+    {
+     "coluna": "provisao_perda",
+     "tipo": "decimal",
+     "descricao": "Provisão para perda do cliente, R$"
+    },
+    {
+     "coluna": "faturado_no_dia",
+     "tipo": "decimal",
+     "descricao": "Notas emitidas no dia, R$"
+    },
+    {
+     "coluna": "recebido_no_dia",
+     "tipo": "decimal",
+     "descricao": "Recebido no dia, R$"
+    },
+    {
+     "coluna": "seguro_recebido_no_dia",
+     "tipo": "decimal",
+     "descricao": "Seguro de crédito recebido, R$"
+    },
+    {
+     "coluna": "baixado_no_dia",
+     "tipo": "decimal",
+     "descricao": "Baixado como perda, R$"
+    },
+    {
+     "coluna": "limite_credito",
+     "tipo": "decimal",
+     "descricao": "Limite do dia, R$"
+    },
+    {
+     "coluna": "uso_do_limite",
+     "tipo": "decimal",
+     "descricao": "Saldo fora da recuperação judicial dividido pelo limite"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_estoque_diario",
+   "atualizacao": "Diário",
+   "descricao": "Produção, venda, estoque e cobertura por produto.",
+   "linhas": 109700,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "produto_id",
+     "tipo": "inteiro",
+     "descricao": "Chave do produto"
+    },
+    {
+     "coluna": "producao_un",
+     "tipo": "inteiro",
+     "descricao": "Unidades produzidas"
+    },
+    {
+     "coluna": "venda_un",
+     "tipo": "inteiro",
+     "descricao": "Unidades vendidas"
+    },
+    {
+     "coluna": "estoque_final_un",
+     "tipo": "inteiro",
+     "descricao": "Estoque no fim do dia, unidades"
+    },
+    {
+     "coluna": "valor_estoque",
+     "tipo": "inteiro",
+     "descricao": "Estoque ao custo, R$"
+    },
+    {
+     "coluna": "cobertura_dias",
+     "tipo": "decimal",
+     "descricao": "Estoque dividido pela venda média de 28 dias"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_mercado_diario",
+   "atualizacao": "Diário",
+   "descricao": "Dólar, Selic, petróleo, cobre, alumínio, minério, IPCA e preço ao produtor de aço e resinas. Dados reais (Banco Central, FRED e IBGE).",
+   "linhas": 1097,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "dolar",
+     "tipo": "decimal",
+     "descricao": "Dólar de venda (PTAX)"
+    },
+    {
+     "coluna": "selic_aa",
+     "tipo": "decimal",
+     "descricao": "Meta Selic, % ao ano"
+    },
+    {
+     "coluna": "petroleo_brent_usd",
+     "tipo": "decimal",
+     "descricao": "Petróleo Brent, US$ por barril"
+    },
+    {
+     "coluna": "cobre_usd_t",
+     "tipo": "decimal",
+     "descricao": "Cobre, US$ por tonelada"
+    },
+    {
+     "coluna": "aluminio_usd_t",
+     "tipo": "decimal",
+     "descricao": "Alumínio, US$ por tonelada"
+    },
+    {
+     "coluna": "minerio_ferro_usd_t",
+     "tipo": "decimal",
+     "descricao": "Minério de ferro, US$ por tonelada"
+    },
+    {
+     "coluna": "ipp_siderurgia",
+     "tipo": "decimal",
+     "descricao": "Preço ao produtor do aço no Brasil (IBGE), índice"
+    },
+    {
+     "coluna": "ipp_resinas",
+     "tipo": "decimal",
+     "descricao": "Preço ao produtor de resinas no Brasil (IBGE), índice"
+    },
+    {
+     "coluna": "ipca_indice",
+     "tipo": "decimal",
+     "descricao": "Índice de preços IPCA"
+    },
+    {
+     "coluna": "provisorio",
+     "tipo": "inteiro",
+     "descricao": "1 se alguma fonte ainda pode revisar o dia"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_custo_indice_diario",
+   "atualizacao": "Diário",
+   "descricao": "Índices de custo e preço por categoria e insumo. Base 100 em 30/12/2026.",
+   "linhas": 7679,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "indice_materiais",
+     "tipo": "decimal",
+     "descricao": "Custo de materiais que já está no P&L"
+    },
+    {
+     "coluna": "indice_custo_direto",
+     "tipo": "decimal",
+     "descricao": "Custo direto total"
+    },
+    {
+     "coluna": "indice_preco",
+     "tipo": "decimal",
+     "descricao": "Preço líquido"
+    },
+    {
+     "coluna": "indice_materiais_orcado",
+     "tipo": "decimal",
+     "descricao": "Custo de materiais previsto no orçamento"
+    },
+    {
+     "coluna": "indice_materiais_em_formacao",
+     "tipo": "decimal",
+     "descricao": "Mercado dos últimos 30 dias: chega ao custo em 60 a 90 dias"
+    },
+    {
+     "coluna": "insumo_aco",
+     "tipo": "decimal",
+     "descricao": "Índice do aço"
+    },
+    {
+     "coluna": "insumo_resinas",
+     "tipo": "decimal",
+     "descricao": "Índice das resinas"
+    },
+    {
+     "coluna": "insumo_cobre",
+     "tipo": "decimal",
+     "descricao": "Índice do cobre"
+    },
+    {
+     "coluna": "insumo_aluminio",
+     "tipo": "decimal",
+     "descricao": "Índice do alumínio"
+    },
+    {
+     "coluna": "insumo_eletronica",
+     "tipo": "decimal",
+     "descricao": "Índice de eletrônica e compressores"
+    },
+    {
+     "coluna": "insumo_outros",
+     "tipo": "decimal",
+     "descricao": "Índice de embalagem, vidro e outros"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_sellout_semanal",
+   "atualizacao": "Semanal",
+   "descricao": "Venda da fábrica ao varejo, venda do varejo ao consumidor (estimada) e estoque no canal.",
+   "linhas": 5024,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "semana_iso",
+     "tipo": "texto",
+     "descricao": "Semana ISO, como 2026-S52"
+    },
+    {
+     "coluna": "semana_inicio",
+     "tipo": "data",
+     "descricao": "Primeiro dia da semana"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "marca",
+     "tipo": "texto",
+     "descricao": "Brastemp ou Consul"
+    },
+    {
+     "coluna": "canal",
+     "tipo": "texto",
+     "descricao": "Canal de venda"
+    },
+    {
+     "coluna": "venda_ao_varejo_un",
+     "tipo": "inteiro",
+     "descricao": "Unidades da fábrica ao varejo"
+    },
+    {
+     "coluna": "venda_ao_consumidor_un",
+     "tipo": "inteiro",
+     "descricao": "Unidades do varejo ao consumidor"
+    },
+    {
+     "coluna": "estoque_no_canal_un",
+     "tipo": "inteiro",
+     "descricao": "Unidades paradas no varejo"
+    },
+    {
+     "coluna": "semanas_de_estoque",
+     "tipo": "decimal",
+     "descricao": "Estoque no canal em semanas de venda"
+    },
+    {
+     "coluna": "semana_completa",
+     "tipo": "inteiro",
+     "descricao": "1 se a semana tem 7 dias"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_ponte_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Ponte da DCM orçada à realizada por categoria: pronta para gráfico de cascata.",
+   "linhas": 2331,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "ordem",
+     "tipo": "inteiro",
+     "descricao": "Ordem de exibição"
+    },
+    {
+     "coluna": "efeito",
+     "tipo": "texto",
+     "descricao": "Passo da ponte"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    },
+    {
+     "coluna": "mes_fechado",
+     "tipo": "inteiro",
+     "descricao": "1 se o mês terminou"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_materiais_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Custo de materiais por categoria e insumo, com efeito de câmbio, commodity, inflação e volume.",
+   "linhas": 1554,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "insumo",
+     "tipo": "texto",
+     "descricao": "Insumo"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    },
+    {
+     "coluna": "valor_orcado",
+     "tipo": "decimal",
+     "descricao": "Valor no orçamento, R$"
+    },
+    {
+     "coluna": "efeito_volume_mix",
+     "tipo": "decimal",
+     "descricao": "Diferença por volume e mix, R$"
+    },
+    {
+     "coluna": "efeito_cambio",
+     "tipo": "decimal",
+     "descricao": "Diferença por câmbio, R$"
+    },
+    {
+     "coluna": "efeito_commodity",
+     "tipo": "decimal",
+     "descricao": "Diferença por preço da commodity, R$"
+    },
+    {
+     "coluna": "efeito_inflacao",
+     "tipo": "decimal",
+     "descricao": "Diferença por inflação, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_demonstracoes_trimestrais",
+   "atualizacao": "Trimestral",
+   "descricao": "Demonstrações no padrão CVM: simulado ao lado do publicado pela controladora.",
+   "linhas": 221,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_trimestre",
+     "tipo": "data",
+     "descricao": "Primeiro dia do trimestre: ligue no calendário"
+    },
+    {
+     "coluna": "trimestre",
+     "tipo": "texto",
+     "descricao": "Trimestre, como 2026T3"
+    },
+    {
+     "coluna": "codigo_cvm",
+     "tipo": "texto",
+     "descricao": "Código da conta na CVM"
+    },
+    {
+     "coluna": "conta",
+     "tipo": "texto",
+     "descricao": "Nome da conta"
+    },
+    {
+     "coluna": "simulado_mi",
+     "tipo": "decimal",
+     "descricao": "Valor simulado, R$ milhões"
+    },
+    {
+     "coluna": "publicado_controladora_mi",
+     "tipo": "decimal",
+     "descricao": "Valor real publicado pela controladora Whirlpool S.A., R$ milhões"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_projecao_mensal",
+   "atualizacao": "Mensal",
+   "descricao": "Projeção do ano refeita a cada fechamento: meses fechados pelo real, meses seguintes pelo orçado corrigido.",
+   "linhas": 3024,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "data_mes",
+     "tipo": "data",
+     "descricao": "Primeiro dia do mês: ligue no calendário"
+    },
+    {
+     "coluna": "versao",
+     "tipo": "texto",
+     "descricao": "Último mês fechado quando a projeção foi feita"
+    },
+    {
+     "coluna": "ano_mes",
+     "tipo": "texto",
+     "descricao": "Mês no formato AAAA-MM"
+    },
+    {
+     "coluna": "categoria",
+     "tipo": "texto",
+     "descricao": "Uma das 6 categorias"
+    },
+    {
+     "coluna": "situacao",
+     "tipo": "texto",
+     "descricao": "Realizado ou Projetado"
+    },
+    {
+     "coluna": "receita_liquida",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida (faturamento), R$"
+    },
+    {
+     "coluna": "margem_bruta",
+     "tipo": "inteiro",
+     "descricao": "Receita líquida menos materiais e manufatura, R$"
+    },
+    {
+     "coluna": "dcm",
+     "tipo": "inteiro",
+     "descricao": "Margem de contribuição direta: margem bruta menos logística e garantia, R$"
+    }
+   ]
+  },
+  {
+   "tabela": "fato_kpi_diario",
+   "atualizacao": "Diário",
+   "descricao": "20 indicadores por dia com meta, farol e agente dono.",
+   "linhas": 21758,
+   "comece_por_aqui": true,
+   "colunas": [
+    {
+     "coluna": "data",
+     "tipo": "data",
+     "descricao": "Dia do lançamento"
+    },
+    {
+     "coluna": "kpi_id",
+     "tipo": "texto",
+     "descricao": "Chave do indicador"
+    },
+    {
+     "coluna": "indicador",
+     "tipo": "texto",
+     "descricao": "Nome do indicador"
+    },
+    {
+     "coluna": "agente_id",
+     "tipo": "texto",
+     "descricao": "Agente dono"
+    },
+    {
+     "coluna": "unidade",
+     "tipo": "texto",
+     "descricao": "%, R$, dias ou itens (percentual em fração)"
+    },
+    {
+     "coluna": "valor",
+     "tipo": "decimal",
+     "descricao": "Valor em R$ (custo e saída são negativos no P&L e no caixa)"
+    },
+    {
+     "coluna": "meta",
+     "tipo": "decimal",
+     "descricao": "Referência do dia"
+    },
+    {
+     "coluna": "farol",
+     "tipo": "texto",
+     "descricao": "verde, amarelo, vermelho ou informativo"
+    }
+   ]
+  },
+  {
+   "tabela": "log_execucoes",
+   "atualizacao": "Governança",
+   "descricao": "Cada rodada da rotina: quando, até que dia, quantas linhas, se o passado ficou intacto.",
+   "linhas": 17,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "rodada",
+     "tipo": "texto",
+     "descricao": "Data e hora da rodada"
+    },
+    {
+     "coluna": "data_base",
+     "tipo": "texto",
+     "descricao": "Último dia carregado"
+    },
+    {
+     "coluna": "dias_novos",
+     "tipo": "inteiro",
+     "descricao": "Dias que entraram na rodada"
+    },
+    {
+     "coluna": "linhas_de_venda",
+     "tipo": "inteiro",
+     "descricao": "Linhas em fato_vendas"
+    },
+    {
+     "coluna": "passado",
+     "tipo": "texto",
+     "descricao": "intacto ou revisado"
+    },
+    {
+     "coluna": "avisos",
+     "tipo": "texto",
+     "descricao": "Alertas de fonte ou regra"
+    },
+    {
+     "coluna": "assinatura",
+     "tipo": "texto",
+     "descricao": "Impressão digital das vendas até a data base"
+    },
+    {
+     "coluna": "segundos",
+     "tipo": "decimal",
+     "descricao": "Duração"
+    }
+   ]
+  },
+  {
+   "tabela": "log_validacoes",
+   "atualizacao": "Governança",
+   "descricao": "Resultado das 26 regras em cada rodada.",
+   "linhas": 432,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "rodada",
+     "tipo": "texto",
+     "descricao": "Data e hora da rodada"
+    },
+    {
+     "coluna": "data_base",
+     "tipo": "texto",
+     "descricao": "Último dia carregado"
+    },
+    {
+     "coluna": "regra_id",
+     "tipo": "texto",
+     "descricao": "Chave da regra"
+    },
+    {
+     "coluna": "agente_id",
+     "tipo": "texto",
+     "descricao": "Agente dono"
+    },
+    {
+     "coluna": "regra",
+     "tipo": "texto",
+     "descricao": "Regra"
+    },
+    {
+     "coluna": "resultado",
+     "tipo": "texto",
+     "descricao": "O que foi encontrado"
+    },
+    {
+     "coluna": "criterio",
+     "tipo": "texto",
+     "descricao": "Limite aceito"
+    },
+    {
+     "coluna": "status",
+     "tipo": "texto",
+     "descricao": "aprovado, atenção ou reprovado"
+    }
+   ]
+  },
+  {
+   "tabela": "log_reunioes",
+   "atualizacao": "Governança",
+   "descricao": "Atas: tema, constatação, decisão, dono e prazo.",
+   "linhas": 516,
+   "comece_por_aqui": false,
+   "colunas": [
+    {
+     "coluna": "ata_id",
+     "tipo": "texto",
+     "descricao": "Chave da ata"
+    },
+    {
+     "coluna": "data_reuniao",
+     "tipo": "texto",
+     "descricao": "Data da reunião"
+    },
+    {
+     "coluna": "tipo",
+     "tipo": "texto",
+     "descricao": "Tipo"
+    },
+    {
+     "coluna": "item",
+     "tipo": "inteiro",
+     "descricao": "Ordem do item"
+    },
+    {
+     "coluna": "tema",
+     "tipo": "texto",
+     "descricao": "Tema"
+    },
+    {
+     "coluna": "constatacao",
+     "tipo": "texto",
+     "descricao": "O que os números mostraram"
+    },
+    {
+     "coluna": "decisao",
+     "tipo": "texto",
+     "descricao": "O que foi decidido"
+    },
+    {
+     "coluna": "responsavel_id",
+     "tipo": "texto",
+     "descricao": "Agente responsável"
+    },
+    {
+     "coluna": "prazo",
+     "tipo": "texto",
+     "descricao": "Prazo"
+    },
+    {
+     "coluna": "origem",
+     "tipo": "texto",
+     "descricao": "rotina ou montagem"
+    }
+   ]
+  }
+ ]
+}

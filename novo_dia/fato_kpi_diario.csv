@@ -1,0 +1,21 @@
+data,kpi_id,indicador,agente_id,unidade,valor,meta,farol
+2027-01-01,K01,Receita líquida do dia,A08,R$,5980788.0,7068564.93489,informativo
+2027-01-01,K02,Receita do mês contra o orçado,A03,%,-0.15389,0.0,vermelho
+2027-01-01,K03,Receita do mês contra o ano anterior,A08,%,-0.09437,0.0,vermelho
+2027-01-01,K04,DCM do mês,A03,%,0.23055,0.18462,verde
+2027-01-01,K05,Projeção de receita do mês,A03,R$,659532288.98608,779487052.76855,vermelho
+2027-01-01,K06,EBIT acumulado no ano,A02,R$,-2451531.62503,-2162286.83764,verde
+2027-01-01,K07,Caixa e aplicações,A04,R$,1161347407.16308,950000000.0,verde
+2027-01-01,K08,Dívida líquida,A04,R$,-1347407.16308,300000000.0,verde
+2027-01-01,K09,Vencidos e em recuperação judicial sobre a carteira,A04,%,0.21038,0.03,vermelho
+2027-01-01,K10,Maior grupo de clientes na receita de 12 meses,A08,%,0.15475,0.16,verde
+2027-01-01,K11,Custo de materiais contra o orçado,A05,%,0.0,0.0,verde
+2027-01-01,K12,Dólar contra o câmbio orçado,A05,%,0.02285,0.0,amarelo
+2027-01-01,K13,Frete sobre a receita do mês,A07,%,0.07105,0.05,vermelho
+2027-01-01,K14,Cobertura de estoque,A07,dias,35.78004,28.0,verde
+2027-01-01,K15,Produtos sem estoque,A07,itens,0.0,0.0,verde
+2027-01-01,K16,Carga de impostos sobre a nota,A06,%,0.20388,,informativo
+2027-01-01,K17,SG&A sobre o custo total em 12 meses,A02,%,0.14841,0.15,verde
+2027-01-01,K18,Venda direta (D2C) na receita do mês,A08,%,0.7249,,informativo
+2027-01-01,K19,Maior grupo de clientes na carteira a receber,A04,%,0.24976,0.3,verde
+2027-01-01,K20,Risco sacado em aberto,A04,R$,2304968472.80477,2300000000.0,amarelo

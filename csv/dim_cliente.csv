@@ -1,0 +1,29 @@
+cliente_id,cliente,grupo_economico,canal,prazo_dias,incentivo_medio,limite_credito_mi
+1,Casas Bahia,Grupo Casas Bahia,Varejo nacional,146,0.128,1000
+2,Ponto (ex Via Varejo),Grupo Casas Bahia,Varejo nacional,146,0.125,200
+3,Magazine Luiza,Magazine Luiza,Varejo nacional,90,0.124,900
+4,Havan,Havan,Varejo nacional,70,0.092,260
+5,Carrefour,Grupo Carrefour Brasil,Varejo nacional,66,0.11,120
+6,Fast Shop,Fast Shop,Varejo nacional,60,0.105,90
+7,Leroy Merlin,Grupo Adeo,Varejo nacional,56,0.088,70
+8,Lojas Cem,Lojas Cem,Varejo regional,50,0.078,170
+9,Gazin,Gazin,Varejo regional,68,0.084,170
+10,Armazém Paraíba,Grupo Claudino,Varejo regional,74,0.08,120
+11,Lojas Colombo,Lojas Colombo,Varejo regional,72,0.082,85
+12,Koerich,Koerich,Varejo regional,64,0.078,75
+13,Quero-Quero,Lojas Quero-Quero,Varejo regional,76,0.08,85
+14,Berlanda,Lojas Berlanda,Varejo regional,62,0.076,50
+15,Zenir,Zenir,Varejo regional,70,0.078,50
+16,Bemol,Bemol,Varejo regional,58,0.074,65
+17,Eletrozema,Grupo Zema,Varejo regional,66,0.078,60
+18,Novo Mundo,Novo Mundo,Varejo regional,64,0.08,45
+19,Demais redes regionais,Diversos,Varejo regional,60,0.074,320
+20,Mercado Livre,Mercado Livre,Marketplace,40,0.09,500
+21,Amazon,Amazon Brasil,Marketplace,48,0.092,280
+22,Demais marketplaces,Diversos,Marketplace,40,0.095,60
+23,Compra Certa,Venda própria,D2C,9,0.055,400
+24,Loja Brastemp,Venda própria,D2C,9,0.052,250
+25,Loja Consul,Venda própria,D2C,9,0.052,180
+26,Compra Direta Empresas,Venda própria,B2B,38,0.045,160
+27,Martins Atacado,Martins,Atacado,58,0.082,85
+28,Rede autorizada,Assistências técnicas,B2B,35,0.04,20

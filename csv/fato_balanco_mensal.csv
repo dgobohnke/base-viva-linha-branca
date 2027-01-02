@@ -1,0 +1,723 @@
+data_mes,ano_mes,data_posicao,grupo,ordem,conta,saldo
+2023-12-01,2023-12,2023-12-31,Ativo,1,Caixa e aplicações,1285000000.0
+2023-12-01,2023-12,2023-12-31,Ativo,2,Contas a receber de clientes,2392444352.3
+2023-12-01,2023-12,2023-12-31,Ativo,3,Provisão para perda de crédito,-4662050.72
+2023-12-01,2023-12,2023-12-31,Ativo,4,Estoque de produto acabado,486025125.23
+2023-12-01,2023-12,2023-12-31,Ativo,5,Estoque de matéria-prima,600129198.55
+2023-12-01,2023-12,2023-12-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2023-12-01,2023-12,2023-12-31,Ativo,7,IR e CSLL diferidos,1571315.12
+2023-12-01,2023-12,2023-12-31,Ativo,8,Outros ativos líquidos,950000000.0
+2023-12-01,2023-12,2023-12-31,Ativo,9,Imobilizado,1250000000.0
+2023-12-01,2023-12,2023-12-31,Passivo,10,Fornecedores: risco sacado,2154826019.61
+2023-12-01,2023-12,2023-12-31,Passivo,11,Fornecedores: nacionais e importados,1143649357.98
+2023-12-01,2023-12,2023-12-31,Passivo,12,Fornecedores: serviços e logística,171632552.18
+2023-12-01,2023-12,2023-12-31,Passivo,13,Folha e encargos a pagar,50742391.31
+2023-12-01,2023-12,2023-12-31,Passivo,14,Impostos sobre vendas a pagar,152356755.77
+2023-12-01,2023-12,2023-12-31,Passivo,15,Provisão de garantia,115831572.0
+2023-12-01,2023-12,2023-12-31,Passivo,16,Juros a pagar,0.0
+2023-12-01,2023-12,2023-12-31,Passivo,17,IR e CSLL a pagar,0.0
+2023-12-01,2023-12,2023-12-31,Passivo,18,Empréstimos,1240000000.0
+2023-12-01,2023-12,2023-12-31,Patrimônio líquido,99,Patrimônio líquido,1931469291.61
+2024-01-01,2024-01,2024-01-31,Ativo,1,Caixa e aplicações,1322287426.69
+2024-01-01,2024-01,2024-01-31,Ativo,2,Contas a receber de clientes,2191279733.59
+2024-01-01,2024-01,2024-01-31,Ativo,3,Provisão para perda de crédito,-5287382.68
+2024-01-01,2024-01,2024-01-31,Ativo,4,Estoque de produto acabado,450715885.51
+2024-01-01,2024-01,2024-01-31,Ativo,5,Estoque de matéria-prima,536938616.48
+2024-01-01,2024-01,2024-01-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-01-01,2024-01,2024-01-31,Ativo,7,IR e CSLL diferidos,1878175.45
+2024-01-01,2024-01,2024-01-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-01-01,2024-01,2024-01-31,Ativo,9,Imobilizado,1245392335.41
+2024-01-01,2024-01,2024-01-31,Passivo,10,Fornecedores: risco sacado,2053669953.12
+2024-01-01,2024-01,2024-01-31,Passivo,11,Fornecedores: nacionais e importados,997413372.21
+2024-01-01,2024-01,2024-01-31,Passivo,12,Fornecedores: serviços e logística,142406505.29
+2024-01-01,2024-01,2024-01-31,Passivo,13,Folha e encargos a pagar,64479643.12
+2024-01-01,2024-01,2024-01-31,Passivo,14,Impostos sobre vendas a pagar,149300283.46
+2024-01-01,2024-01,2024-01-31,Passivo,15,Provisão de garantia,115437466.0
+2024-01-01,2024-01,2024-01-31,Passivo,16,Juros a pagar,0.0
+2024-01-01,2024-01,2024-01-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-01-01,2024-01,2024-01-31,Passivo,18,Empréstimos,1240000000.0
+2024-01-01,2024-01,2024-01-31,Patrimônio líquido,99,Patrimônio líquido,1930497567.24
+2024-02-01,2024-02,2024-02-29,Ativo,1,Caixa e aplicações,1195708591.56
+2024-02-01,2024-02,2024-02-29,Ativo,2,Contas a receber de clientes,2158848187.91
+2024-02-01,2024-02,2024-02-29,Ativo,3,Provisão para perda de crédito,-5731832.17
+2024-02-01,2024-02,2024-02-29,Ativo,4,Estoque de produto acabado,466720050.92
+2024-02-01,2024-02,2024-02-29,Ativo,5,Estoque de matéria-prima,541620438.6
+2024-02-01,2024-02,2024-02-29,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-02-01,2024-02,2024-02-29,Ativo,7,IR e CSLL diferidos,3489935.79
+2024-02-01,2024-02,2024-02-29,Ativo,8,Outros ativos líquidos,950000000.0
+2024-02-01,2024-02,2024-02-29,Ativo,9,Imobilizado,1243648162.62
+2024-02-01,2024-02,2024-02-29,Passivo,10,Fornecedores: risco sacado,2050849899.09
+2024-02-01,2024-02,2024-02-29,Passivo,11,Fornecedores: nacionais e importados,881196083.55
+2024-02-01,2024-02,2024-02-29,Passivo,12,Fornecedores: serviços e logística,152840406.15
+2024-02-01,2024-02,2024-02-29,Passivo,13,Folha e encargos a pagar,75242836.76
+2024-02-01,2024-02,2024-02-29,Passivo,14,Impostos sobre vendas a pagar,113913480.17
+2024-02-01,2024-02,2024-02-29,Passivo,15,Provisão de garantia,114867170.0
+2024-02-01,2024-02,2024-02-29,Passivo,16,Juros a pagar,0.0
+2024-02-01,2024-02,2024-02-29,Passivo,17,IR e CSLL a pagar,0.0
+2024-02-01,2024-02,2024-02-29,Passivo,18,Empréstimos,1240000000.0
+2024-02-01,2024-02,2024-02-29,Patrimônio líquido,99,Patrimônio líquido,1925393659.49
+2024-03-01,2024-03,2024-03-31,Ativo,1,Caixa e aplicações,1071004259.96
+2024-03-01,2024-03,2024-03-31,Ativo,2,Contas a receber de clientes,2204891236.27
+2024-03-01,2024-03,2024-03-31,Ativo,3,Provisão para perda de crédito,-5945063.55
+2024-03-01,2024-03,2024-03-31,Ativo,4,Estoque de produto acabado,495689946.23
+2024-03-01,2024-03,2024-03-31,Ativo,5,Estoque de matéria-prima,575111227.45
+2024-03-01,2024-03,2024-03-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-03-01,2024-03,2024-03-31,Ativo,7,IR e CSLL diferidos,5918920.18
+2024-03-01,2024-03,2024-03-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-03-01,2024-03,2024-03-31,Ativo,9,Imobilizado,1244963532.41
+2024-03-01,2024-03,2024-03-31,Passivo,10,Fornecedores: risco sacado,2027692080.28
+2024-03-01,2024-03,2024-03-31,Passivo,11,Fornecedores: nacionais e importados,879239473.42
+2024-03-01,2024-03,2024-03-31,Passivo,12,Fornecedores: serviços e logística,162355913.31
+2024-03-01,2024-03,2024-03-31,Passivo,13,Folha e encargos a pagar,93663288.99
+2024-03-01,2024-03,2024-03-31,Passivo,14,Impostos sobre vendas a pagar,108882890.39
+2024-03-01,2024-03,2024-03-31,Passivo,15,Provisão de garantia,112098537.0
+2024-03-01,2024-03,2024-03-31,Passivo,16,Juros a pagar,0.0
+2024-03-01,2024-03,2024-03-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-03-01,2024-03,2024-03-31,Passivo,18,Empréstimos,1240000000.0
+2024-03-01,2024-03,2024-03-31,Patrimônio líquido,99,Patrimônio líquido,1917701875.56
+2024-04-01,2024-04,2024-04-30,Ativo,1,Caixa e aplicações,1045016482.76
+2024-04-01,2024-04,2024-04-30,Ativo,2,Contas a receber de clientes,2268844632.7
+2024-04-01,2024-04,2024-04-30,Ativo,3,Provisão para perda de crédito,-6190404.09
+2024-04-01,2024-04,2024-04-30,Ativo,4,Estoque de produto acabado,507697808.74
+2024-04-01,2024-04,2024-04-30,Ativo,5,Estoque de matéria-prima,587860200.94
+2024-04-01,2024-04,2024-04-30,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-04-01,2024-04,2024-04-30,Ativo,7,IR e CSLL diferidos,4719315.61
+2024-04-01,2024-04,2024-04-30,Ativo,8,Outros ativos líquidos,950000000.0
+2024-04-01,2024-04,2024-04-30,Ativo,9,Imobilizado,1246480576.19
+2024-04-01,2024-04,2024-04-30,Passivo,10,Fornecedores: risco sacado,1913567447.12
+2024-04-01,2024-04,2024-04-30,Passivo,11,Fornecedores: nacionais e importados,1045358513.2
+2024-04-01,2024-04,2024-04-30,Passivo,12,Fornecedores: serviços e logística,159752687.23
+2024-04-01,2024-04,2024-04-30,Passivo,13,Folha e encargos a pagar,105866719.53
+2024-04-01,2024-04,2024-04-30,Passivo,14,Impostos sobre vendas a pagar,136091524.36
+2024-04-01,2024-04,2024-04-30,Passivo,15,Provisão de garantia,105199534.0
+2024-04-01,2024-04,2024-04-30,Passivo,16,Juros a pagar,0.0
+2024-04-01,2024-04,2024-04-30,Passivo,17,IR e CSLL a pagar,0.0
+2024-04-01,2024-04,2024-04-30,Passivo,18,Empréstimos,1240000000.0
+2024-04-01,2024-04,2024-04-30,Patrimônio líquido,99,Patrimônio líquido,1898592187.41
+2024-05-01,2024-05,2024-05-31,Ativo,1,Caixa e aplicações,1016648991.14
+2024-05-01,2024-05,2024-05-31,Ativo,2,Contas a receber de clientes,2320881916.3
+2024-05-01,2024-05,2024-05-31,Ativo,3,Provisão para perda de crédito,-6317609.53
+2024-05-01,2024-05,2024-05-31,Ativo,4,Estoque de produto acabado,494631638.75
+2024-05-01,2024-05,2024-05-31,Ativo,5,Estoque de matéria-prima,594088035.63
+2024-05-01,2024-05,2024-05-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-05-01,2024-05,2024-05-31,Ativo,7,IR e CSLL diferidos,5192022.89
+2024-05-01,2024-05,2024-05-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-05-01,2024-05,2024-05-31,Ativo,9,Imobilizado,1249679422.56
+2024-05-01,2024-05,2024-05-31,Passivo,10,Fornecedores: risco sacado,1855142240.47
+2024-05-01,2024-05,2024-05-31,Passivo,11,Fornecedores: nacionais e importados,1089799337.86
+2024-05-01,2024-05,2024-05-31,Passivo,12,Fornecedores: serviços e logística,170410199.91
+2024-05-01,2024-05,2024-05-31,Passivo,13,Folha e encargos a pagar,121631807.79
+2024-05-01,2024-05,2024-05-31,Passivo,14,Impostos sobre vendas a pagar,141336925.67
+2024-05-01,2024-05,2024-05-31,Passivo,15,Provisão de garantia,109388625.0
+2024-05-01,2024-05,2024-05-31,Passivo,16,Juros a pagar,0.0
+2024-05-01,2024-05,2024-05-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-05-01,2024-05,2024-05-31,Passivo,18,Empréstimos,1240000000.0
+2024-05-01,2024-05,2024-05-31,Patrimônio líquido,99,Patrimônio líquido,1897095281.03
+2024-06-01,2024-06,2024-06-30,Ativo,1,Caixa e aplicações,1140508962.71
+2024-06-01,2024-06,2024-06-30,Ativo,2,Contas a receber de clientes,2403772110.6
+2024-06-01,2024-06,2024-06-30,Ativo,3,Provisão para perda de crédito,-29998289.33
+2024-06-01,2024-06,2024-06-30,Ativo,4,Estoque de produto acabado,534747335.23
+2024-06-01,2024-06,2024-06-30,Ativo,5,Estoque de matéria-prima,599565022.21
+2024-06-01,2024-06,2024-06-30,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-06-01,2024-06,2024-06-30,Ativo,7,IR e CSLL diferidos,11886943.2
+2024-06-01,2024-06,2024-06-30,Ativo,8,Outros ativos líquidos,950000000.0
+2024-06-01,2024-06,2024-06-30,Ativo,9,Imobilizado,1255148776.01
+2024-06-01,2024-06,2024-06-30,Passivo,10,Fornecedores: risco sacado,2062761214.75
+2024-06-01,2024-06,2024-06-30,Passivo,11,Fornecedores: nacionais e importados,1138397600.8
+2024-06-01,2024-06,2024-06-30,Passivo,12,Fornecedores: serviços e logística,174553499.01
+2024-06-01,2024-06,2024-06-30,Passivo,13,Folha e encargos a pagar,135251455.07
+2024-06-01,2024-06,2024-06-30,Passivo,14,Impostos sobre vendas a pagar,126439658.97
+2024-06-01,2024-06,2024-06-30,Passivo,15,Provisão de garantia,112332732.0
+2024-06-01,2024-06,2024-06-30,Passivo,16,Juros a pagar,0.0
+2024-06-01,2024-06,2024-06-30,Passivo,17,IR e CSLL a pagar,0.0
+2024-06-01,2024-06,2024-06-30,Passivo,18,Empréstimos,1240000000.0
+2024-06-01,2024-06,2024-06-30,Patrimônio líquido,99,Patrimônio líquido,1875894700.04
+2024-07-01,2024-07,2024-07-31,Ativo,1,Caixa e aplicações,1220809586.92
+2024-07-01,2024-07,2024-07-31,Ativo,2,Contas a receber de clientes,2442126833.63
+2024-07-01,2024-07,2024-07-31,Ativo,3,Provisão para perda de crédito,-30008119.13
+2024-07-01,2024-07,2024-07-31,Ativo,4,Estoque de produto acabado,554659814.56
+2024-07-01,2024-07,2024-07-31,Ativo,5,Estoque de matéria-prima,628590515.35
+2024-07-01,2024-07,2024-07-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-07-01,2024-07,2024-07-31,Ativo,7,IR e CSLL diferidos,8649251.88
+2024-07-01,2024-07,2024-07-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-07-01,2024-07,2024-07-31,Ativo,9,Imobilizado,1258519761.2
+2024-07-01,2024-07,2024-07-31,Passivo,10,Fornecedores: risco sacado,2178133520.63
+2024-07-01,2024-07,2024-07-31,Passivo,11,Fornecedores: nacionais e importados,1161707104.14
+2024-07-01,2024-07,2024-07-31,Passivo,12,Fornecedores: serviços e logística,163603445.82
+2024-07-01,2024-07,2024-07-31,Passivo,13,Folha e encargos a pagar,149468057.34
+2024-07-01,2024-07,2024-07-31,Passivo,14,Impostos sobre vendas a pagar,138921558.24
+2024-07-01,2024-07,2024-07-31,Passivo,15,Provisão de garantia,115366569.0
+2024-07-01,2024-07,2024-07-31,Passivo,16,Juros a pagar,0.0
+2024-07-01,2024-07,2024-07-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-07-01,2024-07,2024-07-31,Passivo,18,Empréstimos,1240000000.0
+2024-07-01,2024-07,2024-07-31,Patrimônio líquido,99,Patrimônio líquido,1886147389.24
+2024-08-01,2024-08,2024-08-31,Ativo,1,Caixa e aplicações,1270189642.02
+2024-08-01,2024-08,2024-08-31,Ativo,2,Contas a receber de clientes,2501903993.21
+2024-08-01,2024-08,2024-08-31,Ativo,3,Provisão para perda de crédito,-30104918.3
+2024-08-01,2024-08,2024-08-31,Ativo,4,Estoque de produto acabado,581468856.4
+2024-08-01,2024-08,2024-08-31,Ativo,5,Estoque de matéria-prima,663500002.98
+2024-08-01,2024-08,2024-08-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-08-01,2024-08,2024-08-31,Ativo,7,IR e CSLL diferidos,6183628.79
+2024-08-01,2024-08,2024-08-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-08-01,2024-08,2024-08-31,Ativo,9,Imobilizado,1263812591.6
+2024-08-01,2024-08,2024-08-31,Passivo,10,Fornecedores: risco sacado,2289482787.21
+2024-08-01,2024-08,2024-08-31,Passivo,11,Fornecedores: nacionais e importados,1204545716.88
+2024-08-01,2024-08,2024-08-31,Passivo,12,Fornecedores: serviços e logística,165278344.83
+2024-08-01,2024-08,2024-08-31,Passivo,13,Folha e encargos a pagar,164042438.51
+2024-08-01,2024-08,2024-08-31,Passivo,14,Impostos sobre vendas a pagar,130969934.6
+2024-08-01,2024-08,2024-08-31,Passivo,15,Provisão de garantia,118679379.0
+2024-08-01,2024-08,2024-08-31,Passivo,16,Juros a pagar,0.0
+2024-08-01,2024-08,2024-08-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-08-01,2024-08,2024-08-31,Passivo,18,Empréstimos,1240000000.0
+2024-08-01,2024-08,2024-08-31,Patrimônio líquido,99,Patrimônio líquido,1893955195.67
+2024-09-01,2024-09,2024-09-30,Ativo,1,Caixa e aplicações,1283212765.62
+2024-09-01,2024-09,2024-09-30,Ativo,2,Contas a receber de clientes,2548789611.17
+2024-09-01,2024-09,2024-09-30,Ativo,3,Provisão para perda de crédito,-30253158.32
+2024-09-01,2024-09,2024-09-30,Ativo,4,Estoque de produto acabado,638113905.68
+2024-09-01,2024-09,2024-09-30,Ativo,5,Estoque de matéria-prima,766568321.62
+2024-09-01,2024-09,2024-09-30,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-09-01,2024-09,2024-09-30,Ativo,7,IR e CSLL diferidos,2386474.66
+2024-09-01,2024-09,2024-09-30,Ativo,8,Outros ativos líquidos,950000000.0
+2024-09-01,2024-09,2024-09-30,Ativo,9,Imobilizado,1269378135.14
+2024-09-01,2024-09,2024-09-30,Passivo,10,Fornecedores: risco sacado,2391063867.92
+2024-09-01,2024-09,2024-09-30,Passivo,11,Fornecedores: nacionais e importados,1314960501.25
+2024-09-01,2024-09,2024-09-30,Passivo,12,Fornecedores: serviços e logística,166499646.53
+2024-09-01,2024-09,2024-09-30,Passivo,13,Folha e encargos a pagar,176406158.36
+2024-09-01,2024-09,2024-09-30,Passivo,14,Impostos sobre vendas a pagar,113731849.39
+2024-09-01,2024-09,2024-09-30,Passivo,15,Provisão de garantia,119554515.0
+2024-09-01,2024-09,2024-09-30,Passivo,16,Juros a pagar,0.0
+2024-09-01,2024-09,2024-09-30,Passivo,17,IR e CSLL a pagar,0.0
+2024-09-01,2024-09,2024-09-30,Passivo,18,Empréstimos,1240000000.0
+2024-09-01,2024-09,2024-09-30,Patrimônio líquido,99,Patrimônio líquido,1905979517.1
+2024-10-01,2024-10,2024-10-31,Ativo,1,Caixa e aplicações,1318606516.32
+2024-10-01,2024-10,2024-10-31,Ativo,2,Contas a receber de clientes,2822852839.92
+2024-10-01,2024-10,2024-10-31,Ativo,3,Provisão para perda de crédito,-30601891.36
+2024-10-01,2024-10,2024-10-31,Ativo,4,Estoque de produto acabado,776912231.1
+2024-10-01,2024-10,2024-10-31,Ativo,5,Estoque de matéria-prima,859840299.98
+2024-10-01,2024-10,2024-10-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-10-01,2024-10,2024-10-31,Ativo,7,IR e CSLL diferidos,0.0
+2024-10-01,2024-10,2024-10-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-10-01,2024-10,2024-10-31,Ativo,9,Imobilizado,1274812221.97
+2024-10-01,2024-10,2024-10-31,Passivo,10,Fornecedores: risco sacado,2654672792.7
+2024-10-01,2024-10,2024-10-31,Passivo,11,Fornecedores: nacionais e importados,1484424773.27
+2024-10-01,2024-10,2024-10-31,Passivo,12,Fornecedores: serviços e logística,184164701.45
+2024-10-01,2024-10,2024-10-31,Passivo,13,Folha e encargos a pagar,193495441.52
+2024-10-01,2024-10,2024-10-31,Passivo,14,Impostos sobre vendas a pagar,134752628.5
+2024-10-01,2024-10,2024-10-31,Passivo,15,Provisão de garantia,128349059.0
+2024-10-01,2024-10,2024-10-31,Passivo,16,Juros a pagar,0.0
+2024-10-01,2024-10,2024-10-31,Passivo,17,IR e CSLL a pagar,9366272.32
+2024-10-01,2024-10,2024-10-31,Passivo,18,Empréstimos,1240000000.0
+2024-10-01,2024-10,2024-10-31,Patrimônio líquido,99,Patrimônio líquido,1943196549.19
+2024-11-01,2024-11,2024-11-30,Ativo,1,Caixa e aplicações,1292815773.68
+2024-11-01,2024-11,2024-11-30,Ativo,2,Contas a receber de clientes,3158708190.52
+2024-11-01,2024-11,2024-11-30,Ativo,3,Provisão para perda de crédito,-30942236.32
+2024-11-01,2024-11,2024-11-30,Ativo,4,Estoque de produto acabado,680126024.23
+2024-11-01,2024-11,2024-11-30,Ativo,5,Estoque de matéria-prima,843288620.23
+2024-11-01,2024-11,2024-11-30,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-11-01,2024-11,2024-11-30,Ativo,7,IR e CSLL diferidos,0.0
+2024-11-01,2024-11,2024-11-30,Ativo,8,Outros ativos líquidos,950000000.0
+2024-11-01,2024-11,2024-11-30,Ativo,9,Imobilizado,1282409478.33
+2024-11-01,2024-11,2024-11-30,Passivo,10,Fornecedores: risco sacado,2766758692.4
+2024-11-01,2024-11,2024-11-30,Passivo,11,Fornecedores: nacionais e importados,1527791142.03
+2024-11-01,2024-11,2024-11-30,Passivo,12,Fornecedores: serviços e logística,208381832.82
+2024-11-01,2024-11,2024-11-30,Passivo,13,Folha e encargos a pagar,118603099.83
+2024-11-01,2024-11,2024-11-30,Passivo,14,Impostos sobre vendas a pagar,205248588.34
+2024-11-01,2024-11,2024-11-30,Passivo,15,Provisão de garantia,138301072.0
+2024-11-01,2024-11,2024-11-30,Passivo,16,Juros a pagar,0.0
+2024-11-01,2024-11,2024-11-30,Passivo,17,IR e CSLL a pagar,6749969.77
+2024-11-01,2024-11,2024-11-30,Passivo,18,Empréstimos,1240000000.0
+2024-11-01,2024-11,2024-11-30,Patrimônio líquido,99,Patrimônio líquido,1964571453.48
+2024-12-01,2024-12,2024-12-31,Ativo,1,Caixa e aplicações,1359177104.0
+2024-12-01,2024-12,2024-12-31,Ativo,2,Contas a receber de clientes,2792774620.53
+2024-12-01,2024-12,2024-12-31,Ativo,3,Provisão para perda de crédito,-30996811.07
+2024-12-01,2024-12,2024-12-31,Ativo,4,Estoque de produto acabado,537738817.39
+2024-12-01,2024-12,2024-12-31,Ativo,5,Estoque de matéria-prima,687767592.32
+2024-12-01,2024-12,2024-12-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2024-12-01,2024-12,2024-12-31,Ativo,7,IR e CSLL diferidos,0.0
+2024-12-01,2024-12,2024-12-31,Ativo,8,Outros ativos líquidos,950000000.0
+2024-12-01,2024-12,2024-12-31,Ativo,9,Imobilizado,1291690463.69
+2024-12-01,2024-12,2024-12-31,Passivo,10,Fornecedores: risco sacado,2502473444.21
+2024-12-01,2024-12,2024-12-31,Passivo,11,Fornecedores: nacionais e importados,1323078272.47
+2024-12-01,2024-12,2024-12-31,Passivo,12,Fornecedores: serviços e logística,177365714.82
+2024-12-01,2024-12,2024-12-31,Passivo,13,Folha e encargos a pagar,52762629.82
+2024-12-01,2024-12,2024-12-31,Passivo,14,Impostos sobre vendas a pagar,201005683.44
+2024-12-01,2024-12,2024-12-31,Passivo,15,Provisão de garantia,137243233.0
+2024-12-01,2024-12,2024-12-31,Passivo,16,Juros a pagar,0.0
+2024-12-01,2024-12,2024-12-31,Passivo,17,IR e CSLL a pagar,0.0
+2024-12-01,2024-12,2024-12-31,Passivo,18,Empréstimos,1230000000.0
+2024-12-01,2024-12,2024-12-31,Patrimônio líquido,99,Patrimônio líquido,1964222809.09
+2025-01-01,2025-01,2025-01-31,Ativo,1,Caixa e aplicações,1358254978.23
+2025-01-01,2025-01,2025-01-31,Ativo,2,Contas a receber de clientes,2533296425.83
+2025-01-01,2025-01,2025-01-31,Ativo,3,Provisão para perda de crédito,-31088044.03
+2025-01-01,2025-01,2025-01-31,Ativo,4,Estoque de produto acabado,556309515.89
+2025-01-01,2025-01,2025-01-31,Ativo,5,Estoque de matéria-prima,638515560.84
+2025-01-01,2025-01,2025-01-31,Ativo,6,Custos de fábrica a apropriar,-0.0
+2025-01-01,2025-01,2025-01-31,Ativo,7,IR e CSLL diferidos,0.0
+2025-01-01,2025-01,2025-01-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-01-01,2025-01,2025-01-31,Ativo,9,Imobilizado,1291232422.68
+2025-01-01,2025-01,2025-01-31,Passivo,10,Fornecedores: risco sacado,2473283487.77
+2025-01-01,2025-01,2025-01-31,Passivo,11,Fornecedores: nacionais e importados,1139208754.08
+2025-01-01,2025-01,2025-01-31,Passivo,12,Fornecedores: serviços e logística,146447556.97
+2025-01-01,2025-01,2025-01-31,Passivo,13,Folha e encargos a pagar,62046930.77
+2025-01-01,2025-01,2025-01-31,Passivo,14,Impostos sobre vendas a pagar,146481309.64
+2025-01-01,2025-01,2025-01-31,Passivo,15,Provisão de garantia,137210010.0
+2025-01-01,2025-01,2025-01-31,Passivo,16,Juros a pagar,0.0
+2025-01-01,2025-01,2025-01-31,Passivo,17,IR e CSLL a pagar,4228800.27
+2025-01-01,2025-01,2025-01-31,Passivo,18,Empréstimos,1210000000.0
+2025-01-01,2025-01,2025-01-31,Patrimônio líquido,99,Patrimônio líquido,1977614009.93
+2025-02-01,2025-02,2025-02-28,Ativo,1,Caixa e aplicações,1233319045.73
+2025-02-01,2025-02,2025-02-28,Ativo,2,Contas a receber de clientes,2477651696.17
+2025-02-01,2025-02,2025-02-28,Ativo,3,Provisão para perda de crédito,-31108341.83
+2025-02-01,2025-02,2025-02-28,Ativo,4,Estoque de produto acabado,560787796.57
+2025-02-01,2025-02,2025-02-28,Ativo,5,Estoque de matéria-prima,643040157.35
+2025-02-01,2025-02,2025-02-28,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-02-01,2025-02,2025-02-28,Ativo,7,IR e CSLL diferidos,0.0
+2025-02-01,2025-02,2025-02-28,Ativo,8,Outros ativos líquidos,950000000.0
+2025-02-01,2025-02,2025-02-28,Ativo,9,Imobilizado,1294481316.44
+2025-02-01,2025-02,2025-02-28,Passivo,10,Fornecedores: risco sacado,2445964011.38
+2025-02-01,2025-02,2025-02-28,Passivo,11,Fornecedores: nacionais e importados,999727418.0
+2025-02-01,2025-02,2025-02-28,Passivo,12,Fornecedores: serviços e logística,158921171.26
+2025-02-01,2025-02,2025-02-28,Passivo,13,Folha e encargos a pagar,76001653.17
+2025-02-01,2025-02,2025-02-28,Passivo,14,Impostos sobre vendas a pagar,126733649.13
+2025-02-01,2025-02,2025-02-28,Passivo,15,Provisão de garantia,135256459.0
+2025-02-01,2025-02,2025-02-28,Passivo,16,Juros a pagar,0.0
+2025-02-01,2025-02,2025-02-28,Passivo,17,IR e CSLL a pagar,0.0
+2025-02-01,2025-02,2025-02-28,Passivo,18,Empréstimos,1210000000.0
+2025-02-01,2025-02,2025-02-28,Patrimônio líquido,99,Patrimônio líquido,1975567308.49
+2025-03-01,2025-03,2025-03-31,Ativo,1,Caixa e aplicações,1082436207.05
+2025-03-01,2025-03,2025-03-31,Ativo,2,Contas a receber de clientes,2414779610.3
+2025-03-01,2025-03,2025-03-31,Ativo,3,Provisão para perda de crédito,-31022744.33
+2025-03-01,2025-03,2025-03-31,Ativo,4,Estoque de produto acabado,544826654.31
+2025-03-01,2025-03,2025-03-31,Ativo,5,Estoque de matéria-prima,649361869.83
+2025-03-01,2025-03,2025-03-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-03-01,2025-03,2025-03-31,Ativo,7,IR e CSLL diferidos,1143756.37
+2025-03-01,2025-03,2025-03-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-03-01,2025-03,2025-03-31,Ativo,9,Imobilizado,1301958601.39
+2025-03-01,2025-03,2025-03-31,Passivo,10,Fornecedores: risco sacado,2254033834.12
+2025-03-01,2025-03,2025-03-31,Passivo,11,Fornecedores: nacionais e importados,966199034.91
+2025-03-01,2025-03,2025-03-31,Passivo,12,Fornecedores: serviços e logística,155898016.71
+2025-03-01,2025-03,2025-03-31,Passivo,13,Folha e encargos a pagar,93173617.33
+2025-03-01,2025-03,2025-03-31,Passivo,14,Impostos sobre vendas a pagar,135581316.53
+2025-03-01,2025-03,2025-03-31,Passivo,15,Provisão de garantia,126652722.0
+2025-03-01,2025-03,2025-03-31,Passivo,16,Juros a pagar,0.0
+2025-03-01,2025-03,2025-03-31,Passivo,17,IR e CSLL a pagar,0.0
+2025-03-01,2025-03,2025-03-31,Passivo,18,Empréstimos,1210000000.0
+2025-03-01,2025-03,2025-03-31,Patrimônio líquido,99,Patrimônio líquido,1971945413.32
+2025-04-01,2025-04,2025-04-30,Ativo,1,Caixa e aplicações,956052013.15
+2025-04-01,2025-04,2025-04-30,Ativo,2,Contas a receber de clientes,2427384406.78
+2025-04-01,2025-04,2025-04-30,Ativo,3,Provisão para perda de crédito,-31005461.19
+2025-04-01,2025-04,2025-04-30,Ativo,4,Estoque de produto acabado,514099232.61
+2025-04-01,2025-04,2025-04-30,Ativo,5,Estoque de matéria-prima,623244845.71
+2025-04-01,2025-04,2025-04-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-04-01,2025-04,2025-04-30,Ativo,7,IR e CSLL diferidos,1171937.14
+2025-04-01,2025-04,2025-04-30,Ativo,8,Outros ativos líquidos,950000000.0
+2025-04-01,2025-04,2025-04-30,Ativo,9,Imobilizado,1309878775.25
+2025-04-01,2025-04,2025-04-30,Passivo,10,Fornecedores: risco sacado,1979271109.44
+2025-04-01,2025-04,2025-04-30,Passivo,11,Fornecedores: nacionais e importados,1081041344.72
+2025-04-01,2025-04,2025-04-30,Passivo,12,Fornecedores: serviços e logística,158628016.19
+2025-04-01,2025-04,2025-04-30,Passivo,13,Folha e encargos a pagar,104206296.21
+2025-04-01,2025-04,2025-04-30,Passivo,14,Impostos sobre vendas a pagar,147122618.36
+2025-04-01,2025-04,2025-04-30,Passivo,15,Provisão de garantia,118181874.0
+2025-04-01,2025-04,2025-04-30,Passivo,16,Juros a pagar,0.0
+2025-04-01,2025-04,2025-04-30,Passivo,17,IR e CSLL a pagar,0.0
+2025-04-01,2025-04,2025-04-30,Passivo,18,Empréstimos,1210000000.0
+2025-04-01,2025-04,2025-04-30,Patrimônio líquido,99,Patrimônio líquido,1952374490.52
+2025-05-01,2025-05,2025-05-31,Ativo,1,Caixa e aplicações,1097293853.0
+2025-05-01,2025-05,2025-05-31,Ativo,2,Contas a receber de clientes,2450494313.51
+2025-05-01,2025-05,2025-05-31,Ativo,3,Provisão para perda de crédito,-30946974.45
+2025-05-01,2025-05,2025-05-31,Ativo,4,Estoque de produto acabado,513417830.36
+2025-05-01,2025-05,2025-05-31,Ativo,5,Estoque de matéria-prima,616961055.0
+2025-05-01,2025-05,2025-05-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-05-01,2025-05,2025-05-31,Ativo,7,IR e CSLL diferidos,884353.01
+2025-05-01,2025-05,2025-05-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-05-01,2025-05,2025-05-31,Ativo,9,Imobilizado,1320120796.3
+2025-05-01,2025-05,2025-05-31,Passivo,10,Fornecedores: risco sacado,1943245815.83
+2025-05-01,2025-05,2025-05-31,Passivo,11,Fornecedores: nacionais e importados,1096862339.54
+2025-05-01,2025-05,2025-05-31,Passivo,12,Fornecedores: serviços e logística,168259451.45
+2025-05-01,2025-05,2025-05-31,Passivo,13,Folha e encargos a pagar,122037217.86
+2025-05-01,2025-05,2025-05-31,Passivo,14,Impostos sobre vendas a pagar,145831155.47
+2025-05-01,2025-05,2025-05-31,Passivo,15,Provisão de garantia,118704073.0
+2025-05-01,2025-05,2025-05-31,Passivo,16,Juros a pagar,0.0
+2025-05-01,2025-05,2025-05-31,Passivo,17,IR e CSLL a pagar,0.0
+2025-05-01,2025-05,2025-05-31,Passivo,18,Empréstimos,1370000000.0
+2025-05-01,2025-05,2025-05-31,Patrimônio líquido,99,Patrimônio líquido,1953285173.58
+2025-06-01,2025-06,2025-06-30,Ativo,1,Caixa e aplicações,1287885283.67
+2025-06-01,2025-06,2025-06-30,Ativo,2,Contas a receber de clientes,2413896940.49
+2025-06-01,2025-06,2025-06-30,Ativo,3,Provisão para perda de crédito,-6936416.37
+2025-06-01,2025-06,2025-06-30,Ativo,4,Estoque de produto acabado,481667970.02
+2025-06-01,2025-06,2025-06-30,Ativo,5,Estoque de matéria-prima,594759482.86
+2025-06-01,2025-06,2025-06-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-06-01,2025-06,2025-06-30,Ativo,7,IR e CSLL diferidos,0.0
+2025-06-01,2025-06,2025-06-30,Ativo,8,Outros ativos líquidos,950000000.0
+2025-06-01,2025-06,2025-06-30,Ativo,9,Imobilizado,1333573091.57
+2025-06-01,2025-06,2025-06-30,Passivo,10,Fornecedores: risco sacado,2086626556.3
+2025-06-01,2025-06,2025-06-30,Passivo,11,Fornecedores: nacionais e importados,1064284221.23
+2025-06-01,2025-06,2025-06-30,Passivo,12,Fornecedores: serviços e logística,162076182.64
+2025-06-01,2025-06,2025-06-30,Passivo,13,Folha e encargos a pagar,133419633.03
+2025-06-01,2025-06,2025-06-30,Passivo,14,Impostos sobre vendas a pagar,153040316.2
+2025-06-01,2025-06,2025-06-30,Passivo,15,Provisão de garantia,118045032.0
+2025-06-01,2025-06,2025-06-30,Passivo,16,Juros a pagar,0.0
+2025-06-01,2025-06,2025-06-30,Passivo,17,IR e CSLL a pagar,2704508.66
+2025-06-01,2025-06,2025-06-30,Passivo,18,Empréstimos,1370000000.0
+2025-06-01,2025-06,2025-06-30,Patrimônio líquido,99,Patrimônio líquido,1964649902.2
+2025-07-01,2025-07,2025-07-31,Ativo,1,Caixa e aplicações,1305129521.29
+2025-07-01,2025-07,2025-07-31,Ativo,2,Contas a receber de clientes,2435162699.12
+2025-07-01,2025-07,2025-07-31,Ativo,3,Provisão para perda de crédito,-6753965.64
+2025-07-01,2025-07,2025-07-31,Ativo,4,Estoque de produto acabado,491541612.72
+2025-07-01,2025-07,2025-07-31,Ativo,5,Estoque de matéria-prima,582248300.8
+2025-07-01,2025-07,2025-07-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-07-01,2025-07,2025-07-31,Ativo,7,IR e CSLL diferidos,0.0
+2025-07-01,2025-07,2025-07-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-07-01,2025-07,2025-07-31,Ativo,9,Imobilizado,1343773371.99
+2025-07-01,2025-07,2025-07-31,Passivo,10,Fornecedores: risco sacado,2104550570.23
+2025-07-01,2025-07,2025-07-31,Passivo,11,Fornecedores: nacionais e importados,1066377694.68
+2025-07-01,2025-07,2025-07-31,Passivo,12,Fornecedores: serviços e logística,157905755.54
+2025-07-01,2025-07,2025-07-31,Passivo,13,Folha e encargos a pagar,149127538.72
+2025-07-01,2025-07,2025-07-31,Passivo,14,Impostos sobre vendas a pagar,148250616.26
+2025-07-01,2025-07,2025-07-31,Passivo,15,Provisão de garantia,119427575.0
+2025-07-01,2025-07,2025-07-31,Passivo,16,Juros a pagar,0.0
+2025-07-01,2025-07,2025-07-31,Passivo,17,IR e CSLL a pagar,4994853.04
+2025-07-01,2025-07,2025-07-31,Passivo,18,Empréstimos,1370000000.0
+2025-07-01,2025-07,2025-07-31,Patrimônio líquido,99,Patrimônio líquido,1980466936.81
+2025-08-01,2025-08,2025-08-31,Ativo,1,Caixa e aplicações,1327961315.04
+2025-08-01,2025-08,2025-08-31,Ativo,2,Contas a receber de clientes,2426258619.49
+2025-08-01,2025-08,2025-08-31,Ativo,3,Provisão para perda de crédito,-6737973.53
+2025-08-01,2025-08,2025-08-31,Ativo,4,Estoque de produto acabado,499234532.06
+2025-08-01,2025-08,2025-08-31,Ativo,5,Estoque de matéria-prima,601990485.78
+2025-08-01,2025-08,2025-08-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-08-01,2025-08,2025-08-31,Ativo,7,IR e CSLL diferidos,0.0
+2025-08-01,2025-08,2025-08-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-08-01,2025-08,2025-08-31,Ativo,9,Imobilizado,1356717016.31
+2025-08-01,2025-08,2025-08-31,Passivo,10,Fornecedores: risco sacado,2113309538.52
+2025-08-01,2025-08,2025-08-31,Passivo,11,Fornecedores: nacionais e importados,1103576641.36
+2025-08-01,2025-08,2025-08-31,Passivo,12,Fornecedores: serviços e logística,162776580.41
+2025-08-01,2025-08,2025-08-31,Passivo,13,Folha e encargos a pagar,163194932.2
+2025-08-01,2025-08,2025-08-31,Passivo,14,Impostos sobre vendas a pagar,132145406.32
+2025-08-01,2025-08,2025-08-31,Passivo,15,Provisão de garantia,117880184.0
+2025-08-01,2025-08,2025-08-31,Passivo,16,Juros a pagar,0.0
+2025-08-01,2025-08,2025-08-31,Passivo,17,IR e CSLL a pagar,2897706.13
+2025-08-01,2025-08,2025-08-31,Passivo,18,Empréstimos,1370000000.0
+2025-08-01,2025-08,2025-08-31,Patrimônio líquido,99,Patrimônio líquido,1989643006.22
+2025-09-01,2025-09,2025-09-30,Ativo,1,Caixa e aplicações,1350354349.93
+2025-09-01,2025-09,2025-09-30,Ativo,2,Contas a receber de clientes,2431443361.14
+2025-09-01,2025-09,2025-09-30,Ativo,3,Provisão para perda de crédito,-6681329.02
+2025-09-01,2025-09,2025-09-30,Ativo,4,Estoque de produto acabado,540690360.03
+2025-09-01,2025-09,2025-09-30,Ativo,5,Estoque de matéria-prima,663154174.02
+2025-09-01,2025-09,2025-09-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-09-01,2025-09,2025-09-30,Ativo,7,IR e CSLL diferidos,0.0
+2025-09-01,2025-09,2025-09-30,Ativo,8,Outros ativos líquidos,950000000.0
+2025-09-01,2025-09,2025-09-30,Ativo,9,Imobilizado,1370019273.53
+2025-09-01,2025-09,2025-09-30,Passivo,10,Fornecedores: risco sacado,2156304989.58
+2025-09-01,2025-09,2025-09-30,Passivo,11,Fornecedores: nacionais e importados,1159179163.36
+2025-09-01,2025-09,2025-09-30,Passivo,12,Fornecedores: serviços e logística,164743374.65
+2025-09-01,2025-09,2025-09-30,Passivo,13,Folha e encargos a pagar,176163182.05
+2025-09-01,2025-09,2025-09-30,Passivo,14,Impostos sobre vendas a pagar,131122891.79
+2025-09-01,2025-09,2025-09-30,Passivo,15,Provisão de garantia,118383825.0
+2025-09-01,2025-09,2025-09-30,Passivo,16,Juros a pagar,0.0
+2025-09-01,2025-09,2025-09-30,Passivo,17,IR e CSLL a pagar,8025541.67
+2025-09-01,2025-09,2025-09-30,Passivo,18,Empréstimos,1370000000.0
+2025-09-01,2025-09,2025-09-30,Patrimônio líquido,99,Patrimônio líquido,2015057221.52
+2025-10-01,2025-10,2025-10-31,Ativo,1,Caixa e aplicações,1354063630.98
+2025-10-01,2025-10,2025-10-31,Ativo,2,Contas a receber de clientes,2626576009.72
+2025-10-01,2025-10,2025-10-31,Ativo,3,Provisão para perda de crédito,-6901000.22
+2025-10-01,2025-10,2025-10-31,Ativo,4,Estoque de produto acabado,672092238.48
+2025-10-01,2025-10,2025-10-31,Ativo,5,Estoque de matéria-prima,753012829.16
+2025-10-01,2025-10,2025-10-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-10-01,2025-10,2025-10-31,Ativo,7,IR e CSLL diferidos,0.0
+2025-10-01,2025-10,2025-10-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-10-01,2025-10,2025-10-31,Ativo,9,Imobilizado,1382854303.35
+2025-10-01,2025-10,2025-10-31,Passivo,10,Fornecedores: risco sacado,2434781735.9
+2025-10-01,2025-10,2025-10-31,Passivo,11,Fornecedores: nacionais e importados,1333210109.21
+2025-10-01,2025-10,2025-10-31,Passivo,12,Fornecedores: serviços e logística,176390589.3
+2025-10-01,2025-10,2025-10-31,Passivo,13,Folha e encargos a pagar,192510685.65
+2025-10-01,2025-10,2025-10-31,Passivo,14,Impostos sobre vendas a pagar,127092147.04
+2025-10-01,2025-10,2025-10-31,Passivo,15,Provisão de garantia,121758489.0
+2025-10-01,2025-10,2025-10-31,Passivo,16,Juros a pagar,0.0
+2025-10-01,2025-10,2025-10-31,Passivo,17,IR e CSLL a pagar,12215288.12
+2025-10-01,2025-10,2025-10-31,Passivo,18,Empréstimos,1280000000.0
+2025-10-01,2025-10,2025-10-31,Patrimônio líquido,99,Patrimônio líquido,2053738967.25
+2025-11-01,2025-11,2025-11-30,Ativo,1,Caixa e aplicações,1271752993.73
+2025-11-01,2025-11,2025-11-30,Ativo,2,Contas a receber de clientes,2966248491.58
+2025-11-01,2025-11,2025-11-30,Ativo,3,Provisão para perda de crédito,-7073770.09
+2025-11-01,2025-11,2025-11-30,Ativo,4,Estoque de produto acabado,584682550.57
+2025-11-01,2025-11,2025-11-30,Ativo,5,Estoque de matéria-prima,744422499.18
+2025-11-01,2025-11,2025-11-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-11-01,2025-11,2025-11-30,Ativo,7,IR e CSLL diferidos,0.0
+2025-11-01,2025-11,2025-11-30,Ativo,8,Outros ativos líquidos,950000000.0
+2025-11-01,2025-11,2025-11-30,Ativo,9,Imobilizado,1398654936.36
+2025-11-01,2025-11,2025-11-30,Passivo,10,Fornecedores: risco sacado,2489109303.99
+2025-11-01,2025-11,2025-11-30,Passivo,11,Fornecedores: nacionais e importados,1399459122.49
+2025-11-01,2025-11,2025-11-30,Passivo,12,Fornecedores: serviços e logística,204244818.1
+2025-11-01,2025-11,2025-11-30,Passivo,13,Folha e encargos a pagar,118150661.97
+2025-11-01,2025-11,2025-11-30,Passivo,14,Impostos sobre vendas a pagar,196286632.73
+2025-11-01,2025-11,2025-11-30,Passivo,15,Provisão de garantia,129736895.0
+2025-11-01,2025-11,2025-11-30,Passivo,16,Juros a pagar,0.0
+2025-11-01,2025-11,2025-11-30,Passivo,17,IR e CSLL a pagar,9110711.95
+2025-11-01,2025-11,2025-11-30,Passivo,18,Empréstimos,1280000000.0
+2025-11-01,2025-11,2025-11-30,Patrimônio líquido,99,Patrimônio líquido,2082589555.09
+2025-12-01,2025-12,2025-12-31,Ativo,1,Caixa e aplicações,1353304946.2
+2025-12-01,2025-12,2025-12-31,Ativo,2,Contas a receber de clientes,2560715057.4
+2025-12-01,2025-12,2025-12-31,Ativo,3,Provisão para perda de crédito,-7020849.87
+2025-12-01,2025-12,2025-12-31,Ativo,4,Estoque de produto acabado,453514286.37
+2025-12-01,2025-12,2025-12-31,Ativo,5,Estoque de matéria-prima,621667638.44
+2025-12-01,2025-12,2025-12-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2025-12-01,2025-12,2025-12-31,Ativo,7,IR e CSLL diferidos,0.0
+2025-12-01,2025-12,2025-12-31,Ativo,8,Outros ativos líquidos,950000000.0
+2025-12-01,2025-12,2025-12-31,Ativo,9,Imobilizado,1416844075.96
+2025-12-01,2025-12,2025-12-31,Passivo,10,Fornecedores: risco sacado,2278392520.14
+2025-12-01,2025-12,2025-12-31,Passivo,11,Fornecedores: nacionais e importados,1214669438.79
+2025-12-01,2025-12,2025-12-31,Passivo,12,Fornecedores: serviços e logística,168943568.11
+2025-12-01,2025-12,2025-12-31,Passivo,13,Folha e encargos a pagar,50883027.9
+2025-12-01,2025-12,2025-12-31,Passivo,14,Impostos sobre vendas a pagar,185248336.83
+2025-12-01,2025-12,2025-12-31,Passivo,15,Provisão de garantia,127416990.0
+2025-12-01,2025-12,2025-12-31,Passivo,16,Juros a pagar,0.0
+2025-12-01,2025-12,2025-12-31,Passivo,17,IR e CSLL a pagar,211612.23
+2025-12-01,2025-12,2025-12-31,Passivo,18,Empréstimos,1240000000.0
+2025-12-01,2025-12,2025-12-31,Patrimônio líquido,99,Patrimônio líquido,2083259660.5
+2026-01-01,2026-01,2026-01-31,Ativo,1,Caixa e aplicações,1351345663.33
+2026-01-01,2026-01,2026-01-31,Ativo,2,Contas a receber de clientes,2372618056.73
+2026-01-01,2026-01,2026-01-31,Ativo,3,Provisão para perda de crédito,-7002212.13
+2026-01-01,2026-01,2026-01-31,Ativo,4,Estoque de produto acabado,451375504.45
+2026-01-01,2026-01,2026-01-31,Ativo,5,Estoque de matéria-prima,563760451.69
+2026-01-01,2026-01,2026-01-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-01-01,2026-01,2026-01-31,Ativo,7,IR e CSLL diferidos,0.0
+2026-01-01,2026-01,2026-01-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-01-01,2026-01,2026-01-31,Ativo,9,Imobilizado,1418370095.76
+2026-01-01,2026-01,2026-01-31,Passivo,10,Fornecedores: risco sacado,2269999973.54
+2026-01-01,2026-01,2026-01-31,Passivo,11,Fornecedores: nacionais e importados,1077109794.66
+2026-01-01,2026-01,2026-01-31,Passivo,12,Fornecedores: serviços e logística,147646449.74
+2026-01-01,2026-01,2026-01-31,Passivo,13,Folha e encargos a pagar,63861753.09
+2026-01-01,2026-01,2026-01-31,Passivo,14,Impostos sobre vendas a pagar,152226376.09
+2026-01-01,2026-01,2026-01-31,Passivo,15,Provisão de garantia,127813572.0
+2026-01-01,2026-01,2026-01-31,Passivo,16,Juros a pagar,0.0
+2026-01-01,2026-01,2026-01-31,Passivo,17,IR e CSLL a pagar,4451995.25
+2026-01-01,2026-01,2026-01-31,Passivo,18,Empréstimos,1160000000.0
+2026-01-01,2026-01,2026-01-31,Patrimônio líquido,99,Patrimônio líquido,2097357645.47
+2026-02-01,2026-02,2026-02-28,Ativo,1,Caixa e aplicações,1220167230.43
+2026-02-01,2026-02,2026-02-28,Ativo,2,Contas a receber de clientes,2261482449.53
+2026-02-01,2026-02,2026-02-28,Ativo,3,Provisão para perda de crédito,-6910787.63
+2026-02-01,2026-02,2026-02-28,Ativo,4,Estoque de produto acabado,484992532.39
+2026-02-01,2026-02,2026-02-28,Ativo,5,Estoque de matéria-prima,567325023.54
+2026-02-01,2026-02,2026-02-28,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-02-01,2026-02,2026-02-28,Ativo,7,IR e CSLL diferidos,1613055.07
+2026-02-01,2026-02,2026-02-28,Ativo,8,Outros ativos líquidos,950000000.0
+2026-02-01,2026-02,2026-02-28,Ativo,9,Imobilizado,1423815474.54
+2026-02-01,2026-02,2026-02-28,Passivo,10,Fornecedores: risco sacado,2250946119.76
+2026-02-01,2026-02,2026-02-28,Passivo,11,Fornecedores: nacionais e importados,935661657.26
+2026-02-01,2026-02,2026-02-28,Passivo,12,Fornecedores: serviços e logística,159503292.6
+2026-02-01,2026-02,2026-02-28,Passivo,13,Folha e encargos a pagar,76172140.88
+2026-02-01,2026-02,2026-02-28,Passivo,14,Impostos sobre vendas a pagar,108966352.75
+2026-02-01,2026-02,2026-02-28,Passivo,15,Provisão de garantia,124231305.0
+2026-02-01,2026-02,2026-02-28,Passivo,16,Juros a pagar,0.0
+2026-02-01,2026-02,2026-02-28,Passivo,17,IR e CSLL a pagar,0.0
+2026-02-01,2026-02,2026-02-28,Passivo,18,Empréstimos,1160000000.0
+2026-02-01,2026-02,2026-02-28,Patrimônio líquido,99,Patrimônio líquido,2087004109.62
+2026-03-01,2026-03,2026-03-31,Ativo,1,Caixa e aplicações,1120122383.94
+2026-03-01,2026-03,2026-03-31,Ativo,2,Contas a receber de clientes,2266733285.12
+2026-03-01,2026-03,2026-03-31,Ativo,3,Provisão para perda de crédito,-6899541.16
+2026-03-01,2026-03,2026-03-31,Ativo,4,Estoque de produto acabado,520526360.54
+2026-03-01,2026-03,2026-03-31,Ativo,5,Estoque de matéria-prima,599784736.33
+2026-03-01,2026-03,2026-03-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-03-01,2026-03,2026-03-31,Ativo,7,IR e CSLL diferidos,540482.27
+2026-03-01,2026-03,2026-03-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-03-01,2026-03,2026-03-31,Ativo,9,Imobilizado,1434247389.95
+2026-03-01,2026-03,2026-03-31,Passivo,10,Fornecedores: risco sacado,2176632532.99
+2026-03-01,2026-03,2026-03-31,Passivo,11,Fornecedores: nacionais e importados,958770039.76
+2026-03-01,2026-03,2026-03-31,Passivo,12,Fornecedores: serviços e logística,157712480.52
+2026-03-01,2026-03,2026-03-31,Passivo,13,Folha e encargos a pagar,93123004.7
+2026-03-01,2026-03,2026-03-31,Passivo,14,Impostos sobre vendas a pagar,128414494.83
+2026-03-01,2026-03,2026-03-31,Passivo,15,Provisão de garantia,120001954.0
+2026-03-01,2026-03,2026-03-31,Passivo,16,Juros a pagar,0.0
+2026-03-01,2026-03,2026-03-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-03-01,2026-03,2026-03-31,Passivo,18,Empréstimos,1160000000.0
+2026-03-01,2026-03,2026-03-31,Patrimônio líquido,99,Patrimônio líquido,2090400590.17
+2026-04-01,2026-04,2026-04-30,Ativo,1,Caixa e aplicações,1024678674.08
+2026-04-01,2026-04,2026-04-30,Ativo,2,Contas a receber de clientes,2290390700.79
+2026-04-01,2026-04,2026-04-30,Ativo,3,Provisão para perda de crédito,-6909069.15
+2026-04-01,2026-04,2026-04-30,Ativo,4,Estoque de produto acabado,515831346.81
+2026-04-01,2026-04,2026-04-30,Ativo,5,Estoque de matéria-prima,602615589.13
+2026-04-01,2026-04,2026-04-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-04-01,2026-04,2026-04-30,Ativo,7,IR e CSLL diferidos,1727839.99
+2026-04-01,2026-04,2026-04-30,Ativo,8,Outros ativos líquidos,950000000.0
+2026-04-01,2026-04,2026-04-30,Ativo,9,Imobilizado,1445178713.47
+2026-04-01,2026-04,2026-04-30,Passivo,10,Fornecedores: risco sacado,2004961344.89
+2026-04-01,2026-04,2026-04-30,Passivo,11,Fornecedores: nacionais e importados,1107033768.83
+2026-04-01,2026-04,2026-04-30,Passivo,12,Fornecedores: serviços e logística,161579937.62
+2026-04-01,2026-04,2026-04-30,Passivo,13,Folha e encargos a pagar,106511774.16
+2026-04-01,2026-04,2026-04-30,Passivo,14,Impostos sobre vendas a pagar,133650386.87
+2026-04-01,2026-04,2026-04-30,Passivo,15,Provisão de garantia,111617446.0
+2026-04-01,2026-04,2026-04-30,Passivo,16,Juros a pagar,0.0
+2026-04-01,2026-04,2026-04-30,Passivo,17,IR e CSLL a pagar,0.0
+2026-04-01,2026-04,2026-04-30,Passivo,18,Empréstimos,1160000000.0
+2026-04-01,2026-04,2026-04-30,Patrimônio líquido,99,Patrimônio líquido,2038159136.75
+2026-05-01,2026-05,2026-05-31,Ativo,1,Caixa e aplicações,996342013.25
+2026-05-01,2026-05,2026-05-31,Ativo,2,Contas a receber de clientes,2300430762.65
+2026-05-01,2026-05,2026-05-31,Ativo,3,Provisão para perda de crédito,-6795693.94
+2026-05-01,2026-05,2026-05-31,Ativo,4,Estoque de produto acabado,525675675.53
+2026-05-01,2026-05,2026-05-31,Ativo,5,Estoque de matéria-prima,606350838.89
+2026-05-01,2026-05,2026-05-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-05-01,2026-05,2026-05-31,Ativo,7,IR e CSLL diferidos,6026879.86
+2026-05-01,2026-05,2026-05-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-05-01,2026-05,2026-05-31,Ativo,9,Imobilizado,1458525987.78
+2026-05-01,2026-05,2026-05-31,Passivo,10,Fornecedores: risco sacado,1957692086.21
+2026-05-01,2026-05,2026-05-31,Passivo,11,Fornecedores: nacionais e importados,1153268781.74
+2026-05-01,2026-05,2026-05-31,Passivo,12,Fornecedores: serviços e logística,175439338.13
+2026-05-01,2026-05,2026-05-31,Passivo,13,Folha e encargos a pagar,120415358.91
+2026-05-01,2026-05,2026-05-31,Passivo,14,Impostos sobre vendas a pagar,130950244.51
+2026-05-01,2026-05,2026-05-31,Passivo,15,Provisão de garantia,114245144.0
+2026-05-01,2026-05,2026-05-31,Passivo,16,Juros a pagar,0.0
+2026-05-01,2026-05,2026-05-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-05-01,2026-05,2026-05-31,Passivo,18,Empréstimos,1160000000.0
+2026-05-01,2026-05,2026-05-31,Patrimônio líquido,99,Patrimônio líquido,2024545510.52
+2026-06-01,2026-06,2026-06-30,Ativo,1,Caixa e aplicações,1171077968.36
+2026-06-01,2026-06,2026-06-30,Ativo,2,Contas a receber de clientes,2341193607.71
+2026-06-01,2026-06,2026-06-30,Ativo,3,Provisão para perda de crédito,-6658565.22
+2026-06-01,2026-06,2026-06-30,Ativo,4,Estoque de produto acabado,518700841.77
+2026-06-01,2026-06,2026-06-30,Ativo,5,Estoque de matéria-prima,613683820.92
+2026-06-01,2026-06,2026-06-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-06-01,2026-06,2026-06-30,Ativo,7,IR e CSLL diferidos,5870492.35
+2026-06-01,2026-06,2026-06-30,Ativo,8,Outros ativos líquidos,950000000.0
+2026-06-01,2026-06,2026-06-30,Ativo,9,Imobilizado,1475458024.35
+2026-06-01,2026-06,2026-06-30,Passivo,10,Fornecedores: risco sacado,2161077009.88
+2026-06-01,2026-06,2026-06-30,Passivo,11,Fornecedores: nacionais e importados,1155783546.85
+2026-06-01,2026-06,2026-06-30,Passivo,12,Fornecedores: serviços e logística,171945141.57
+2026-06-01,2026-06,2026-06-30,Passivo,13,Folha e encargos a pagar,133760525.56
+2026-06-01,2026-06,2026-06-30,Passivo,14,Impostos sobre vendas a pagar,146303299.77
+2026-06-01,2026-06,2026-06-30,Passivo,15,Provisão de garantia,115415929.0
+2026-06-01,2026-06,2026-06-30,Passivo,16,Juros a pagar,0.0
+2026-06-01,2026-06,2026-06-30,Passivo,17,IR e CSLL a pagar,0.0
+2026-06-01,2026-06,2026-06-30,Passivo,18,Empréstimos,1160000000.0
+2026-06-01,2026-06,2026-06-30,Patrimônio líquido,99,Patrimônio líquido,2025040737.61
+2026-07-01,2026-07,2026-07-31,Ativo,1,Caixa e aplicações,1169438429.31
+2026-07-01,2026-07,2026-07-31,Ativo,2,Contas a receber de clientes,2428907676.21
+2026-07-01,2026-07,2026-07-31,Ativo,3,Provisão para perda de crédito,-6587216.05
+2026-07-01,2026-07,2026-07-31,Ativo,4,Estoque de produto acabado,527051062.02
+2026-07-01,2026-07,2026-07-31,Ativo,5,Estoque de matéria-prima,614755800.31
+2026-07-01,2026-07,2026-07-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-07-01,2026-07,2026-07-31,Ativo,7,IR e CSLL diferidos,4211499.04
+2026-07-01,2026-07,2026-07-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-07-01,2026-07,2026-07-31,Ativo,9,Imobilizado,1488951955.06
+2026-07-01,2026-07,2026-07-31,Passivo,10,Fornecedores: risco sacado,2251648880.86
+2026-07-01,2026-07,2026-07-31,Passivo,11,Fornecedores: nacionais e importados,1147360576.56
+2026-07-01,2026-07,2026-07-31,Passivo,12,Fornecedores: serviços e logística,168657903.68
+2026-07-01,2026-07,2026-07-31,Passivo,13,Folha e encargos a pagar,150199359.77
+2026-07-01,2026-07,2026-07-31,Passivo,14,Impostos sobre vendas a pagar,148531824.58
+2026-07-01,2026-07,2026-07-31,Passivo,15,Provisão de garantia,120036444.0
+2026-07-01,2026-07,2026-07-31,Passivo,16,Juros a pagar,0.0
+2026-07-01,2026-07,2026-07-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-07-01,2026-07,2026-07-31,Passivo,18,Empréstimos,1160000000.0
+2026-07-01,2026-07,2026-07-31,Patrimônio líquido,99,Patrimônio líquido,2030294216.44
+2026-08-01,2026-08,2026-08-31,Ativo,1,Caixa e aplicações,1124910049.94
+2026-08-01,2026-08,2026-08-31,Ativo,2,Contas a receber de clientes,2388945724.39
+2026-08-01,2026-08,2026-08-31,Ativo,3,Provisão para perda de crédito,-243327855.73
+2026-08-01,2026-08,2026-08-31,Ativo,4,Estoque de produto acabado,557393512.26
+2026-08-01,2026-08,2026-08-31,Ativo,5,Estoque de matéria-prima,640547516.19
+2026-08-01,2026-08,2026-08-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-08-01,2026-08,2026-08-31,Ativo,7,IR e CSLL diferidos,64914155.67
+2026-08-01,2026-08,2026-08-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-08-01,2026-08,2026-08-31,Ativo,9,Imobilizado,1505533359.04
+2026-08-01,2026-08,2026-08-31,Passivo,10,Fornecedores: risco sacado,2250672527.88
+2026-08-01,2026-08,2026-08-31,Passivo,11,Fornecedores: nacionais e importados,1180293163.49
+2026-08-01,2026-08,2026-08-31,Passivo,12,Fornecedores: serviços e logística,160344733.23
+2026-08-01,2026-08,2026-08-31,Passivo,13,Folha e encargos a pagar,163187356.14
+2026-08-01,2026-08,2026-08-31,Passivo,14,Impostos sobre vendas a pagar,118686239.93
+2026-08-01,2026-08,2026-08-31,Passivo,15,Provisão de garantia,117663304.0
+2026-08-01,2026-08,2026-08-31,Passivo,16,Juros a pagar,0.0
+2026-08-01,2026-08,2026-08-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-08-01,2026-08,2026-08-31,Passivo,18,Empréstimos,1160000000.0
+2026-08-01,2026-08,2026-08-31,Patrimônio líquido,99,Patrimônio líquido,1838069137.09
+2026-09-01,2026-09,2026-09-30,Ativo,1,Caixa e aplicações,1019122681.95
+2026-09-01,2026-09,2026-09-30,Ativo,2,Contas a receber de clientes,2443452777.4
+2026-09-01,2026-09,2026-09-30,Ativo,3,Provisão para perda de crédito,-243485680.38
+2026-09-01,2026-09,2026-09-30,Ativo,4,Estoque de produto acabado,582785277.92
+2026-09-01,2026-09,2026-09-30,Ativo,5,Estoque de matéria-prima,718573064.0
+2026-09-01,2026-09,2026-09-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-09-01,2026-09,2026-09-30,Ativo,7,IR e CSLL diferidos,65470347.02
+2026-09-01,2026-09,2026-09-30,Ativo,8,Outros ativos líquidos,950000000.0
+2026-09-01,2026-09,2026-09-30,Ativo,9,Imobilizado,1522339951.6
+2026-09-01,2026-09,2026-09-30,Passivo,10,Fornecedores: risco sacado,2278495382.45
+2026-09-01,2026-09,2026-09-30,Passivo,11,Fornecedores: nacionais e importados,1209086493.72
+2026-09-01,2026-09,2026-09-30,Passivo,12,Fornecedores: serviços e logística,163584940.44
+2026-09-01,2026-09,2026-09-30,Passivo,13,Folha e encargos a pagar,176223849.86
+2026-09-01,2026-09,2026-09-30,Passivo,14,Impostos sobre vendas a pagar,115568228.56
+2026-09-01,2026-09,2026-09-30,Passivo,15,Provisão de garantia,118991660.0
+2026-09-01,2026-09,2026-09-30,Passivo,16,Juros a pagar,0.0
+2026-09-01,2026-09,2026-09-30,Passivo,17,IR e CSLL a pagar,0.0
+2026-09-01,2026-09,2026-09-30,Passivo,18,Empréstimos,1160000000.0
+2026-09-01,2026-09,2026-09-30,Patrimônio líquido,99,Patrimônio líquido,1836307864.48
+2026-10-01,2026-10,2026-10-31,Ativo,1,Caixa e aplicações,1028812270.61
+2026-10-01,2026-10,2026-10-31,Ativo,2,Contas a receber de clientes,2616608257.9
+2026-10-01,2026-10,2026-10-31,Ativo,3,Provisão para perda de crédito,-243701591.77
+2026-10-01,2026-10,2026-10-31,Ativo,4,Estoque de produto acabado,690031649.28
+2026-10-01,2026-10,2026-10-31,Ativo,5,Estoque de matéria-prima,778664583.04
+2026-10-01,2026-10,2026-10-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-10-01,2026-10,2026-10-31,Ativo,7,IR e CSLL diferidos,60567130.48
+2026-10-01,2026-10,2026-10-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-10-01,2026-10,2026-10-31,Ativo,9,Imobilizado,1538498915.56
+2026-10-01,2026-10,2026-10-31,Passivo,10,Fornecedores: risco sacado,2470096448.75
+2026-10-01,2026-10,2026-10-31,Passivo,11,Fornecedores: nacionais e importados,1316693497.44
+2026-10-01,2026-10,2026-10-31,Passivo,12,Fornecedores: serviços e logística,181414272.3
+2026-10-01,2026-10,2026-10-31,Passivo,13,Folha e encargos a pagar,193506883.47
+2026-10-01,2026-10,2026-10-31,Passivo,14,Impostos sobre vendas a pagar,124374724.27
+2026-10-01,2026-10,2026-10-31,Passivo,15,Provisão de garantia,121560672.0
+2026-10-01,2026-10,2026-10-31,Passivo,16,Juros a pagar,0.0
+2026-10-01,2026-10,2026-10-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-10-01,2026-10,2026-10-31,Passivo,18,Empréstimos,1160000000.0
+2026-10-01,2026-10,2026-10-31,Patrimônio líquido,99,Patrimônio líquido,1851834716.86
+2026-11-01,2026-11,2026-11-30,Ativo,1,Caixa e aplicações,1084545533.05
+2026-11-01,2026-11,2026-11-30,Ativo,2,Contas a receber de clientes,2687471665.4
+2026-11-01,2026-11,2026-11-30,Ativo,3,Provisão para perda de crédito,-244029149.5
+2026-11-01,2026-11,2026-11-30,Ativo,4,Estoque de produto acabado,644336947.75
+2026-11-01,2026-11,2026-11-30,Ativo,5,Estoque de matéria-prima,793540251.58
+2026-11-01,2026-11,2026-11-30,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-11-01,2026-11,2026-11-30,Ativo,7,IR e CSLL diferidos,53861955.17
+2026-11-01,2026-11,2026-11-30,Ativo,8,Outros ativos líquidos,950000000.0
+2026-11-01,2026-11,2026-11-30,Ativo,9,Imobilizado,1558183654.92
+2026-11-01,2026-11,2026-11-30,Passivo,10,Fornecedores: risco sacado,2499690411.65
+2026-11-01,2026-11,2026-11-30,Passivo,11,Fornecedores: nacionais e importados,1369463556.45
+2026-11-01,2026-11,2026-11-30,Passivo,12,Fornecedores: serviços e logística,201299773.82
+2026-11-01,2026-11,2026-11-30,Passivo,13,Folha e encargos a pagar,116550155.53
+2026-11-01,2026-11,2026-11-30,Passivo,14,Impostos sobre vendas a pagar,181770124.88
+2026-11-01,2026-11,2026-11-30,Passivo,15,Provisão de garantia,126069064.0
+2026-11-01,2026-11,2026-11-30,Passivo,16,Juros a pagar,0.0
+2026-11-01,2026-11,2026-11-30,Passivo,17,IR e CSLL a pagar,0.0
+2026-11-01,2026-11,2026-11-30,Passivo,18,Empréstimos,1160000000.0
+2026-11-01,2026-11,2026-11-30,Patrimônio líquido,99,Patrimônio líquido,1873067772.03
+2026-12-01,2026-12,2026-12-31,Ativo,1,Caixa e aplicações,1161347407.16
+2026-12-01,2026-12,2026-12-31,Ativo,2,Contas a receber de clientes,2405167035.03
+2026-12-01,2026-12,2026-12-31,Ativo,3,Provisão para perda de crédito,-244157539.29
+2026-12-01,2026-12,2026-12-31,Ativo,4,Estoque de produto acabado,482089453.65
+2026-12-01,2026-12,2026-12-31,Ativo,5,Estoque de matéria-prima,686674867.03
+2026-12-01,2026-12,2026-12-31,Ativo,6,Custos de fábrica a apropriar,0.0
+2026-12-01,2026-12,2026-12-31,Ativo,7,IR e CSLL diferidos,52976440.12
+2026-12-01,2026-12,2026-12-31,Ativo,8,Outros ativos líquidos,950000000.0
+2026-12-01,2026-12,2026-12-31,Ativo,9,Imobilizado,1580681329.57
+2026-12-01,2026-12,2026-12-31,Passivo,10,Fornecedores: risco sacado,2304968472.8
+2026-12-01,2026-12,2026-12-31,Passivo,11,Fornecedores: nacionais e importados,1183891781.43
+2026-12-01,2026-12,2026-12-31,Passivo,12,Fornecedores: serviços e logística,178805541.87
+2026-12-01,2026-12,2026-12-31,Passivo,13,Folha e encargos a pagar,52667812.47
+2026-12-01,2026-12,2026-12-31,Passivo,14,Impostos sobre vendas a pagar,193930310.7
+2026-12-01,2026-12,2026-12-31,Passivo,15,Provisão de garantia,124643171.0
+2026-12-01,2026-12,2026-12-31,Passivo,16,Juros a pagar,0.0
+2026-12-01,2026-12,2026-12-31,Passivo,17,IR e CSLL a pagar,0.0
+2026-12-01,2026-12,2026-12-31,Passivo,18,Empréstimos,1160000000.0
+2026-12-01,2026-12,2026-12-31,Patrimônio líquido,99,Patrimônio líquido,1875871903.01
+2027-01-01,2027-01,2027-01-01,Ativo,1,Caixa e aplicações,1161347407.16
+2027-01-01,2027-01,2027-01-01,Ativo,2,Contas a receber de clientes,2412679443.03
+2027-01-01,2027-01,2027-01-01,Ativo,3,Provisão para perda de crédito,-244163520.08
+2027-01-01,2027-01,2027-01-01,Ativo,4,Estoque de produto acabado,478178535.73
+2027-01-01,2027-01,2027-01-01,Ativo,5,Estoque de matéria-prima,686566508.95
+2027-01-01,2027-01,2027-01-01,Ativo,6,Custos de fábrica a apropriar,1515068.49
+2027-01-01,2027-01,2027-01-01,Ativo,7,IR e CSLL diferidos,53564807.71
+2027-01-01,2027-01,2027-01-01,Ativo,8,Outros ativos líquidos,950000000.0
+2027-01-01,2027-01,2027-01-01,Ativo,9,Imobilizado,1580126303.88
+2027-01-01,2027-01,2027-01-01,Passivo,10,Fornecedores: risco sacado,2304968472.8
+2027-01-01,2027-01,2027-01-01,Passivo,11,Fornecedores: nacionais e importados,1183891781.43
+2027-01-01,2027-01,2027-01-01,Passivo,12,Fornecedores: serviços e logística,181057098.48
+2027-01-01,2027-01,2027-01-01,Passivo,13,Folha e encargos a pagar,55625664.49
+2027-01-01,2027-01,2027-01-01,Passivo,14,Impostos sobre vendas a pagar,195461930.7
+2027-01-01,2027-01,2027-01-01,Passivo,15,Provisão de garantia,124800868.0
+2027-01-01,2027-01,2027-01-01,Passivo,16,Juros a pagar,0.0
+2027-01-01,2027-01,2027-01-01,Passivo,17,IR e CSLL a pagar,0.0
+2027-01-01,2027-01,2027-01-01,Passivo,18,Empréstimos,1160000000.0
+2027-01-01,2027-01,2027-01-01,Patrimônio líquido,99,Patrimônio líquido,1874008738.97
