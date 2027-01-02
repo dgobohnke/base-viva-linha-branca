@@ -212,9 +212,13 @@ class Painel:
         fr["marcas"] = ("As duas dividem a receita quase ao meio." if len(mr) == 2 and mr[ld] < 0.53 * sum(mr) else f"A {self.marcas[ld]} faz {pct(mr[ld] / sum(mr), 0)} da receita.")
         if len(z) == 2 and (z["q"] > 0).all():
             x, y = z["q"].idxmax(), (z["r"] / z["q"]).idxmax()
-            un = lambda i: f"{z.at[i, 'q'] / 1e6:.1f} milhões".replace(".", ",") if z.at[i, "q"] >= 1.95e6 else f"{z.at[i, 'q'] / 1e3:,.0f} mil".replace(",", ".")
+            mi = lambda q: f"{q / 1e6:.1f} milhões".replace(".", ",") if q >= 1.95e6 else (f"{q / 1e3:,.0f} mil" if q >= 1e4 else f"{q:,.0f}").replace(",", ".")
+            igual = mi(z["q"].max()) == mi(z["q"].min())                                          # começo de mês: pouca venda, o arredondamento esconde a diferença
+            un = lambda i: f"{z.at[i, 'q']:,.0f}".replace(",", ".") if igual else mi(z.at[i, "q"])
             pm = lambda i: f"R$ {z.at[i, 'r'] / z.at[i, 'q']:,.0f}".replace(",", ".")
-            fr["marcas"] += f" A {self.marcas[x]} vende mais produtos ({un(x)} contra {un(1 - x)}) e " + (f"a {self.marcas[y]}, mais caro" if y != x else "mais caro") + f": {pm(y)} por produto, em média, contra {pm(1 - y)}."
+            quem = "a " + self.marcas[y] + ", mais caro" if y != x else "mais caro"
+            fr["marcas"] = (fr["marcas"][:-1] + f": vende mais produtos ({un(x)} contra {un(1 - x)}) e {quem}, a {pm(y)}" if x == ld and "ao meio" not in fr["marcas"] else
+                            fr["marcas"] + f" A {self.marcas[x]} vende mais produtos ({un(x)} contra {un(1 - x)}) e {quem}: {pm(y)}") + f" por produto, em média, contra {pm(1 - y)}."
         # clientes
         c = self.cli["cliente"].tolist()
         rj = [c.index(n) for n in GRUPO_RJ if n in c]
